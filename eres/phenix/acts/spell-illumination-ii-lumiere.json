@@ -1,0 +1,440 @@
+{
+ "key": "spell-illumination-ii-lumiere",
+ "act": {
+  "family": "spell",
+  "key": "illumination-ii-lumiere",
+  "label": "Illumination II"
+ },
+ "unit": "peasantsReceived",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "peasantsReceived",
+   "amount": 19348
+  }
+ ],
+ "made": 165,
+ "landed": 128,
+ "amount": 19348,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 147,
+   "landed": 116,
+   "amount": 18769
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 10,
+   "landed": 6,
+   "amount": 316
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7Q19DJQ269DSC",
+    "name": "Daddygroot"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 4,
+   "landed": 2,
+   "amount": 43
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7RGXTMRD5KNJN",
+    "name": "DARKSIDE"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 35
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "founded": 23,
+   "made": 147,
+   "landed": 116,
+   "amount": 18769
+  },
+  {
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "founded": 28,
+   "made": 18,
+   "landed": 12,
+   "amount": 579
+  }
+ ],
+ "best": [
+  {
+   "day": 1710,
+   "amount": 535,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   }
+  },
+  {
+   "day": 1712,
+   "amount": 438,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   }
+  },
+  {
+   "day": 1802,
+   "amount": 434,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 1687,
+   "amount": 423,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   }
+  },
+  {
+   "day": 1764,
+   "amount": 409,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 1797,
+   "amount": 407,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 1687,
+   "amount": 364,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   }
+  },
+  {
+   "day": 1677,
+   "amount": 342,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   }
+  },
+  {
+   "day": 1797,
+   "amount": 331,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 1277,
+   "amount": 305,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TKG6G13JTAY1",
+    "name": "The Old Forest"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 38,
+   "landed": 32
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TKG6G13JTAY1",
+    "name": "The Old Forest"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 34,
+   "landed": 24
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 18,
+   "landed": 15
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 14,
+   "landed": 13
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M44GFPT377N37P",
+    "name": "Le Gobelin"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 11,
+   "landed": 9
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4KFB5V9B1CA5F",
+    "name": "Targaryen"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 9,
+   "landed": 8
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 8,
+   "landed": 7
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 6,
+   "landed": 6
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "name": "Eldoria"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 6,
+   "landed": 5
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 5,
+   "landed": 2
+  }
+ ]
+}

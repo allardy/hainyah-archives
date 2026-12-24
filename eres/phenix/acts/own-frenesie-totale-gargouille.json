@@ -1,0 +1,47 @@
+{
+ "key": "own-frenesie-totale-gargouille",
+ "act": {
+  "family": "own",
+  "key": "frenesie-totale-gargouille",
+  "label": "Frénésie totale"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 24,
+ "landed": 22,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TKG6G13JTAY1",
+    "name": "The Old Forest"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 24,
+   "landed": 22,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "founded": 7,
+   "made": 24,
+   "landed": 22,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

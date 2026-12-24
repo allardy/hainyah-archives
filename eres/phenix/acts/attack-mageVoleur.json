@@ -1,0 +1,823 @@
+{
+ "key": "attack-mageVoleur",
+ "act": {
+  "family": "attack",
+  "key": "mageVoleur",
+  "label": "Mage-voleur"
+ },
+ "unit": "acres",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "acres",
+   "amount": 9700
+  }
+ ],
+ "made": 256,
+ "landed": 235,
+ "amount": 9700,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 29,
+   "landed": 24,
+   "amount": 898
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 27,
+   "landed": 27,
+   "amount": 1195
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 27,
+   "landed": 26,
+   "amount": 1358
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 20,
+   "landed": 17,
+   "amount": 661
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WM1SA75SWM2V",
+    "name": "Land H"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 17,
+   "landed": 12,
+   "amount": 517
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 15,
+   "landed": 15,
+   "amount": 613
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 11,
+   "landed": 11,
+   "amount": 610
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 9,
+   "landed": 9,
+   "amount": 350
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7G52SZQX5S6N1",
+    "name": "Mithrandir"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 9,
+   "landed": 9,
+   "amount": 314
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7H0Q9KFDW12NH",
+    "name": "Ambaria"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 6,
+   "landed": 6,
+   "amount": 126
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 5,
+   "landed": 5,
+   "amount": 223
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 5,
+   "landed": 5,
+   "amount": 152
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WESQ15FRA248",
+    "name": "Alqualonde"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 5,
+   "landed": 5,
+   "amount": 245
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MYM74QSMA98B",
+    "name": "BonSwag"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 5,
+   "landed": 5,
+   "amount": 153
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M86KFKKTKWVZK9",
+    "name": "Azul"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 4,
+   "landed": 4,
+   "amount": 83
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 142
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7K31CHY1BC5BJ",
+    "name": "Rider94"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 77
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7KZ2KJ2QTVRGJ",
+    "name": "Clos-des-Girolles"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 97
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 140
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 2,
+   "landed": 2,
+   "amount": 121
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "founded": 20,
+   "made": 117,
+   "landed": 105,
+   "amount": 4520
+  },
+  {
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "founded": 6,
+   "made": 23,
+   "landed": 23,
+   "amount": 796
+  },
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 26,
+   "landed": 22,
+   "amount": 813
+  },
+  {
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "founded": 11,
+   "made": 17,
+   "landed": 17,
+   "amount": 724
+  },
+  {
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "founded": 7,
+   "made": 9,
+   "landed": 8,
+   "amount": 230
+  },
+  {
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "founded": 28,
+   "made": 21,
+   "landed": 21,
+   "amount": 979
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 6,
+   "landed": 6,
+   "amount": 384
+  },
+  {
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "founded": 38,
+   "made": 11,
+   "landed": 9,
+   "amount": 430
+  },
+  {
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "founded": 23,
+   "made": 6,
+   "landed": 6,
+   "amount": 222
+  },
+  {
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "founded": 24,
+   "made": 6,
+   "landed": 6,
+   "amount": 167
+  },
+  {
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "founded": 22,
+   "made": 5,
+   "landed": 5,
+   "amount": 218
+  },
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 6,
+   "landed": 6,
+   "amount": 202
+  },
+  {
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "founded": 7,
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "founded": 16,
+   "made": 1,
+   "landed": 1,
+   "amount": 15
+  },
+  {
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "founded": 17,
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "best": [
+  {
+   "day": 1567,
+   "amount": 133,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3WESQ15FRA248",
+    "name": "Alqualonde"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   }
+  },
+  {
+   "day": 1714,
+   "amount": 129,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3WD4J2C9WMV4Q",
+    "name": "Pot8to Doubleb8ked"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   }
+  },
+  {
+   "day": 1753,
+   "amount": 117,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "name": "Eldoria"
+   }
+  },
+  {
+   "day": 1564,
+   "amount": 111,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   }
+  },
+  {
+   "day": 1176,
+   "amount": 106,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3W245D4MFWJ46",
+    "name": "Osiris"
+   }
+  },
+  {
+   "day": 1821,
+   "amount": 100,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   }
+  },
+  {
+   "day": 1540,
+   "amount": 96,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1668,
+   "amount": 95,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1736,
+   "amount": 88,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   }
+  },
+  {
+   "day": 1176,
+   "amount": 87,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3W245D4MFWJ46",
+    "name": "Osiris"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 10,
+   "landed": 10
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 9,
+   "landed": 9
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M7EAYEFV7WJRSC",
+    "name": "Saint-Goerge"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 8,
+   "landed": 8
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M7JS6KFQ60ZE3R",
+    "name": "Mulf"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 8,
+   "landed": 8
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SRAYP133X7GZ",
+    "name": "Baldo-au-gré-du-vent"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 7,
+   "landed": 7
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 7,
+   "landed": 7
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 7,
+   "landed": 6
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "name": "Eldoria"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 6,
+   "landed": 4
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 6,
+   "landed": 5
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 6,
+   "landed": 5
+  }
+ ]
+}

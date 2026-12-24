@@ -1,0 +1,4258 @@
+[
+ {
+  "stat": "thefts",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 3084,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 2295,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 2238,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 2071,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TJW3T2NENVYR",
+     "name": "Thornvale"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:10",
+     "name": "Les Frères et cie"
+    },
+    "value": 2030,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "theftsSucceeded",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 2464,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 1844,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 1357,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 1345,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TJW3T2NENVYR",
+     "name": "Thornvale"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:10",
+     "name": "Les Frères et cie"
+    },
+    "value": 1290,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "theftRate",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M8PXD2HTM3BJ07",
+     "name": "Farador"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:12",
+     "name": "Le Royaume de Forsena"
+    },
+    "value": 0.864406779661017,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7KZ2KJ2QTVRGJ",
+     "name": "Clos-des-Girolles"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:2",
+     "name": "Le Royaume du Haut-Boc"
+    },
+    "value": 0.862876254180602,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7H0Q9KFDW12NH",
+     "name": "Ambaria"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:3",
+     "name": "Les vas nu pieds"
+    },
+    "value": 0.835820895522388,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 0.8034858387799564,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 0.7989623865110247,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "theftsSuffered",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 3144,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9MXMGT4TCNR",
+     "name": "Warnar"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": 2632,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T0QC3VXEBT7C",
+     "name": "Disciple Of Death"
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 1981,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7Y305DZ9ZCJ1G",
+     "name": "TurboShaft"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:13",
+     "name": "1:13"
+    },
+    "value": 1962,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4BNMB8YWJV7VH",
+     "name": "Galzadar"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 1781,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "theftsFoiled",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 835,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TK50ZN5A88YS",
+     "name": "The End"
+    },
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:2",
+     "name": "Le sanctuaire II"
+    },
+    "value": 657,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7Y305DZ9ZCJ1G",
+     "name": "TurboShaft"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:13",
+     "name": "1:13"
+    },
+    "value": 636,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VXDR7SAYJFS1",
+     "name": "Erebor"
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 594,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4197Q5268RDDZ",
+     "name": "PIPIvillage"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": null,
+    "value": 588,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "theftDefenceRate",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 0.8302752293577982,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M9C2MYYD6W7DGH",
+     "name": "Arkanoide"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:2",
+     "name": "Le Royaume du Haut-Boc"
+    },
+    "value": 0.7835051546391752,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7MYM74QSMA98B",
+     "name": "BonSwag"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:11",
+     "name": "La Vallée des Anciens"
+    },
+    "value": 0.75,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 0.7010752688172043,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7KZ2KJ2QTVRGJ",
+     "name": "Clos-des-Girolles"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:2",
+     "name": "Le Royaume du Haut-Boc"
+    },
+    "value": 0.6521739130434783,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "theftsIntercepted",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 228,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4B0TY5YRXM5WR",
+     "name": "Pano"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 129,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 128,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4YK1S1512W2B7",
+     "name": "Monsieur"
+    },
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": 114,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SGSAFDD0DD1Z",
+     "name": "Myrkull"
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:2",
+     "name": "Le sanctuaire II"
+    },
+    "value": 108,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "theftsUnmasked",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 1869,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 1541,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 1523,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 1467,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3YGJBWEQGXCG4",
+     "name": "Couilles-sur-mer"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 1404,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "thievesKilledDefending",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TJW3T2NENVYR",
+     "name": "Thornvale"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:10",
+     "name": "Les Frères et cie"
+    },
+    "value": 20152,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TK50ZN5A88YS",
+     "name": "The End"
+    },
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:2",
+     "name": "Le sanctuaire II"
+    },
+    "value": 19156,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T2REWVBGPY9S",
+     "name": "Cerberus"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 18396,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 15065,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 14643,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "thievesCorrupted",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SSPECP29WA2Q",
+     "name": "Itak"
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:5",
+     "name": "Agent du Chaos"
+    },
+    "value": 571,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SQFZW3NXVJ8A",
+     "name": "Dark Phoenix"
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 358,
+    "rank": 2,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "goldStolen",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 14404889,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7KZ2KJ2QTVRGJ",
+     "name": "Clos-des-Girolles"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:2",
+     "name": "Le Royaume du Haut-Boc"
+    },
+    "value": 6972912,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 5764069,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1VMAV2S56DR",
+     "name": "Pot8to sad de chips"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 5635673,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 5325508,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "woodStolen",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 188330,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SSPECP29WA2Q",
+     "name": "Itak"
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:5",
+     "name": "Agent du Chaos"
+    },
+    "value": 154972,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 146178,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M42BMG1KHQYKJC",
+     "name": "Seigneurie de Lafontaine"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": 123252,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SMXGECX3ZEEY",
+     "name": "Enma-o"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 113703,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "foodStolen",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4SC8MEHMX45G6",
+     "name": "The Element"
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:9",
+     "name": "The New Birth"
+    },
+    "value": 79579,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 73796,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W24H06ACYQQY",
+     "name": "Pot8to Tom8to"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 60233,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VJPJTSMB73NC",
+     "name": "Nogard"
+    },
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 49765,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7FWWX1MDZQGXT",
+     "name": "Orc-Hestral"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:3",
+     "name": "Les tueurs d’ennemis"
+    },
+    "value": 40254,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "peasantsKidnapped",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1VMAV2S56DR",
+     "name": "Pot8to sad de chips"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 36977,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 34087,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 21434,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W7ZSQ4DHV542",
+     "name": "Pot8to Ruffles"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 21009,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W24H06ACYQQY",
+     "name": "Pot8to Tom8to"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 19356,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "horsesStolen",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9BNQ80RQPPX",
+     "name": "Eldenhall"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": null,
+    "value": 31616,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 19348,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W24H06ACYQQY",
+     "name": "Pot8to Tom8to"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 18646,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 17413,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SGSAFDD0DD1Z",
+     "name": "Myrkull"
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:2",
+     "name": "Le sanctuaire II"
+    },
+    "value": 11994,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "enginesStolen",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W24H06ACYQQY",
+     "name": "Pot8to Tom8to"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 2918,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W7ZSQ4DHV542",
+     "name": "Pot8to Ruffles"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 2242,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 1392,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TA5BPSRSFNX8",
+     "name": "Le CiMeTièRe D’EléPhAnTs"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 1388,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3WD4J2C9WMV4Q",
+     "name": "Pot8to Doubleb8ked"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 927,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "armourStolen",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VXDR7SAYJFS1",
+     "name": "Erebor"
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 588,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M5324RKTAM3DHB",
+     "name": "Mysteri Land"
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 83,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M82G16CAC196S1",
+     "name": "34TH Poseidon"
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:3",
+     "name": "Les tueurs d’ennemis"
+    },
+    "value": 44,
+    "rank": 3,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "ambushAcres",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1VMAV2S56DR",
+     "name": "Pot8to sad de chips"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 259,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W7ZSQ4DHV542",
+     "name": "Pot8to Ruffles"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 195,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SN0QK7V80F7A",
+     "name": "Terres du Dragon"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 182,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T4RADDQV8T86",
+     "name": "Eternal Forest"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 178,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T2REWVBGPY9S",
+     "name": "Cerberus"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 146,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "ambushGold",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1VMAV2S56DR",
+     "name": "Pot8to sad de chips"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 512051,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T4RADDQV8T86",
+     "name": "Eternal Forest"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 330986,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T2REWVBGPY9S",
+     "name": "Cerberus"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 327241,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 310593,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SN0QK7V80F7A",
+     "name": "Terres du Dragon"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 232349,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "expStolen",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 12740,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4CMRPE7GT6X3Q",
+     "name": "LeBrun"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 9729,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 7149,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SJ2Q03R0YAMV",
+     "name": "Aarklash"
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 6355,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 5586,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "magicDrained",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 82,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK2WQYMZ60GN",
+     "name": "Pulsar"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 53,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK8ZAAYNXS5K",
+     "name": "Frakiland"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 32,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3WESQ15FRA248",
+     "name": "Alqualonde"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 16,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SJ2Q03R0YAMV",
+     "name": "Aarklash"
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 13,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "goldRobbed",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7Y305DZ9ZCJ1G",
+     "name": "TurboShaft"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:13",
+     "name": "1:13"
+    },
+    "value": 8481230,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4197Q5268RDDZ",
+     "name": "PIPIvillage"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": null,
+    "value": 6704693,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9BNQ80RQPPX",
+     "name": "Eldenhall"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": null,
+    "value": 6095560,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M789MXECX2BS98",
+     "name": "Le Potvin"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": null,
+    "value": 6011870,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4KFB5V9B1CA5F",
+     "name": "Targaryen"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 4925864,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "woodRobbed",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4V24HWYFJX0W3",
+     "name": "Rydder"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:9",
+     "name": "The New Birth"
+    },
+    "value": 314450,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4197Q5268RDDZ",
+     "name": "PIPIvillage"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": null,
+    "value": 187923,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3WM1SA75SWM2V",
+     "name": "Land H"
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 138664,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T64TZGTNEKJ8",
+     "name": "Elcyclodindent"
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 121934,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9MXMGT4TCNR",
+     "name": "Warnar"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": 113165,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "foodRobbed",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3X2HXT8TSTH7Y",
+     "name": "Domaine des dieux"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 137780,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T64TZGTNEKJ8",
+     "name": "Elcyclodindent"
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 72719,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4VVWQFAMGDBKR",
+     "name": "Faradora"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 33614,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3WM1SA75SWM2V",
+     "name": "Land H"
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 33113,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3Z32269DCWY9A",
+     "name": "Dragon Lair"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:12",
+     "name": "Le Royaume de Forsena"
+    },
+    "value": 31761,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "peasantsLostToThieves",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TJW3T2NENVYR",
+     "name": "Thornvale"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:10",
+     "name": "Les Frères et cie"
+    },
+    "value": 22750,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M44GFPT377N37P",
+     "name": "Le Gobelin"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:10",
+     "name": "Les Frères et cie"
+    },
+    "value": 18724,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T4RADDQV8T86",
+     "name": "Eternal Forest"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 18582,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M6BV9GGPX8F516",
+     "name": "Patoush"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:2",
+     "name": "Le sanctuaire II"
+    },
+    "value": 16329,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK2WQYMZ60GN",
+     "name": "Pulsar"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 15609,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "horsesLostToThieves",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4BNMB8YWJV7VH",
+     "name": "Galzadar"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 37033,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 34961,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W24H06ACYQQY",
+     "name": "Pot8to Tom8to"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 20377,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK2WQYMZ60GN",
+     "name": "Pulsar"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 12588,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3WD4J2C9WMV4Q",
+     "name": "Pot8to Doubleb8ked"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 12356,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "enginesLostToThieves",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4B0TY5YRXM5WR",
+     "name": "Pano"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 4017,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SMXGECX3ZEEY",
+     "name": "Enma-o"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 2271,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4A063VPX800CJ",
+     "name": "PoopFiefdom"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:7",
+     "name": "Pipi-Caca-Couilles"
+    },
+    "value": 2081,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TA5BPSRSFNX8",
+     "name": "Le CiMeTièRe D’EléPhAnTs"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 1223,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VS41N7ZEBMT8",
+     "name": "Nil Tahak"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:13",
+     "name": "1:13"
+    },
+    "value": 486,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "biggestHaul",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 333925,
+    "rank": 1,
+    "note": {
+     "against": {
+      "kind": "lordship",
+      "id": "lord_01M3W1VMAV2S56DR",
+      "name": "Pot8to sad de chips"
+     },
+     "act": null,
+     "day": 1873,
+     "resource": "or",
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3YGJBWEQGXCG4",
+     "name": "Couilles-sur-mer"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 205333,
+    "rank": 2,
+    "note": {
+     "against": {
+      "kind": "lordship",
+      "id": "lord_01M3W1VMAV2S56DR",
+      "name": "Pot8to sad de chips"
+     },
+     "act": null,
+     "day": 1868,
+     "resource": "or",
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 116504,
+    "rank": 3,
+    "note": {
+     "against": {
+      "kind": "lordship",
+      "id": "lord_01M3T9BNQ80RQPPX",
+      "name": "Eldenhall"
+     },
+     "act": null,
+     "day": 1606,
+     "resource": "or",
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1VMAV2S56DR",
+     "name": "Pot8to sad de chips"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 87840,
+    "rank": 4,
+    "note": {
+     "against": {
+      "kind": "lordship",
+      "id": "lord_01M3TK50ZN5A88YS",
+      "name": "The End"
+     },
+     "act": null,
+     "day": 1663,
+     "resource": "or",
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 87121,
+    "rank": 5,
+    "note": {
+     "against": {
+      "kind": "lordship",
+      "id": "lord_01M4KFB5V9B1CA5F",
+      "name": "Targaryen"
+     },
+     "act": null,
+     "day": 1595,
+     "resource": "or",
+     "named": null,
+     "between": null
+    }
+   }
+  ]
+ },
+ {
+  "stat": "buildingsBurned",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TA5BPSRSFNX8",
+     "name": "Le CiMeTièRe D’EléPhAnTs"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 119,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4BNMB8YWJV7VH",
+     "name": "Galzadar"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 38,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 25,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 24,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3X2HXT8TSTH7Y",
+     "name": "Domaine des dieux"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 20,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "buildingsBurnedLost",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TJW3T2NENVYR",
+     "name": "Thornvale"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:10",
+     "name": "Les Frères et cie"
+    },
+    "value": 50,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3THZYA3ESCMR9",
+     "name": "Légendaire"
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 48,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK2WQYMZ60GN",
+     "name": "Pulsar"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 29,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3X2HXT8TSTH7Y",
+     "name": "Domaine des dieux"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 27,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 21,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "unitsSabotaged",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 1461,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 737,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SQFZW3NXVJ8A",
+     "name": "Dark Phoenix"
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 572,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 506,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SSPECP29WA2Q",
+     "name": "Itak"
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:5",
+     "name": "Agent du Chaos"
+    },
+    "value": 461,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "unitsSabotagedLost",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9MXMGT4TCNR",
+     "name": "Warnar"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": 885,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 870,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7FRBJPA6B4W1A",
+     "name": "petitpoisvert22"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:3",
+     "name": "Les tueurs d’ennemis"
+    },
+    "value": 606,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T2NHX7GZJFJB",
+     "name": "Terre Sauvage"
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:3",
+     "name": "Les tueurs d’ennemis"
+    },
+    "value": 496,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7ENVM2Z24XZSH",
+     "name": "New Almekia"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:12",
+     "name": "Le Royaume de Forsena"
+    },
+    "value": 347,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "foodPoisoned",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TA5BPSRSFNX8",
+     "name": "Le CiMeTièRe D’EléPhAnTs"
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:10",
+     "name": "Les boulangers"
+    },
+    "value": 58467,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M678ZR98YGVYJB",
+     "name": "EckmulKingdom"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 21735,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK8ZAAYNXS5K",
+     "name": "Frakiland"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 16601,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SRAYP133X7GZ",
+     "name": "Baldo-au-gré-du-vent"
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 13058,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3X2HXT8TSTH7Y",
+     "name": "Domaine des dieux"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": 7233,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "thievesLostStealing",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1VMAV2S56DR",
+     "name": "Pot8to sad de chips"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 34750,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 27881,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W24H06ACYQQY",
+     "name": "Pot8to Tom8to"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 26848,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W7ZSQ4DHV542",
+     "name": "Pot8to Ruffles"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 24797,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 23267,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "favouriteTheft",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3YGJBWEQGXCG4",
+     "name": "Couilles-sur-mer"
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 1126,
+    "rank": 1,
+    "note": {
+     "against": null,
+     "act": {
+      "family": "theft",
+      "key": "coffres",
+      "label": "Vol des coffres"
+     },
+     "day": null,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SJ2Q03R0YAMV",
+     "name": "Aarklash"
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:7",
+     "name": "Les Vrais"
+    },
+    "value": 1121,
+    "rank": 2,
+    "note": {
+     "against": null,
+     "act": {
+      "family": "theft",
+      "key": "coffres",
+      "label": "Vol des coffres"
+     },
+     "day": null,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 1092,
+    "rank": 3,
+    "note": {
+     "against": null,
+     "act": {
+      "family": "theft",
+      "key": "coffres",
+      "label": "Vol des coffres"
+     },
+     "day": null,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3THZYA3ESCMR9",
+     "name": "Légendaire"
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 915,
+    "rank": 4,
+    "note": {
+     "against": null,
+     "act": {
+      "family": "theft",
+      "key": "coffres",
+      "label": "Vol des coffres"
+     },
+     "day": null,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 890,
+    "rank": 5,
+    "note": {
+     "against": null,
+     "act": {
+      "family": "theft",
+      "key": "coffres",
+      "label": "Vol des coffres"
+     },
+     "day": null,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   }
+  ]
+ },
+ {
+  "stat": "efficiencyUsed",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 9186,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 7380,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1X9Z3HMKQ11",
+     "name": "Seth"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 7129,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W13MK0RD6ZPQ",
+     "name": "Pot8to Old Dutch"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 6537,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SSPECP29WA2Q",
+     "name": "Itak"
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:5",
+     "name": "Agent du Chaos"
+    },
+    "value": 6018,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "efficiencyWasted",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9MXMGT4TCNR",
+     "name": "Warnar"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": 5164,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 4706,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VS41N7ZEBMT8",
+     "name": "Nil Tahak"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:13",
+     "name": "1:13"
+    },
+    "value": 4634,
+    "rank": 3,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M40S5EKR0YJANF",
+     "name": "Pocheton-sur-mer"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:7",
+     "name": "Pipi-Caca-Couilles"
+    },
+    "value": 4550,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W2KJ425HXVKX",
+     "name": "McFly"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:2",
+     "name": "Le sanctuaire II"
+    },
+    "value": 4264,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "efficiencyFullDays",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3WM1SA75SWM2V",
+     "name": "Land H"
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": 1611,
+    "rank": 1,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": 1583,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M40S5EKR0YJANF",
+     "name": "Pocheton-sur-mer"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:7",
+     "name": "Pipi-Caca-Couilles"
+    },
+    "value": 1583,
+    "rank": 2,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9MXMGT4TCNR",
+     "name": "Warnar"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": 1550,
+    "rank": 4,
+    "note": null
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VS41N7ZEBMT8",
+     "name": "Nil Tahak"
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:13",
+     "name": "1:13"
+    },
+    "value": 1523,
+    "rank": 5,
+    "note": null
+   }
+  ]
+ },
+ {
+  "stat": "reputationHigh",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3SK4TANRSHXZF",
+     "name": "Jetdail-sur-colline"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:8",
+     "name": "Les Cinq Bannières"
+    },
+    "value": 6473,
+    "rank": 1,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1921,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": 4678,
+    "rank": 2,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1933,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3TKG6G13JTAY1",
+     "name": "The Old Forest"
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:4",
+     "name": "Gargantua-sur-Pierre"
+    },
+    "value": 3037,
+    "rank": 3,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1933,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M7KZ2KJ2QTVRGJ",
+     "name": "Clos-des-Girolles"
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:2",
+     "name": "Le Royaume du Haut-Boc"
+    },
+    "value": 2763,
+    "rank": 4,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1899,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3W1VMAV2S56DR",
+     "name": "Pot8to sad de chips"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:8",
+     "name": "Pot8to"
+    },
+    "value": 2248,
+    "rank": 5,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1932,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   }
+  ]
+ },
+ {
+  "stat": "reputationLow",
+  "first": [
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3VT85SBRQAX27",
+     "name": "Yama"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:4",
+     "name": "Royaume de la mort"
+    },
+    "value": -4307,
+    "rank": 1,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1933,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T9MXMGT4TCNR",
+     "name": "Warnar"
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:6",
+     "name": "The Bad Boys"
+    },
+    "value": -3849,
+    "rank": 2,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1928,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M4BNMB8YWJV7VH",
+     "name": "Galzadar"
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:5",
+     "name": "Le Pacte"
+    },
+    "value": -2979,
+    "rank": 3,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1925,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3T0QC3VXEBT7C",
+     "name": "Disciple Of Death"
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "2:1",
+     "name": "Les déserteurs"
+    },
+    "value": -2534,
+    "rank": 4,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1933,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   },
+   {
+    "lordship": {
+     "kind": "lordship",
+     "id": "lord_01M3X2HXT8TSTH7Y",
+     "name": "Domaine des dieux"
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "kingdom": {
+     "kind": "kingdom",
+     "id": "1:1",
+     "name": "The One"
+    },
+    "value": -2162,
+    "rank": 5,
+    "note": {
+     "against": null,
+     "act": null,
+     "day": 1921,
+     "resource": null,
+     "named": null,
+     "between": null
+    }
+   }
+  ]
+ }
+]

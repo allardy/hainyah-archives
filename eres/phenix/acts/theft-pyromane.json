@@ -1,0 +1,834 @@
+{
+ "key": "theft-pyromane",
+ "act": {
+  "family": "theft",
+  "key": "pyromane",
+  "label": "Pyromane"
+ },
+ "unit": "buildings",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "buildings",
+   "amount": 516
+  }
+ ],
+ "made": 967,
+ "landed": 433,
+ "amount": 516,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 158,
+   "landed": 78,
+   "amount": 119
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 99,
+   "landed": 38,
+   "amount": 38
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3X2HXT8TSTH7Y",
+    "name": "Domaine des dieux"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 57,
+   "landed": 21,
+   "amount": 20
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 36,
+   "landed": 14,
+   "amount": 12
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 32,
+   "landed": 14,
+   "amount": 14
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 30,
+   "landed": 8,
+   "amount": 8
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M8N5N81VSA6NK5",
+    "name": "Pátzcuaro"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 29,
+   "landed": 11,
+   "amount": 8
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 28,
+   "landed": 11,
+   "amount": 11
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VJPJTSMB73NC",
+    "name": "Nogard"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 27,
+   "landed": 11,
+   "amount": 11
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 26,
+   "landed": 11,
+   "amount": 13
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 23,
+   "landed": 7,
+   "amount": 5
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4SC8MEHMX45G6",
+    "name": "The Element"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 20,
+   "landed": 14,
+   "amount": 14
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W245D4MFWJ46",
+    "name": "Osiris"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 18,
+   "landed": 17,
+   "amount": 15
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 18,
+   "landed": 8,
+   "amount": 5
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3Z32269DCWY9A",
+    "name": "Dragon Lair"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 17,
+   "landed": 3,
+   "amount": 1
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 16,
+   "landed": 9,
+   "amount": 7
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 16,
+   "landed": 6,
+   "amount": 5
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W7ZSQ4DHV542",
+    "name": "Pot8to Ruffles"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 16,
+   "landed": 6,
+   "amount": 16
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 15,
+   "landed": 9,
+   "amount": 9
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M5MA1MNEJHQRK7",
+    "name": "Nezthsa"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 14,
+   "landed": 9,
+   "amount": 9
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "founded": 7,
+   "made": 176,
+   "landed": 85,
+   "amount": 125
+  },
+  {
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "founded": 23,
+   "made": 164,
+   "landed": 75,
+   "amount": 113
+  },
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 43,
+   "landed": 17,
+   "amount": 22
+  },
+  {
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "founded": 11,
+   "made": 59,
+   "landed": 23,
+   "amount": 21
+  },
+  {
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "founded": 38,
+   "made": 160,
+   "landed": 67,
+   "amount": 62
+  },
+  {
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "founded": 10,
+   "made": 37,
+   "landed": 18,
+   "amount": 16
+  },
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 114,
+   "landed": 51,
+   "amount": 44
+  },
+  {
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "founded": 6,
+   "made": 21,
+   "landed": 17,
+   "amount": 40
+  },
+  {
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "founded": 20,
+   "made": 51,
+   "landed": 22,
+   "amount": 20
+  },
+  {
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "founded": 24,
+   "made": 47,
+   "landed": 21,
+   "amount": 21
+  },
+  {
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "founded": 7,
+   "made": 11,
+   "landed": 6,
+   "amount": 6
+  },
+  {
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "founded": 28,
+   "made": 37,
+   "landed": 15,
+   "amount": 12
+  },
+  {
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "founded": 22,
+   "made": 20,
+   "landed": 4,
+   "amount": 4
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 17,
+   "landed": 11,
+   "amount": 10
+  },
+  {
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "founded": 16,
+   "made": 8,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "founded": 17,
+   "made": 2,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "best": [
+  {
+   "day": 1653,
+   "amount": 16,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3X2HXT8TSTH7Y",
+    "name": "Domaine des dieux"
+   }
+  },
+  {
+   "day": 1653,
+   "amount": 8,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3X2HXT8TSTH7Y",
+    "name": "Domaine des dieux"
+   }
+  },
+  {
+   "day": 1492,
+   "amount": 7,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W1VMAV2S56DR",
+    "name": "Pot8to sad de chips"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   }
+  },
+  {
+   "day": 1493,
+   "amount": 6,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   }
+  },
+  {
+   "day": 770,
+   "amount": 4,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   }
+  },
+  {
+   "day": 1081,
+   "amount": 4,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   }
+  },
+  {
+   "day": 1081,
+   "amount": 4,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   }
+  },
+  {
+   "day": 1117,
+   "amount": 4,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   }
+  },
+  {
+   "day": 1117,
+   "amount": 4,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   }
+  },
+  {
+   "day": 1117,
+   "amount": 4,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 74,
+   "landed": 35
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 54,
+   "landed": 29
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 37,
+   "landed": 21
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TKG6G13JTAY1",
+    "name": "The Old Forest"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 35,
+   "landed": 14
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 30,
+   "landed": 14
+  },
+  {
+   "target": {
+    "kind": "gone",
+    "id": "lord_01M49SCAG1JN46QP",
+    "name": "Zanarkand-X (partie au jour 1142)"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 30,
+   "landed": 17
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SHT0822ZEA24",
+    "name": "R4zor"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 29,
+   "landed": 11
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 28,
+   "landed": 11
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 25,
+   "landed": 15
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3VJPJTSMB73NC",
+    "name": "Nogard"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 25,
+   "landed": 11
+  }
+ ]
+}

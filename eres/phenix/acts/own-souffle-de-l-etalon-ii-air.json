@@ -1,0 +1,114 @@
+{
+ "key": "own-souffle-de-l-etalon-ii-air",
+ "act": {
+  "family": "own",
+  "key": "souffle-de-l-etalon-ii-air",
+  "label": "Souffle de l’étalon II"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 138,
+ "landed": 112,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 127,
+   "landed": 103,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "name": "Eldoria"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 6,
+   "landed": 6,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 4,
+   "landed": 3,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "founded": 28,
+   "made": 127,
+   "landed": 103,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 7,
+   "landed": 6,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "founded": 20,
+   "made": 4,
+   "landed": 3,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

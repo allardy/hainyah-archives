@@ -1,0 +1,252 @@
+{
+ "key": "own-aurore-boreale-terre",
+ "act": {
+  "family": "own",
+  "key": "aurore-boreale-terre",
+  "label": "Aurore Boréale"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 182,
+ "landed": 154,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M44GFPT377N37P",
+    "name": "Le Gobelin"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 38,
+   "landed": 30,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W1VMAV2S56DR",
+    "name": "Pot8to sad de chips"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 31,
+   "landed": 29,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WD4J2C9WMV4Q",
+    "name": "Pot8to Doubleb8ked"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 29,
+   "landed": 24,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 21,
+   "landed": 14,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W7ZSQ4DHV542",
+    "name": "Pot8to Ruffles"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 16,
+   "landed": 16,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 13,
+   "landed": 11,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 12,
+   "landed": 10,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 9,
+   "landed": 9,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 6,
+   "landed": 5,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 6,
+   "landed": 5,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WESQ15FRA248",
+    "name": "Alqualonde"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "founded": 23,
+   "made": 85,
+   "landed": 78,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "founded": 11,
+   "made": 38,
+   "landed": 30,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "founded": 7,
+   "made": 12,
+   "landed": 10,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 12,
+   "landed": 10,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "founded": 38,
+   "made": 22,
+   "landed": 15,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 13,
+   "landed": 11,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

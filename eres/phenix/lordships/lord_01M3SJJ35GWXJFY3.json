@@ -1,0 +1,4407 @@
+{
+ "lordship": {
+  "kind": "lordship",
+  "id": "lord_01M3SJJ35GWXJFY3",
+  "name": "Iranor"
+ },
+ "race": {
+  "id": 4,
+  "ref": "elfe-noble",
+  "name": "Elfe Noble"
+ },
+ "kingdom": {
+  "kind": "kingdom",
+  "id": "1:1",
+  "name": "The One"
+ },
+ "curve": [
+  [
+   0,
+   250
+  ],
+  [
+   17,
+   268
+  ],
+  [
+   34,
+   294
+  ],
+  [
+   51,
+   330
+  ],
+  [
+   68,
+   330
+  ],
+  [
+   85,
+   330
+  ],
+  [
+   102,
+   330
+  ],
+  [
+   119,
+   330
+  ],
+  [
+   136,
+   330
+  ],
+  [
+   153,
+   330
+  ],
+  [
+   170,
+   330
+  ],
+  [
+   187,
+   330
+  ],
+  [
+   204,
+   330
+  ],
+  [
+   221,
+   330
+  ],
+  [
+   238,
+   330
+  ],
+  [
+   255,
+   330
+  ],
+  [
+   272,
+   330
+  ],
+  [
+   289,
+   352
+  ],
+  [
+   306,
+   417
+  ],
+  [
+   323,
+   447
+  ],
+  [
+   340,
+   447
+  ],
+  [
+   357,
+   447
+  ],
+  [
+   374,
+   447
+  ],
+  [
+   391,
+   447
+  ],
+  [
+   408,
+   447
+  ],
+  [
+   425,
+   447
+  ],
+  [
+   442,
+   392
+  ],
+  [
+   459,
+   372
+  ],
+  [
+   476,
+   354
+  ],
+  [
+   493,
+   354
+  ],
+  [
+   510,
+   415
+  ],
+  [
+   527,
+   452
+  ],
+  [
+   544,
+   493
+  ],
+  [
+   561,
+   501
+  ],
+  [
+   578,
+   501
+  ],
+  [
+   595,
+   501
+  ],
+  [
+   612,
+   501
+  ],
+  [
+   629,
+   501
+  ],
+  [
+   646,
+   477
+  ],
+  [
+   663,
+   477
+  ],
+  [
+   680,
+   477
+  ],
+  [
+   697,
+   482
+  ],
+  [
+   714,
+   513
+  ],
+  [
+   731,
+   512
+  ],
+  [
+   748,
+   519
+  ],
+  [
+   765,
+   519
+  ],
+  [
+   782,
+   598
+  ],
+  [
+   799,
+   598
+  ],
+  [
+   816,
+   643
+  ],
+  [
+   833,
+   643
+  ],
+  [
+   850,
+   643
+  ],
+  [
+   867,
+   643
+  ],
+  [
+   884,
+   606
+  ],
+  [
+   901,
+   581
+  ],
+  [
+   918,
+   541
+  ],
+  [
+   935,
+   589
+  ],
+  [
+   952,
+   669
+  ],
+  [
+   969,
+   669
+  ],
+  [
+   986,
+   669
+  ],
+  [
+   1003,
+   675
+  ],
+  [
+   1020,
+   559
+  ],
+  [
+   1037,
+   617
+  ],
+  [
+   1054,
+   617
+  ],
+  [
+   1071,
+   617
+  ],
+  [
+   1088,
+   617
+  ],
+  [
+   1105,
+   617
+  ],
+  [
+   1122,
+   617
+  ],
+  [
+   1139,
+   617
+  ],
+  [
+   1156,
+   617
+  ],
+  [
+   1173,
+   617
+  ],
+  [
+   1190,
+   617
+  ],
+  [
+   1207,
+   617
+  ],
+  [
+   1224,
+   617
+  ],
+  [
+   1241,
+   617
+  ],
+  [
+   1258,
+   617
+  ],
+  [
+   1275,
+   617
+  ],
+  [
+   1292,
+   774
+  ],
+  [
+   1309,
+   827
+  ],
+  [
+   1326,
+   882
+  ],
+  [
+   1343,
+   928
+  ],
+  [
+   1360,
+   928
+  ],
+  [
+   1377,
+   928
+  ],
+  [
+   1394,
+   928
+  ],
+  [
+   1411,
+   869
+  ],
+  [
+   1428,
+   883
+  ],
+  [
+   1445,
+   777
+  ],
+  [
+   1462,
+   866
+  ],
+  [
+   1479,
+   866
+  ],
+  [
+   1496,
+   866
+  ],
+  [
+   1513,
+   866
+  ],
+  [
+   1530,
+   906
+  ],
+  [
+   1547,
+   936
+  ],
+  [
+   1564,
+   961
+  ],
+  [
+   1581,
+   961
+  ],
+  [
+   1598,
+   893
+  ],
+  [
+   1615,
+   893
+  ],
+  [
+   1632,
+   1032
+  ],
+  [
+   1649,
+   1137
+  ],
+  [
+   1666,
+   1207
+  ],
+  [
+   1683,
+   1207
+  ],
+  [
+   1700,
+   1207
+  ],
+  [
+   1717,
+   1207
+  ],
+  [
+   1734,
+   1207
+  ],
+  [
+   1751,
+   1121
+  ],
+  [
+   1768,
+   1084
+  ],
+  [
+   1785,
+   1084
+  ],
+  [
+   1802,
+   1084
+  ],
+  [
+   1819,
+   1084
+  ],
+  [
+   1836,
+   1084
+  ],
+  [
+   1853,
+   1073
+  ],
+  [
+   1870,
+   1073
+  ],
+  [
+   1887,
+   925
+  ],
+  [
+   1904,
+   937
+  ],
+  [
+   1921,
+   820
+  ],
+  [
+   1933,
+   1272
+  ]
+ ],
+ "curves": {
+  "army": [
+   [
+    0,
+    0
+   ],
+   [
+    17,
+    5
+   ],
+   [
+    34,
+    1036
+   ],
+   [
+    51,
+    1148
+   ],
+   [
+    68,
+    1922
+   ],
+   [
+    85,
+    2208
+   ],
+   [
+    102,
+    2265
+   ],
+   [
+    119,
+    2265
+   ],
+   [
+    136,
+    2265
+   ],
+   [
+    153,
+    2265
+   ],
+   [
+    170,
+    2225
+   ],
+   [
+    187,
+    2240
+   ],
+   [
+    204,
+    2240
+   ],
+   [
+    221,
+    2198
+   ],
+   [
+    238,
+    2280
+   ],
+   [
+    255,
+    2495
+   ],
+   [
+    272,
+    2666
+   ],
+   [
+    289,
+    2404
+   ],
+   [
+    306,
+    2122
+   ],
+   [
+    323,
+    1566
+   ],
+   [
+    340,
+    1641
+   ],
+   [
+    357,
+    1662
+   ],
+   [
+    374,
+    1673
+   ],
+   [
+    391,
+    2204
+   ],
+   [
+    408,
+    3480
+   ],
+   [
+    425,
+    3755
+   ],
+   [
+    442,
+    3476
+   ],
+   [
+    459,
+    3251
+   ],
+   [
+    476,
+    3380
+   ],
+   [
+    493,
+    3380
+   ],
+   [
+    510,
+    3172
+   ],
+   [
+    527,
+    3170
+   ],
+   [
+    544,
+    2735
+   ],
+   [
+    561,
+    2724
+   ],
+   [
+    578,
+    2765
+   ],
+   [
+    595,
+    2765
+   ],
+   [
+    612,
+    2765
+   ],
+   [
+    629,
+    3005
+   ],
+   [
+    646,
+    3052
+   ],
+   [
+    663,
+    3939
+   ],
+   [
+    680,
+    3812
+   ],
+   [
+    697,
+    4049
+   ],
+   [
+    714,
+    3999
+   ],
+   [
+    731,
+    3818
+   ],
+   [
+    748,
+    4044
+   ],
+   [
+    765,
+    4075
+   ],
+   [
+    782,
+    3958
+   ],
+   [
+    799,
+    3866
+   ],
+   [
+    816,
+    3906
+   ],
+   [
+    833,
+    4731
+   ],
+   [
+    850,
+    4984
+   ],
+   [
+    867,
+    5884
+   ],
+   [
+    884,
+    5655
+   ],
+   [
+    901,
+    5166
+   ],
+   [
+    918,
+    5142
+   ],
+   [
+    935,
+    5103
+   ],
+   [
+    952,
+    5129
+   ],
+   [
+    969,
+    5972
+   ],
+   [
+    986,
+    5818
+   ],
+   [
+    1003,
+    5887
+   ],
+   [
+    1020,
+    5283
+   ],
+   [
+    1037,
+    5215
+   ],
+   [
+    1054,
+    5215
+   ],
+   [
+    1071,
+    5155
+   ],
+   [
+    1088,
+    5024
+   ],
+   [
+    1105,
+    5024
+   ],
+   [
+    1122,
+    5024
+   ],
+   [
+    1139,
+    5024
+   ],
+   [
+    1156,
+    5613
+   ],
+   [
+    1173,
+    5613
+   ],
+   [
+    1190,
+    5619
+   ],
+   [
+    1207,
+    5619
+   ],
+   [
+    1224,
+    5725
+   ],
+   [
+    1241,
+    5725
+   ],
+   [
+    1258,
+    5607
+   ],
+   [
+    1275,
+    5746
+   ],
+   [
+    1292,
+    5368
+   ],
+   [
+    1309,
+    6020
+   ],
+   [
+    1326,
+    6264
+   ],
+   [
+    1343,
+    6325
+   ],
+   [
+    1360,
+    7238
+   ],
+   [
+    1377,
+    7381
+   ],
+   [
+    1394,
+    9033
+   ],
+   [
+    1411,
+    8382
+   ],
+   [
+    1428,
+    7999
+   ],
+   [
+    1445,
+    7237
+   ],
+   [
+    1462,
+    6637
+   ],
+   [
+    1479,
+    6309
+   ],
+   [
+    1496,
+    6309
+   ],
+   [
+    1513,
+    6709
+   ],
+   [
+    1530,
+    6459
+   ],
+   [
+    1547,
+    6459
+   ],
+   [
+    1564,
+    7107
+   ],
+   [
+    1581,
+    7291
+   ],
+   [
+    1598,
+    8776
+   ],
+   [
+    1615,
+    8746
+   ],
+   [
+    1632,
+    8499
+   ],
+   [
+    1649,
+    8499
+   ],
+   [
+    1666,
+    8833
+   ],
+   [
+    1683,
+    8914
+   ],
+   [
+    1700,
+    9396
+   ],
+   [
+    1717,
+    11263
+   ],
+   [
+    1734,
+    11409
+   ],
+   [
+    1751,
+    10585
+   ],
+   [
+    1768,
+    9902
+   ],
+   [
+    1785,
+    9902
+   ],
+   [
+    1802,
+    9469
+   ],
+   [
+    1819,
+    10565
+   ],
+   [
+    1836,
+    10344
+   ],
+   [
+    1853,
+    9934
+   ],
+   [
+    1870,
+    9836
+   ],
+   [
+    1887,
+    8771
+   ],
+   [
+    1904,
+    8305
+   ],
+   [
+    1921,
+    7797
+   ],
+   [
+    1933,
+    7828
+   ]
+  ],
+  "sciences": [
+   [
+    0,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    34,
+    0
+   ],
+   [
+    51,
+    0
+   ],
+   [
+    68,
+    0
+   ],
+   [
+    85,
+    0
+   ],
+   [
+    102,
+    0
+   ],
+   [
+    119,
+    0
+   ],
+   [
+    136,
+    0
+   ],
+   [
+    153,
+    0
+   ],
+   [
+    170,
+    0
+   ],
+   [
+    187,
+    0
+   ],
+   [
+    204,
+    0
+   ],
+   [
+    221,
+    0
+   ],
+   [
+    238,
+    0
+   ],
+   [
+    255,
+    0
+   ],
+   [
+    272,
+    0
+   ],
+   [
+    289,
+    0
+   ],
+   [
+    306,
+    0
+   ],
+   [
+    323,
+    0
+   ],
+   [
+    340,
+    0
+   ],
+   [
+    357,
+    0
+   ],
+   [
+    374,
+    0
+   ],
+   [
+    391,
+    0
+   ],
+   [
+    408,
+    0
+   ],
+   [
+    425,
+    0
+   ],
+   [
+    442,
+    0
+   ],
+   [
+    459,
+    0
+   ],
+   [
+    476,
+    0
+   ],
+   [
+    493,
+    0
+   ],
+   [
+    510,
+    0
+   ],
+   [
+    527,
+    0
+   ],
+   [
+    544,
+    0
+   ],
+   [
+    561,
+    10
+   ],
+   [
+    578,
+    10
+   ],
+   [
+    595,
+    11
+   ],
+   [
+    612,
+    13
+   ],
+   [
+    629,
+    15
+   ],
+   [
+    646,
+    17
+   ],
+   [
+    663,
+    17
+   ],
+   [
+    680,
+    17
+   ],
+   [
+    697,
+    17
+   ],
+   [
+    714,
+    17
+   ],
+   [
+    731,
+    17
+   ],
+   [
+    748,
+    17
+   ],
+   [
+    765,
+    17
+   ],
+   [
+    782,
+    20
+   ],
+   [
+    799,
+    20
+   ],
+   [
+    816,
+    20
+   ],
+   [
+    833,
+    20
+   ],
+   [
+    850,
+    20
+   ],
+   [
+    867,
+    21
+   ],
+   [
+    884,
+    21
+   ],
+   [
+    901,
+    21
+   ],
+   [
+    918,
+    21
+   ],
+   [
+    935,
+    21
+   ],
+   [
+    952,
+    22
+   ],
+   [
+    969,
+    22
+   ],
+   [
+    986,
+    22
+   ],
+   [
+    1003,
+    22
+   ],
+   [
+    1020,
+    22
+   ],
+   [
+    1037,
+    22
+   ],
+   [
+    1054,
+    22
+   ],
+   [
+    1071,
+    23
+   ],
+   [
+    1088,
+    23
+   ],
+   [
+    1105,
+    25
+   ],
+   [
+    1122,
+    25
+   ],
+   [
+    1139,
+    25
+   ],
+   [
+    1156,
+    25
+   ],
+   [
+    1173,
+    25
+   ],
+   [
+    1190,
+    25
+   ],
+   [
+    1207,
+    25
+   ],
+   [
+    1224,
+    25
+   ],
+   [
+    1241,
+    25
+   ],
+   [
+    1258,
+    25
+   ],
+   [
+    1275,
+    25
+   ],
+   [
+    1292,
+    26
+   ],
+   [
+    1309,
+    26
+   ],
+   [
+    1326,
+    26
+   ],
+   [
+    1343,
+    26
+   ],
+   [
+    1360,
+    26
+   ],
+   [
+    1377,
+    26
+   ],
+   [
+    1394,
+    30
+   ],
+   [
+    1411,
+    30
+   ],
+   [
+    1428,
+    30
+   ],
+   [
+    1445,
+    30
+   ],
+   [
+    1462,
+    31
+   ],
+   [
+    1479,
+    32
+   ],
+   [
+    1496,
+    32
+   ],
+   [
+    1513,
+    34
+   ],
+   [
+    1530,
+    35
+   ],
+   [
+    1547,
+    35
+   ],
+   [
+    1564,
+    37
+   ],
+   [
+    1581,
+    37
+   ],
+   [
+    1598,
+    37
+   ],
+   [
+    1615,
+    37
+   ],
+   [
+    1632,
+    40
+   ],
+   [
+    1649,
+    43
+   ],
+   [
+    1666,
+    45
+   ],
+   [
+    1683,
+    45
+   ],
+   [
+    1700,
+    45
+   ],
+   [
+    1717,
+    46
+   ],
+   [
+    1734,
+    46
+   ],
+   [
+    1751,
+    46
+   ],
+   [
+    1768,
+    47
+   ],
+   [
+    1785,
+    48
+   ],
+   [
+    1802,
+    49
+   ],
+   [
+    1819,
+    49
+   ],
+   [
+    1836,
+    49
+   ],
+   [
+    1853,
+    49
+   ],
+   [
+    1870,
+    50
+   ],
+   [
+    1887,
+    52
+   ],
+   [
+    1904,
+    52
+   ],
+   [
+    1921,
+    52
+   ],
+   [
+    1933,
+    61
+   ]
+  ],
+  "mageExperience": [
+   [
+    0,
+    104
+   ],
+   [
+    17,
+    371
+   ],
+   [
+    34,
+    929
+   ],
+   [
+    51,
+    1528
+   ],
+   [
+    68,
+    1683
+   ],
+   [
+    85,
+    1848
+   ],
+   [
+    102,
+    1995
+   ],
+   [
+    119,
+    2407
+   ],
+   [
+    136,
+    2787
+   ],
+   [
+    153,
+    2954
+   ],
+   [
+    170,
+    3309
+   ],
+   [
+    187,
+    3512
+   ],
+   [
+    204,
+    3803
+   ],
+   [
+    221,
+    4089
+   ],
+   [
+    238,
+    4299
+   ],
+   [
+    255,
+    4462
+   ],
+   [
+    272,
+    4640
+   ],
+   [
+    289,
+    5024
+   ],
+   [
+    306,
+    5483
+   ],
+   [
+    323,
+    5820
+   ],
+   [
+    340,
+    6386
+   ],
+   [
+    357,
+    7009
+   ],
+   [
+    374,
+    7245
+   ],
+   [
+    391,
+    7500
+   ],
+   [
+    408,
+    7580
+   ],
+   [
+    425,
+    7792
+   ],
+   [
+    442,
+    7951
+   ],
+   [
+    459,
+    8069
+   ],
+   [
+    476,
+    8209
+   ],
+   [
+    493,
+    8306
+   ],
+   [
+    510,
+    8582
+   ],
+   [
+    527,
+    8828
+   ],
+   [
+    544,
+    9261
+   ],
+   [
+    561,
+    9731
+   ],
+   [
+    578,
+    10012
+   ],
+   [
+    595,
+    10407
+   ],
+   [
+    612,
+    10776
+   ],
+   [
+    629,
+    11296
+   ],
+   [
+    646,
+    11755
+   ],
+   [
+    663,
+    12054
+   ],
+   [
+    680,
+    12126
+   ],
+   [
+    697,
+    12465
+   ],
+   [
+    714,
+    12723
+   ],
+   [
+    731,
+    12845
+   ],
+   [
+    748,
+    13099
+   ],
+   [
+    765,
+    13465
+   ],
+   [
+    782,
+    14111
+   ],
+   [
+    799,
+    14385
+   ],
+   [
+    816,
+    14986
+   ],
+   [
+    833,
+    15805
+   ],
+   [
+    850,
+    16237
+   ],
+   [
+    867,
+    16394
+   ],
+   [
+    884,
+    16443
+   ],
+   [
+    901,
+    16723
+   ],
+   [
+    918,
+    17347
+   ],
+   [
+    935,
+    17467
+   ],
+   [
+    952,
+    17628
+   ],
+   [
+    969,
+    17836
+   ],
+   [
+    986,
+    18130
+   ],
+   [
+    1003,
+    18337
+   ],
+   [
+    1020,
+    18538
+   ],
+   [
+    1037,
+    19197
+   ],
+   [
+    1054,
+    19725
+   ],
+   [
+    1071,
+    20433
+   ],
+   [
+    1088,
+    20873
+   ],
+   [
+    1105,
+    21279
+   ],
+   [
+    1122,
+    21606
+   ],
+   [
+    1139,
+    22175
+   ],
+   [
+    1156,
+    22705
+   ],
+   [
+    1173,
+    22883
+   ],
+   [
+    1190,
+    22567
+   ],
+   [
+    1207,
+    22567
+   ],
+   [
+    1224,
+    22411
+   ],
+   [
+    1241,
+    22492
+   ],
+   [
+    1258,
+    22203
+   ],
+   [
+    1275,
+    21517
+   ],
+   [
+    1292,
+    21571
+   ],
+   [
+    1309,
+    22214
+   ],
+   [
+    1326,
+    22849
+   ],
+   [
+    1343,
+    24495
+   ],
+   [
+    1360,
+    26275
+   ],
+   [
+    1377,
+    26928
+   ],
+   [
+    1394,
+    27198
+   ],
+   [
+    1411,
+    27377
+   ],
+   [
+    1428,
+    27658
+   ],
+   [
+    1445,
+    28759
+   ],
+   [
+    1462,
+    29186
+   ],
+   [
+    1479,
+    29962
+   ],
+   [
+    1496,
+    30581
+   ],
+   [
+    1513,
+    31292
+   ],
+   [
+    1530,
+    32061
+   ],
+   [
+    1547,
+    34220
+   ],
+   [
+    1564,
+    35905
+   ],
+   [
+    1581,
+    36616
+   ],
+   [
+    1598,
+    36875
+   ],
+   [
+    1615,
+    36984
+   ],
+   [
+    1632,
+    37675
+   ],
+   [
+    1649,
+    38783
+   ],
+   [
+    1666,
+    40042
+   ],
+   [
+    1683,
+    41358
+   ],
+   [
+    1700,
+    42582
+   ],
+   [
+    1717,
+    43667
+   ],
+   [
+    1734,
+    43739
+   ],
+   [
+    1751,
+    44006
+   ],
+   [
+    1768,
+    45445
+   ],
+   [
+    1785,
+    45965
+   ],
+   [
+    1802,
+    46611
+   ],
+   [
+    1819,
+    47016
+   ],
+   [
+    1836,
+    47331
+   ],
+   [
+    1853,
+    47079
+   ],
+   [
+    1870,
+    47343
+   ],
+   [
+    1887,
+    47735
+   ],
+   [
+    1904,
+    48124
+   ],
+   [
+    1921,
+    48472
+   ],
+   [
+    1933,
+    48830
+   ]
+  ]
+ },
+ "stays": [
+  {
+   "to": 5,
+   "days": 6,
+   "from": 0,
+   "kingdom": {
+    "kind": "kingdom",
+    "id": "2:1",
+    "name": "Les déserteurs"
+   }
+  },
+  {
+   "to": 1933,
+   "days": 1928,
+   "from": 6,
+   "kingdom": {
+    "kind": "kingdom",
+    "id": "1:1",
+    "name": "The One"
+   }
+  }
+ ],
+ "circles": [
+  {
+   "key": "lumiere",
+   "name": "Lumière",
+   "choice": "circle-lumiere"
+  }
+ ],
+ "guilds": [
+  {
+   "key": "espionnage",
+   "name": "Espionnage",
+   "choice": "guild-espionnage"
+  }
+ ],
+ "services": [
+  {
+   "to": null,
+   "card": "adv_01M5R94MTRYH94JD",
+   "days": 1369,
+   "from": 564,
+   "adviser": "Derik"
+  },
+  {
+   "to": 590,
+   "card": "adv_01M5T3GBFWW85F4M",
+   "days": 9,
+   "from": 581,
+   "adviser": "Illon"
+  },
+  {
+   "to": null,
+   "card": "adv_01M5V5TZ49WVEGZ8",
+   "days": 1343,
+   "from": 590,
+   "adviser": "Propion"
+  }
+ ],
+ "gifts": [
+  {
+   "bare": 0,
+   "kind": "bois",
+   "times": 73,
+   "amount": 6133,
+   "source": "monument",
+   "name": "Bois"
+  },
+  {
+   "bare": 0,
+   "kind": "trebuchets",
+   "times": 37,
+   "amount": 37,
+   "source": "monument",
+   "name": "Trébuchets"
+  },
+  {
+   "bare": 0,
+   "kind": "nourriture",
+   "times": 35,
+   "amount": 2968,
+   "source": "monument",
+   "name": "Nourriture"
+  },
+  {
+   "bare": 0,
+   "kind": "or",
+   "times": 32,
+   "amount": 13098,
+   "source": "monument",
+   "name": "Or"
+  },
+  {
+   "bare": 0,
+   "kind": "onagres",
+   "times": 30,
+   "amount": 30,
+   "source": "monument",
+   "name": "Onagres"
+  },
+  {
+   "bare": 0,
+   "kind": "recolte-celeste",
+   "times": 5,
+   "amount": 0,
+   "source": "favour",
+   "name": "Récolte céleste d’Esmolas"
+  },
+  {
+   "bare": 0,
+   "kind": "inspiration-de-talandelle",
+   "times": 2,
+   "amount": 0,
+   "source": "favour",
+   "name": "Inspiration de Talandelle"
+  },
+  {
+   "bare": 0,
+   "kind": "faveur-de-yah",
+   "times": 1,
+   "amount": 0,
+   "source": "favour",
+   "name": "Faveur de Yah"
+  }
+ ],
+ "figures": {
+  "acresConjured": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "acresExplored": {
+   "value": 611,
+   "rank": 45,
+   "note": null
+  },
+  "acresLost": {
+   "value": 1732,
+   "rank": 42,
+   "note": null
+  },
+  "acresNet": {
+   "value": -470,
+   "rank": null,
+   "note": null
+  },
+  "acresPeak": {
+   "value": 1272,
+   "rank": 60,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1933,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "acresRazed": {
+   "value": 18,
+   "rank": 20,
+   "note": null
+  },
+  "acresShare": {
+   "value": 0.15663398287203673,
+   "rank": 69,
+   "note": null
+  },
+  "acresTaken": {
+   "value": 1262,
+   "rank": 53,
+   "note": null
+  },
+  "adviserExpeditions": {
+   "value": 3,
+   "rank": 58,
+   "note": null
+  },
+  "advisersDismissed": {
+   "value": 1,
+   "rank": 31,
+   "note": null
+  },
+  "advisersFound": {
+   "value": 13,
+   "rank": 41,
+   "note": null
+  },
+  "advisersHired": {
+   "value": 3,
+   "rank": 29,
+   "note": null
+  },
+  "advisersLost": {
+   "value": 8,
+   "rank": 27,
+   "note": null
+  },
+  "aidFoodReceived": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "aidFoodSent": {
+   "value": 3257,
+   "rank": 61,
+   "note": null
+  },
+  "aidGoldReceived": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "aidGoldSent": {
+   "value": 104500,
+   "rank": 25,
+   "note": null
+  },
+  "aidReceived": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "aidSent": {
+   "value": 6,
+   "rank": 36,
+   "note": null
+  },
+  "aidWoodReceived": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "aidWoodSent": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "ambushAcres": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "ambushGold": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "anonymousActs": {
+   "value": 6,
+   "rank": 102,
+   "note": null
+  },
+  "archersKilled": {
+   "value": 374,
+   "rank": 60,
+   "note": null
+  },
+  "archersLost": {
+   "value": 3252,
+   "rank": 7,
+   "note": null
+  },
+  "armourForged": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "armourPeak": {
+   "value": 2555,
+   "rank": 58,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1922,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "armourStolen": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "armyPeak": {
+   "value": 11409,
+   "rank": 60,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1727,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "attacksMade": {
+   "value": 23,
+   "rank": 58,
+   "note": null
+  },
+  "attacksRepelled": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "attacksSuffered": {
+   "value": 33,
+   "rank": 35,
+   "note": null
+  },
+  "attacksWon": {
+   "value": 23,
+   "rank": 54,
+   "note": null
+  },
+  "barrelsForged": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "beggarsPeak": {
+   "value": 1283,
+   "rank": 102,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 20,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "biggestAttack": {
+   "value": 98,
+   "rank": 57,
+   "note": {
+    "against": {
+     "kind": "lordship",
+     "id": "lord_01M3THZYA3ESCMR9",
+     "name": "Légendaire"
+    },
+    "act": null,
+    "day": 1883,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "biggestHaul": {
+   "value": 651,
+   "rank": 114,
+   "note": {
+    "against": {
+     "kind": "lordship",
+     "id": "lord_01M3VJPJTSMB73NC",
+     "name": "Nogard"
+    },
+    "act": null,
+    "day": 1247,
+    "resource": "or",
+    "named": null,
+    "between": null
+   }
+  },
+  "buildingsBurned": {
+   "value": 4,
+   "rank": 32,
+   "note": null
+  },
+  "buildingsBurnedLost": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "built": {
+   "value": 4939,
+   "rank": 62,
+   "note": null
+  },
+  "campaignGold": {
+   "value": 1,
+   "rank": 69,
+   "note": null
+  },
+  "castlesBuilt": {
+   "value": 5,
+   "rank": 32,
+   "note": null
+  },
+  "combatMutations": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "comeback": {
+   "value": 387,
+   "rank": 28,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1922,
+    "resource": null,
+    "named": null,
+    "between": [
+     820,
+     1207
+    ]
+   }
+  },
+  "concentrationFullDays": {
+   "value": 263,
+   "rank": 15,
+   "note": null
+  },
+  "concentrationUsed": {
+   "value": 6236,
+   "rank": 23,
+   "note": null
+  },
+  "concentrationWasted": {
+   "value": 865,
+   "rank": 14,
+   "note": null
+  },
+  "contaminated": {
+   "value": 241,
+   "rank": 44,
+   "note": null
+  },
+  "cotePeak": {
+   "value": 55,
+   "rank": 80,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1923,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "crownings": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "cursesPeak": {
+   "value": 4,
+   "rank": 5,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1837,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "daysCrowned": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "daysDuke": {
+   "value": 1887,
+   "rank": 3,
+   "note": null
+  },
+  "daysFirst": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "daysFirstKingdom": {
+   "value": 81,
+   "rank": 76,
+   "note": null
+  },
+  "daysTopTen": {
+   "value": 6,
+   "rank": 39,
+   "note": null
+  },
+  "daysTopThree": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "deadliestBattle": {
+   "value": 1068,
+   "rank": 41,
+   "note": {
+    "against": {
+     "kind": "lordship",
+     "id": "lord_01M5324RKTAM3DHB",
+     "name": "Mysteri Land"
+    },
+    "act": null,
+    "day": 1445,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "defenseExp": {
+   "value": 1544,
+   "rank": 45,
+   "note": null
+  },
+  "demolished": {
+   "value": 2106,
+   "rank": 66,
+   "note": null
+  },
+  "desertions": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "dishonourableAttacks": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "distributions": {
+   "value": 4,
+   "rank": 55,
+   "note": null
+  },
+  "divineAdvisers": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "divineGifts": {
+   "value": 215,
+   "rank": 19,
+   "note": null
+  },
+  "efficiencyFullDays": {
+   "value": 1169,
+   "rank": 13,
+   "note": null
+  },
+  "efficiencyUsed": {
+   "value": 2383,
+   "rank": 56,
+   "note": null
+  },
+  "efficiencyWasted": {
+   "value": 3416,
+   "rank": 15,
+   "note": null
+  },
+  "elitesKilled": {
+   "value": 1859,
+   "rank": 66,
+   "note": null
+  },
+  "elitesLost": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "elitesPeak": {
+   "value": 1207,
+   "rank": 100,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1707,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "enginesDestroyed": {
+   "value": 352,
+   "rank": 43,
+   "note": null
+  },
+  "enginesForged": {
+   "value": 2572,
+   "rank": 27,
+   "note": null
+  },
+  "enginesLost": {
+   "value": 356,
+   "rank": 37,
+   "note": null
+  },
+  "enginesLostToThieves": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "enginesPeak": {
+   "value": 2295,
+   "rank": 27,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1882,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "enginesStolen": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "exodesMade": {
+   "value": 2,
+   "rank": 16,
+   "note": null
+  },
+  "expStolen": {
+   "value": 232,
+   "rank": 42,
+   "note": null
+  },
+  "favouriteAttack": {
+   "value": 14,
+   "rank": 64,
+   "note": {
+    "against": null,
+    "act": {
+     "family": "attack",
+     "key": "traditionnelle",
+     "label": "Traditionelle"
+    },
+    "day": null,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "favouriteOwnSpell": {
+   "value": 1856,
+   "rank": 1,
+   "note": {
+    "against": null,
+    "act": {
+     "family": "spell",
+     "key": "pot-d-or-lumiere",
+     "label": "Pot d’or"
+    },
+    "day": null,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "favouriteSpell": {
+   "value": 259,
+   "rank": 4,
+   "note": {
+    "against": null,
+    "act": {
+     "family": "spell",
+     "key": "illumination-lumiere",
+     "label": "Illumination"
+    },
+    "day": null,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "favouriteTheft": {
+   "value": 56,
+   "rank": 104,
+   "note": {
+    "against": null,
+    "act": {
+     "family": "theft",
+     "key": "kidnapping",
+     "label": "Kidnapping"
+    },
+    "day": null,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "favouriteVictim": {
+   "value": 40,
+   "rank": 87,
+   "note": {
+    "against": {
+     "kind": "lordship",
+     "id": "lord_01M4BJQB19EPTSH9",
+     "name": "Krayzee Town"
+    },
+    "act": null,
+    "day": null,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "fiercestDuel": {
+   "value": 8,
+   "rank": 35,
+   "note": {
+    "against": {
+     "kind": "lordship",
+     "id": "lord_01M3SRAYP133X7GZ",
+     "name": "Baldo-au-gré-du-vent"
+    },
+    "act": null,
+    "day": null,
+    "resource": null,
+    "named": null,
+    "between": [
+     4,
+     4
+    ]
+   }
+  },
+  "foaled": {
+   "value": 23038,
+   "rank": 49,
+   "note": null
+  },
+  "foodConjured": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "foodGiven": {
+   "value": 190000,
+   "rank": 57,
+   "note": null
+  },
+  "foodPeak": {
+   "value": 118576,
+   "rank": 27,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1933,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "foodPoisoned": {
+   "value": 156,
+   "rank": 29,
+   "note": null
+  },
+  "foodProduced": {
+   "value": 4231336,
+   "rank": 52,
+   "note": null
+  },
+  "foodRobbed": {
+   "value": 930,
+   "rank": 87,
+   "note": null
+  },
+  "foodSpoiled": {
+   "value": 710954,
+   "rank": 16,
+   "note": null
+  },
+  "foodStolen": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "fortificationsPeak": {
+   "value": 71,
+   "rank": 64,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1836,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "giftsShare": {
+   "value": 0.13100154340520043,
+   "rank": 61,
+   "note": null
+  },
+  "goldConjured": {
+   "value": 7432371,
+   "rank": 1,
+   "note": null
+  },
+  "goldGiven": {
+   "value": 3716734,
+   "rank": 32,
+   "note": null
+  },
+  "goldPeak": {
+   "value": 1971026,
+   "rank": 18,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1922,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "goldProduced": {
+   "value": 42908974,
+   "rank": 53,
+   "note": null
+  },
+  "goldRobbed": {
+   "value": 185055,
+   "rank": 68,
+   "note": null
+  },
+  "goldStolen": {
+   "value": 1565,
+   "rank": 114,
+   "note": null
+  },
+  "guerriersKilled": {
+   "value": 3166,
+   "rank": 41,
+   "note": null
+  },
+  "guerriersLost": {
+   "value": 256,
+   "rank": 76,
+   "note": null
+  },
+  "homeDays": {
+   "value": 1928,
+   "rank": 24,
+   "note": null
+  },
+  "homeShare": {
+   "value": 0.9968976215098242,
+   "rank": 83,
+   "note": null
+  },
+  "horsesKilled": {
+   "value": 4037,
+   "rank": 53,
+   "note": null
+  },
+  "horsesLost": {
+   "value": 3031,
+   "rank": 54,
+   "note": null
+  },
+  "horsesLostToThieves": {
+   "value": 955,
+   "rank": 23,
+   "note": null
+  },
+  "horsesPeak": {
+   "value": 2800,
+   "rank": 65,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1833,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "horsesStolen": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "intelShared": {
+   "value": 632,
+   "rank": 4,
+   "note": null
+  },
+  "intraAcresDestroyed": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "intraAcresLost": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "intraMade": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "killRatio": {
+   "value": 0.9561390422199015,
+   "rank": 36,
+   "note": null
+  },
+  "killsShare": {
+   "value": 0.13446488890753835,
+   "rank": 76,
+   "note": null
+  },
+  "kingdomBanners": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "kingdomMoves": {
+   "value": 1,
+   "rank": 26,
+   "note": null
+  },
+  "longestPeace": {
+   "value": 429,
+   "rank": 12,
+   "note": null
+  },
+  "longestService": {
+   "value": 1369,
+   "rank": 15,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 564,
+    "resource": null,
+    "named": "Derik",
+    "between": null
+   }
+  },
+  "lossStreak": {
+   "value": 3,
+   "rank": 71,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 645,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "mageDuels": {
+   "value": 2,
+   "rank": 58,
+   "note": null
+  },
+  "mageExperience": {
+   "value": 48830,
+   "rank": 35,
+   "note": null
+  },
+  "mageThiefWon": {
+   "value": 2,
+   "rank": 20,
+   "note": null
+  },
+  "magicDrained": {
+   "value": 1,
+   "rank": 27,
+   "note": null
+  },
+  "marketEarned": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "marketSpent": {
+   "value": 546900,
+   "rank": 56,
+   "note": null
+  },
+  "marketTrades": {
+   "value": 10,
+   "rank": 83,
+   "note": null
+  },
+  "maxDayClimb": {
+   "value": 433,
+   "rank": 7,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1922,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "maxDayDrop": {
+   "value": 167,
+   "rank": 47,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1445,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "monumentsPeak": {
+   "value": 1,
+   "rank": 71,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 21,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "objectivesFed": {
+   "value": 0.25660889132452563,
+   "rank": 26,
+   "note": null
+  },
+  "offenseExp": {
+   "value": 3703,
+   "rank": 53,
+   "note": null
+  },
+  "offenseStreak": {
+   "value": 23,
+   "rank": 25,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1921,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "orders": {
+   "value": 5157,
+   "rank": 30,
+   "note": null
+  },
+  "ownSpellRate": {
+   "value": 0.9365793780687398,
+   "rank": 20,
+   "note": null
+  },
+  "ownSpellsCast": {
+   "value": 2444,
+   "rank": 1,
+   "note": null
+  },
+  "ownSpellsLanded": {
+   "value": 2289,
+   "rank": 1,
+   "note": null
+  },
+  "peaceAttacks": {
+   "value": 2,
+   "rank": 88,
+   "note": null
+  },
+  "peasantsFled": {
+   "value": 17170,
+   "rank": 35,
+   "note": null
+  },
+  "peasantsKidnapped": {
+   "value": 659,
+   "rank": 75,
+   "note": null
+  },
+  "peasantsLostToThieves": {
+   "value": 2116,
+   "rank": 53,
+   "note": null
+  },
+  "populationPeak": {
+   "value": 15101,
+   "rank": 63,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1727,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "powderKills": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "raidConcentration": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "raidGold": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "raidGoldLost": {
+   "value": 17270,
+   "rank": 45,
+   "note": null
+  },
+  "raidsWon": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "refusals": {
+   "value": 16,
+   "rank": 77,
+   "note": null
+  },
+  "repelRate": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "reputationHigh": {
+   "value": 342,
+   "rank": 60,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1908,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "reputationLow": {
+   "value": -98,
+   "rank": 40,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 360,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "reserveGoldDistributed": {
+   "value": 2250000,
+   "rank": 38,
+   "note": null
+  },
+  "ringCharged": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "ringRecharged": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "ringUsed": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "royalCast": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "savedByGods": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "sciencesTotal": {
+   "value": 61,
+   "rank": 37,
+   "note": null
+  },
+  "sentinellesKilled": {
+   "value": 1010,
+   "rank": 64,
+   "note": null
+  },
+  "sentinellesLost": {
+   "value": 3195,
+   "rank": 15,
+   "note": null
+  },
+  "siegesWon": {
+   "value": 7,
+   "rank": 43,
+   "note": null
+  },
+  "spellAcres": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "spellBuildings": {
+   "value": 46,
+   "rank": 28,
+   "note": null
+  },
+  "spellBuildingsLost": {
+   "value": 217,
+   "rank": 12,
+   "note": null
+  },
+  "spellDefenceRate": {
+   "value": 0.6775147928994083,
+   "rank": 20,
+   "note": null
+  },
+  "spellPeasants": {
+   "value": 6819,
+   "rank": 5,
+   "note": null
+  },
+  "spellPeasantsKilled": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "spellRate": {
+   "value": 0.6993569131832797,
+   "rank": 14,
+   "note": null
+  },
+  "spellsCast": {
+   "value": 622,
+   "rank": 11,
+   "note": null
+  },
+  "spellsLanded": {
+   "value": 435,
+   "rank": 9,
+   "note": null
+  },
+  "spellsReceived": {
+   "value": 338,
+   "rank": 35,
+   "note": null
+  },
+  "spellsReflected": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "spellsResisted": {
+   "value": 229,
+   "rank": 14,
+   "note": null
+  },
+  "spellUnits": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "spellUnitsLost": {
+   "value": 199,
+   "rank": 19,
+   "note": null
+  },
+  "sphereGiven": {
+   "value": 10,
+   "rank": 100,
+   "note": null
+  },
+  "spiedOn": {
+   "value": 576,
+   "rank": 21,
+   "note": null
+  },
+  "spyingLanded": {
+   "value": 635,
+   "rank": 6,
+   "note": null
+  },
+  "spyingMade": {
+   "value": 1101,
+   "rank": 5,
+   "note": null
+  },
+  "spyingRate": {
+   "value": 0.5767484105358764,
+   "rank": 31,
+   "note": null
+  },
+  "starved": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "suicideAttacks": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "targetSize": {
+   "value": 1.108277951827678,
+   "rank": 3,
+   "note": null
+  },
+  "tavernBets": {
+   "value": 6,
+   "rank": 26,
+   "note": null
+  },
+  "tavernNet": {
+   "value": 42,
+   "rank": 27,
+   "note": null
+  },
+  "tavernWinRate": {
+   "value": 0.16666666666666666,
+   "rank": 31,
+   "note": null
+  },
+  "theftDefenceRate": {
+   "value": 0.4877750611246944,
+   "rank": 25,
+   "note": null
+  },
+  "theftRate": {
+   "value": 0.5785219399538106,
+   "rank": 74,
+   "note": null
+  },
+  "thefts": {
+   "value": 866,
+   "rank": 56,
+   "note": null
+  },
+  "theftsFoiled": {
+   "value": 399,
+   "rank": 45,
+   "note": null
+  },
+  "theftsIntercepted": {
+   "value": 40,
+   "rank": 55,
+   "note": null
+  },
+  "theftsSucceeded": {
+   "value": 501,
+   "rank": 53,
+   "note": null
+  },
+  "theftsSuffered": {
+   "value": 818,
+   "rank": 52,
+   "note": null
+  },
+  "theftsUnmasked": {
+   "value": 587,
+   "rank": 49,
+   "note": null
+  },
+  "thievesCorrupted": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "thievesKilled": {
+   "value": 45,
+   "rank": 57,
+   "note": null
+  },
+  "thievesKilledDefending": {
+   "value": 4774,
+   "rank": 55,
+   "note": null
+  },
+  "thievesLost": {
+   "value": 70,
+   "rank": 61,
+   "note": null
+  },
+  "thievesLostStealing": {
+   "value": 6943,
+   "rank": 35,
+   "note": null
+  },
+  "thievesPeak": {
+   "value": 1637,
+   "rank": 39,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1729,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "trackAttacks": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "traditionalWon": {
+   "value": 14,
+   "rank": 45,
+   "note": null
+  },
+  "trained": {
+   "value": 26625,
+   "rank": 62,
+   "note": null
+  },
+  "troopsAwayPeak": {
+   "value": 3593,
+   "rank": 74,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1921,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "unitsDisbanded": {
+   "value": 4949,
+   "rank": 63,
+   "note": null
+  },
+  "unitsKilled": {
+   "value": 6409,
+   "rank": 56,
+   "note": null
+  },
+  "unitsLost": {
+   "value": 6703,
+   "rank": 48,
+   "note": null
+  },
+  "unitsSabotaged": {
+   "value": 5,
+   "rank": 46,
+   "note": null
+  },
+  "unitsSabotagedLost": {
+   "value": 10,
+   "rank": 60,
+   "note": null
+  },
+  "vigilantDays": {
+   "value": 1,
+   "rank": 40,
+   "note": null
+  },
+  "wallsDestroyed": {
+   "value": 144,
+   "rank": 13,
+   "note": null
+  },
+  "wallsLost": {
+   "value": 68,
+   "rank": 31,
+   "note": null
+  },
+  "warAcresLost": {
+   "value": 1610,
+   "rank": 20,
+   "note": null
+  },
+  "warAcresTaken": {
+   "value": 1182,
+   "rank": 38,
+   "note": null
+  },
+  "warAcresWon": {
+   "value": 787,
+   "rank": 30,
+   "note": null
+  },
+  "warAttacks": {
+   "value": 22,
+   "rank": 33,
+   "note": null
+  },
+  "warBonusAcres": {
+   "value": 168,
+   "rank": 39,
+   "note": null
+  },
+  "warBulwark": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "warCarried": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "warGoldWon": {
+   "value": 4932795,
+   "rank": 34,
+   "note": null
+  },
+  "warIntel": {
+   "value": 494,
+   "rank": 2,
+   "note": null
+  },
+  "warsDeclared": {
+   "value": 4,
+   "rank": 26,
+   "note": null
+  },
+  "warsLost": {
+   "value": 6,
+   "rank": 7,
+   "note": null
+  },
+  "warSpellsLanded": {
+   "value": 291,
+   "rank": 3,
+   "note": null
+  },
+  "warsReceived": {
+   "value": 6,
+   "rank": 4,
+   "note": null
+  },
+  "warsWon": {
+   "value": 4,
+   "rank": 25,
+   "note": null
+  },
+  "warTheftsSucceeded": {
+   "value": 260,
+   "rank": 36,
+   "note": null
+  },
+  "warTops": {
+   "value": 5,
+   "rank": 4,
+   "note": null
+  },
+  "warUnitsKilled": {
+   "value": 5862,
+   "rank": 46,
+   "note": null
+  },
+  "warUnitsLost": {
+   "value": 6465,
+   "rank": 41,
+   "note": null
+  },
+  "winRate": {
+   "value": 1,
+   "rank": 1,
+   "note": null
+  },
+  "winStreak": {
+   "value": 2,
+   "rank": 98,
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 706,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  "woodConjured": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "woodGiven": {
+   "value": 330010,
+   "rank": 46,
+   "note": null
+  },
+  "woodProduced": {
+   "value": 3660994,
+   "rank": 28,
+   "note": null
+  },
+  "woodRobbed": {
+   "value": 63948,
+   "rank": 10,
+   "note": null
+  },
+  "woodStolen": {
+   "value": 0,
+   "rank": null,
+   "note": null
+  },
+  "worstEnemy": {
+   "value": 43,
+   "rank": 76,
+   "note": {
+    "against": {
+     "kind": "lordship",
+     "id": "lord_01M3T8MWKAB6JS66",
+     "name": "Kirkland"
+    },
+    "act": null,
+    "day": null,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  }
+ },
+ "medians": {
+  "built": 3727,
+  "foaled": 8928,
+  "orders": 3120,
+  "thefts": 743,
+  "aidSent": 3,
+  "spiedOn": 299,
+  "starved": 0,
+  "trained": 24424,
+  "warTops": 0,
+  "warsWon": 2,
+  "winRate": 0.9375,
+  "acresNet": -44,
+  "armyPeak": 10903,
+  "comeback": 204,
+  "cotePeak": 60,
+  "daysDuke": 0,
+  "foodPeak": 61551,
+  "goldPeak": 1140079,
+  "homeDays": 870,
+  "raidGold": 0,
+  "raidsWon": 0,
+  "refusals": 20,
+  "ringPeak": 80,
+  "ringUsed": 557,
+  "warIntel": 53,
+  "warsLost": 2,
+  "acresLost": 831,
+  "acresPeak": 1199,
+  "crownings": 0,
+  "daysFirst": 0,
+  "expStolen": 9,
+  "foodGiven": 100842,
+  "goldGiven": 580000,
+  "homeShare": 1,
+  "intraMade": 0,
+  "killRatio": 1.0033378439332432,
+  "mageDuels": 2,
+  "repelRate": 0.06896551724137931,
+  "royalCast": 0,
+  "siegesWon": 3,
+  "spellRate": 0.4820359281437126,
+  "tavernNet": 0,
+  "theftRate": 0.6068702290076335,
+  "unitsLost": 4598,
+  "wallsLost": 8,
+  "winStreak": 4,
+  "woodGiven": 149253,
+  "acresRazed": 0,
+  "acresShare": 0.18134656591857448,
+  "acresTaken": 900,
+  "ambushGold": 0,
+  "armourPeak": 1920,
+  "attacksWon": 18,
+  "cursesPeak": 2,
+  "daysTopTen": 0,
+  "defenseExp": 685,
+  "demolished": 2106,
+  "desertions": 0,
+  "elitesLost": 1510,
+  "elitesPeak": 4144,
+  "exodesMade": 1,
+  "foodRobbed": 2603,
+  "foodStolen": 919,
+  "giftsShare": 0.14,
+  "goldRobbed": 205294,
+  "goldStolen": 386107,
+  "horsesLost": 1674,
+  "horsesPeak": 2800,
+  "killsShare": 0.17340701407755002,
+  "lossStreak": 4,
+  "maxDayDrop": 125,
+  "offenseExp": 2481,
+  "spellAcres": 0,
+  "spellUnits": 0,
+  "spellsCast": 166,
+  "spyingMade": 282,
+  "spyingRate": 0.5353634577603144,
+  "targetSize": 0.9932440038795256,
+  "tavernBets": 2,
+  "warAttacks": 13,
+  "warBulwark": 0,
+  "warCarried": 0,
+  "warGoldWon": 1474900,
+  "woodRobbed": 5293,
+  "woodStolen": 4873,
+  "worstEnemy": 52,
+  "aidFoodSent": 2750,
+  "aidGoldSent": 6666,
+  "aidReceived": 2,
+  "aidWoodSent": 0,
+  "ambushAcres": 0,
+  "archersLost": 11,
+  "attacksMade": 20,
+  "beggarsPeak": 1821,
+  "biggestHaul": 10523,
+  "daysCrowned": 0,
+  "divineGifts": 26,
+  "enginesLost": 17,
+  "enginesPeak": 452,
+  "foodSpoiled": 286577,
+  "intelShared": 118,
+  "marketSpent": 404628,
+  "maxDayClimb": 150,
+  "powderKills": 0,
+  "ringCharged": 572,
+  "savedByGods": 0,
+  "sphereGiven": 69,
+  "thievesLost": 49,
+  "thievesPeak": 800,
+  "unitsKilled": 4890,
+  "warAcresWon": 239,
+  "advisersLost": 1,
+  "armourForged": 80,
+  "armourStolen": 0,
+  "campaignGold": 2,
+  "castlesBuilt": 2,
+  "contaminated": 121,
+  "daysTopThree": 0,
+  "elitesKilled": 1859,
+  "fiercestDuel": 6,
+  "foodConjured": 0,
+  "foodPoisoned": 0,
+  "foodProduced": 2443631,
+  "goldConjured": 0,
+  "goldProduced": 31297731,
+  "horsesKilled": 2666,
+  "horsesStolen": 62,
+  "kingdomMoves": 0,
+  "longestPeace": 213,
+  "mageThiefWon": 0,
+  "magicDrained": 0,
+  "marketEarned": 0,
+  "marketTrades": 24,
+  "ownSpellRate": 0.9096989966555183,
+  "peaceAttacks": 5,
+  "peasantsFled": 7102,
+  "raidGoldLost": 0,
+  "spellsLanded": 61,
+  "spyingLanded": 138,
+  "theftsFoiled": 266,
+  "trackAttacks": 0,
+  "vigilantDays": 0,
+  "warAcresLost": 431,
+  "warUnitsLost": 2915,
+  "warsDeclared": 2,
+  "warsReceived": 2,
+  "woodConjured": 0,
+  "woodProduced": 1247999,
+  "acresConjured": 0,
+  "acresExplored": 400,
+  "advisersFound": 6,
+  "advisersHired": 2,
+  "anonymousActs": 27,
+  "archersKilled": 298,
+  "barrelsForged": 0,
+  "biggestAttack": 86,
+  "distributions": 0,
+  "enginesForged": 492,
+  "enginesStolen": 0,
+  "guerriersLost": 460,
+  "monumentsPeak": 3,
+  "objectivesFed": 0.19777795110277196,
+  "offenseStreak": 12,
+  "ownSpellsCast": 403,
+  "reputationLow": -28,
+  "ringRecharged": 276,
+  "sciencesTotal": 31,
+  "spellPeasants": 0,
+  "tavernWinRate": 0.4117647058823529,
+  "thievesKilled": 26,
+  "warAcresTaken": 534,
+  "warBonusAcres": 84,
+  "divineAdvisers": 0,
+  "efficiencyUsed": 2115,
+  "favouriteSpell": 21,
+  "favouriteTheft": 234,
+  "intraAcresLost": 0,
+  "intraFavourite": 0,
+  "kingdomBanners": 0,
+  "longestService": 456,
+  "mageExperience": 14467,
+  "populationPeak": 14689,
+  "reputationHigh": 270,
+  "spellBuildings": 0,
+  "spellUnitsLost": 0,
+  "spellsReceived": 170,
+  "spellsResisted": 80,
+  "suicideAttacks": 0,
+  "theftsSuffered": 625,
+  "theftsUnmasked": 440,
+  "traditionalWon": 10,
+  "troopsAwayPeak": 4105,
+  "unitsDisbanded": 4272,
+  "unitsSabotaged": 1,
+  "wallsDestroyed": 3,
+  "warUnitsKilled": 3466,
+  "aidFoodReceived": 0,
+  "aidGoldReceived": 0,
+  "aidWoodReceived": 0,
+  "attacksRepelled": 1,
+  "attacksSuffered": 20,
+  "buildingsBurned": 0,
+  "combatMutations": 0,
+  "deadliestBattle": 723,
+  "favouriteAttack": 14,
+  "favouriteVictim": 60,
+  "guerriersKilled": 1462,
+  "ownSpellsLanded": 368,
+  "sentinellesLost": 597,
+  "spellsReflected": 0,
+  "theftsSucceeded": 407,
+  "warSpellsLanded": 27,
+  "daysFirstKingdom": 129,
+  "efficiencyWasted": 1493,
+  "enginesDestroyed": 125,
+  "spellDefenceRate": 0.42028985507246375,
+  "theftDefenceRate": 0.377431906614786,
+  "thievesCorrupted": 0,
+  "advisersDismissed": 0,
+  "concentrationUsed": 3708,
+  "favouriteOwnSpell": 149,
+  "peasantsKidnapped": 1065,
+  "raidConcentration": 0,
+  "sentinellesKilled": 884,
+  "theftsIntercepted": 25,
+  "adviserExpeditions": 2,
+  "efficiencyFullDays": 480,
+  "fortificationsPeak": 66,
+  "spellBuildingsLost": 8,
+  "unitsSabotagedLost": 6,
+  "warTheftsSucceeded": 135,
+  "buildingsBurnedLost": 1,
+  "concentrationWasted": 145,
+  "horsesLostToThieves": 0,
+  "intraAcresDestroyed": 0,
+  "spellPeasantsKilled": 0,
+  "thievesLostStealing": 1710,
+  "dishonourableAttacks": 0,
+  "enginesLostToThieves": 0,
+  "concentrationFullDays": 50,
+  "peasantsLostToThieves": 1400,
+  "reserveGoldDistributed": 0,
+  "thievesKilledDefending": 3745
+ },
+ "acts": [
+  {
+   "act": {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   "made": 14,
+   "landed": 14,
+   "amount": 701
+  },
+  {
+   "act": {
+    "family": "attack",
+    "key": "siege",
+    "label": "Siège"
+   },
+   "made": 7,
+   "landed": 7,
+   "amount": 440
+  },
+  {
+   "act": {
+    "family": "attack",
+    "key": "mageVoleur",
+    "label": "Mage-voleur"
+   },
+   "made": 2,
+   "landed": 2,
+   "amount": 121
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "pot-d-or-lumiere",
+    "label": "Pot d’or"
+   },
+   "made": 1856,
+   "landed": 1752,
+   "amount": 7393544
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "etincelle-lumiere",
+    "label": "Étincelle"
+   },
+   "made": 522,
+   "landed": 488,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "arc-divin-lumiere",
+    "label": "Arc divin"
+   },
+   "made": 22,
+   "landed": 17,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "pot-d-or-ii-lumiere",
+    "label": "Pot d’or II"
+   },
+   "made": 14,
+   "landed": 4,
+   "amount": 38827
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "aura-lumineuse-i-lumiere",
+    "label": "Aura lumineuse I"
+   },
+   "made": 12,
+   "landed": 11,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "etalon-de-lumiere-lumiere",
+    "label": "Étalon de lumière"
+   },
+   "made": 10,
+   "landed": 10,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "acte-noble",
+    "label": "Acte noble"
+   },
+   "made": 5,
+   "landed": 5,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "revelation-lumiere",
+    "label": "Révélation"
+   },
+   "made": 3,
+   "landed": 2,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "illumination-lumiere",
+    "label": "Illumination"
+   },
+   "made": 259,
+   "landed": 215,
+   "amount": 6819
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "boule-de-cristal",
+    "label": "Boule de cristal"
+   },
+   "made": 170,
+   "landed": 86,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "clairvoyance",
+    "label": "Clairvoyance"
+   },
+   "made": 106,
+   "landed": 70,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "boule-de-lumiere-lumiere",
+    "label": "Boule de lumière"
+   },
+   "made": 58,
+   "landed": 40,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "foudre-i-lumiere",
+    "label": "Foudre I"
+   },
+   "made": 21,
+   "landed": 17,
+   "amount": 46
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "main-d-abondance-elfe-noble",
+    "label": "Main d’abondance"
+   },
+   "made": 6,
+   "landed": 6,
+   "amount": 52000
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "eblouissement-lumiere",
+    "label": "Éblouissement"
+   },
+   "made": 2,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "informationsMilitaires",
+    "label": "Informations militaires"
+   },
+   "made": 310,
+   "landed": 212,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "informationVille",
+    "label": "Information ville"
+   },
+   "made": 133,
+   "landed": 81,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "informationConseillers",
+    "label": "Information conseillers"
+   },
+   "made": 116,
+   "landed": 47,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "informationCommandement",
+    "label": "Information commandement"
+   },
+   "made": 102,
+   "landed": 52,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "informationMage",
+    "label": "Information mage"
+   },
+   "made": 89,
+   "landed": 45,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "kidnapping",
+    "label": "Kidnapping"
+   },
+   "made": 56,
+   "landed": 40,
+   "amount": 659
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "objetsMagiques",
+    "label": "Vol des objets magiques"
+   },
+   "made": 22,
+   "landed": 7,
+   "amount": 232
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "rumeursDeGuerre",
+    "label": "Rumeurs de guerre"
+   },
+   "made": 16,
+   "landed": 2,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   },
+   "made": 5,
+   "landed": 3,
+   "amount": 1565
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "pyromane",
+    "label": "Pyromane"
+   },
+   "made": 5,
+   "landed": 5,
+   "amount": 4
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "souillure",
+    "label": "Souillure"
+   },
+   "made": 5,
+   "landed": 3,
+   "amount": 156
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "attentat",
+    "label": "Attentat contre le mage"
+   },
+   "made": 3,
+   "landed": 1,
+   "amount": 1
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "sabotage",
+    "label": "Sabotage"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 5
+  },
+  {
+   "act": {
+    "family": "theft",
+    "key": "rumeurs",
+    "label": "Rumeurs"
+   },
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "records": [
+  {
+   "record": "mostOrdersDay",
+   "place": 6,
+   "value": 81,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 29,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  },
+  {
+   "record": "biggestClimb",
+   "place": 7,
+   "value": 433,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "note": {
+    "against": null,
+    "act": null,
+    "day": 1922,
+    "resource": null,
+    "named": null,
+    "between": null
+   }
+  }
+ ],
+ "wars": [
+  {
+   "id": "rel_01M9XH7D36SQGED9",
+   "starts": 1834,
+   "endedOn": 1922,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "2:8",
+      "name": "Les Cinq Bannières"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 1631,
+     "unitsKilled": 7623
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 1764,
+     "unitsKilled": 9211
+    }
+   }
+  },
+  {
+   "id": "rel_01M9K0RTAY6D8YT6",
+   "starts": 1736,
+   "endedOn": 1756,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:10",
+      "name": "Les boulangers"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 920,
+     "unitsKilled": 3667
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 448,
+     "unitsKilled": 4318
+    }
+   }
+  },
+  {
+   "id": "rel_01M946PNJY0JQG9V",
+   "starts": 1597,
+   "endedOn": 1620,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 688,
+     "unitsKilled": 3464
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:6",
+      "name": "The Bad Boys"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 491,
+     "unitsKilled": 2985
+    }
+   }
+  },
+  {
+   "id": "rel_01M8EZC6EA00H8C9",
+   "starts": 1400,
+   "endedOn": 1445,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 741,
+     "unitsKilled": 3344
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "2:7",
+      "name": "Les Vrais"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 745,
+     "unitsKilled": 5201
+    }
+   }
+  },
+  {
+   "id": "rel_01M7QFC29DTX9794",
+   "starts": 1181,
+   "endedOn": 1283,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "2:1",
+      "name": "Les déserteurs"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 501,
+     "unitsKilled": 2488
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 742,
+     "unitsKilled": 6901
+    }
+   }
+  },
+  {
+   "id": "rel_01M72GWNDZQZ9E7Q",
+   "starts": 985,
+   "endedOn": 1030,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:9",
+      "name": "The New Birth"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 670,
+     "unitsKilled": 3864
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 619,
+     "unitsKilled": 3964
+    }
+   }
+  },
+  {
+   "id": "rel_01M6PCQVAZH95BVG",
+   "starts": 872,
+   "endedOn": 914,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 459,
+     "unitsKilled": 2437
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:6",
+      "name": "The Bad Boys"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 686,
+     "unitsKilled": 3495
+    }
+   }
+  },
+  {
+   "id": "rel_01M602HWJNGRB1F4",
+   "starts": 664,
+   "endedOn": 750,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:7",
+      "name": "Pipi-Caca-Couilles"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 655,
+     "unitsKilled": 4976
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 533,
+     "unitsKilled": 4929
+    }
+   }
+  },
+  {
+   "id": "rel_01M56F59DMPX9R7K",
+   "starts": 425,
+   "endedOn": 499,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 642,
+     "unitsKilled": 3181
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:6",
+      "name": "The Bad Boys"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 474,
+     "unitsKilled": 3316
+    }
+   }
+  },
+  {
+   "id": "rel_01M4MCMS6GX1TTZ7",
+   "starts": 257,
+   "endedOn": 284,
+   "by": "objectifs",
+   "sides": {
+    "declarer": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:8",
+      "name": "Pot8to"
+     },
+     "banner": null,
+     "verdict": "victoire",
+     "acresTaken": 346,
+     "unitsKilled": 1459
+    },
+    "receiver": {
+     "kingdom": {
+      "kind": "kingdom",
+      "id": "1:1",
+      "name": "The One"
+     },
+     "banner": null,
+     "verdict": "defaite",
+     "acresTaken": 167,
+     "unitsKilled": 2200
+    }
+   }
+  }
+ ]
+}

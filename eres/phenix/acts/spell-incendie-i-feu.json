@@ -1,0 +1,578 @@
+{
+ "key": "spell-incendie-i-feu",
+ "act": {
+  "family": "spell",
+  "key": "incendie-i-feu",
+  "label": "Incendie I"
+ },
+ "unit": "buildings",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "buildings",
+   "amount": 420
+  }
+ ],
+ "made": 523,
+ "landed": 420,
+ "amount": 420,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 204,
+   "landed": 183,
+   "amount": 183
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 99,
+   "landed": 75,
+   "amount": 75
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 48,
+   "landed": 44,
+   "amount": 44
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 48,
+   "landed": 42,
+   "amount": 42
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 46,
+   "landed": 24,
+   "amount": 24
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 41,
+   "landed": 19,
+   "amount": 19
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 20,
+   "landed": 19,
+   "amount": 19
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 8,
+   "landed": 6,
+   "amount": 6
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7G52SZQX5S6N1",
+    "name": "Mithrandir"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 7,
+   "landed": 6,
+   "amount": 6
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2NHX7GZJFJB",
+    "name": "Terre Sauvage"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 1
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M49901MMRCBJXM",
+    "name": "L’uniyeux"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 1
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "founded": 20,
+   "made": 287,
+   "landed": 258,
+   "amount": 258
+  },
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 99,
+   "landed": 75,
+   "amount": 75
+  },
+  {
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "founded": 16,
+   "made": 94,
+   "landed": 66,
+   "amount": 66
+  },
+  {
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "founded": 11,
+   "made": 41,
+   "landed": 19,
+   "amount": 19
+  },
+  {
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "founded": 10,
+   "made": 2,
+   "landed": 2,
+   "amount": 2
+  }
+ ],
+ "best": [
+  {
+   "day": 72,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   }
+  },
+  {
+   "day": 72,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   }
+  },
+  {
+   "day": 72,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   }
+  },
+  {
+   "day": 72,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   }
+  },
+  {
+   "day": 72,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   }
+  },
+  {
+   "day": 75,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   }
+  },
+  {
+   "day": 76,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   }
+  },
+  {
+   "day": 76,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   }
+  },
+  {
+   "day": 76,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   }
+  },
+  {
+   "day": 76,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "gone",
+    "id": "lord_01M3ZXMKJTEFJY4P",
+    "name": "Ferron (partie au jour 845)"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 65,
+   "landed": 48
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M6BV9GGPX8F516",
+    "name": "Patoush"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 56,
+   "landed": 51
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 37,
+   "landed": 31
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SHT0822ZEA24",
+    "name": "R4zor"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 32,
+   "landed": 20
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 30,
+   "landed": 30
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 27,
+   "landed": 15
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 21,
+   "landed": 16
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4V24HWYFJX0W3",
+    "name": "Rydder"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 19,
+   "landed": 15
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 17,
+   "landed": 16
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M82G16CAC196S1",
+    "name": "34TH Poseidon"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 17,
+   "landed": 17
+  }
+ ]
+}

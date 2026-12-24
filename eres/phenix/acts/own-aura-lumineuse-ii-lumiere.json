@@ -1,0 +1,47 @@
+{
+ "key": "own-aura-lumineuse-ii-lumiere",
+ "act": {
+  "family": "own",
+  "key": "aura-lumineuse-ii-lumiere",
+  "label": "Aura lumineuse II"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 1,
+ "landed": 1,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "founded": 28,
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

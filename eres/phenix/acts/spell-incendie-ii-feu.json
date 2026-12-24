@@ -1,0 +1,578 @@
+{
+ "key": "spell-incendie-ii-feu",
+ "act": {
+  "family": "spell",
+  "key": "incendie-ii-feu",
+  "label": "Incendie II"
+ },
+ "unit": "buildings",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "buildings",
+   "amount": 2706
+  }
+ ],
+ "made": 629,
+ "landed": 539,
+ "amount": 2706,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 190,
+   "landed": 152,
+   "amount": 598
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 96,
+   "landed": 82,
+   "amount": 400
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 96,
+   "landed": 79,
+   "amount": 456
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 83,
+   "landed": 72,
+   "amount": 457
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 66,
+   "landed": 63,
+   "amount": 232
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 38,
+   "landed": 36,
+   "amount": 221
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 20,
+   "landed": 18,
+   "amount": 153
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 18,
+   "landed": 16,
+   "amount": 86
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 15,
+   "landed": 14,
+   "amount": 75
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 5,
+   "landed": 5,
+   "amount": 13
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 2,
+   "landed": 2,
+   "amount": 15
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "founded": 20,
+   "made": 390,
+   "landed": 333,
+   "amount": 1451
+  },
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 96,
+   "landed": 79,
+   "amount": 456
+  },
+  {
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "founded": 11,
+   "made": 83,
+   "landed": 72,
+   "amount": 457
+  },
+  {
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "founded": 16,
+   "made": 35,
+   "landed": 32,
+   "amount": 228
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 25,
+   "landed": 23,
+   "amount": 114
+  }
+ ],
+ "best": [
+  {
+   "day": 1511,
+   "amount": 19,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T4RADDQV8T86",
+    "name": "Eternal Forest"
+   }
+  },
+  {
+   "day": 1533,
+   "amount": 15,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   }
+  },
+  {
+   "day": 1652,
+   "amount": 15,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1800,
+   "amount": 14,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M7MYM74QSMA98B",
+    "name": "BonSwag"
+   }
+  },
+  {
+   "day": 1516,
+   "amount": 13,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   }
+  },
+  {
+   "day": 1533,
+   "amount": 13,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   }
+  },
+  {
+   "day": 1533,
+   "amount": 13,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   }
+  },
+  {
+   "day": 1644,
+   "amount": 13,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1644,
+   "amount": 13,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1800,
+   "amount": 13,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M7MYM74QSMA98B",
+    "name": "BonSwag"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M7REF8VDMTYEQ5",
+    "name": "The reBirth LegIon"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 67,
+   "landed": 64
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 51,
+   "landed": 42
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 39,
+   "landed": 29
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 39,
+   "landed": 27
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 35,
+   "landed": 19
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 32,
+   "landed": 30
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 31,
+   "landed": 29
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SHT0822ZEA24",
+    "name": "R4zor"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 25,
+   "landed": 24
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 25,
+   "landed": 22
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M7MYM74QSMA98B",
+    "name": "BonSwag"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 20,
+   "landed": 20
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "key": "own-armure-instantannee-gobelin",
+ "act": {
+  "family": "own",
+  "key": "armure-instantannee-gobelin",
+  "label": "Armure instantannée"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 91,
+ "landed": 63,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 89,
+   "landed": 62,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 2,
+   "landed": 1,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "founded": 7,
+   "made": 91,
+   "landed": 63,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

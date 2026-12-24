@@ -1,0 +1,21 @@
+/* The revival's guide pages, over archive.css. */
+.guide main { max-width: 860px; }
+.guide h2 { margin-top: 2em; border-bottom: 1px solid var(--edge); }
+.guide h3, .guide h4 { color: var(--parchment); font-weight: normal; margin: 1.6em 0 0.3em; }
+.guide li { margin: 0.25em 0; }
+/* The live guide's sizes: a section's crest at 48px, a race's portrait at 96px, an icon in a line of text no taller than the line. */
+.guide img { height: 20px; width: auto; vertical-align: -4px; }
+.guide .crested { display: flex; align-items: center; gap: 12px; padding-bottom: 6px; }
+.guide .crested img { width: 48px; height: 48px; object-fit: contain; flex: none; }
+.guide .crested img[src^='images/races/'] { width: 96px; height: 96px; }
+.guide .table { overflow-x: auto; }
+.guide table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.guide th, .guide td { border: 1px solid var(--edge); padding: 5px 9px; text-align: left; vertical-align: top; }
+.guide th { color: var(--gold); font-weight: normal; background: var(--panel); }
+.guide .mid { text-align: center; }
+.guide-menu { font-size: 14px; line-height: 1.35; }
+.guide-menu nav { padding: 6px 10px 24px; }
+.guide-menu h2 { font-size: 13px; margin: 1.1em 0 0.3em; color: var(--ink-soft); }
+.guide-menu ul { list-style: none; margin: 0; padding: 0; }
+.guide-menu li { margin: 0.35em 0; }
+.guide-menu a { text-decoration: none; }

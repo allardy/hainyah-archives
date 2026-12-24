@@ -1,0 +1,466 @@
+{
+ "key": "spell-incendie-iii-feu",
+ "act": {
+  "family": "spell",
+  "key": "incendie-iii-feu",
+  "label": "Incendie III"
+ },
+ "unit": "buildings",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "buildings",
+   "amount": 183
+  }
+ ],
+ "made": 39,
+ "landed": 37,
+ "amount": 183,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 18,
+   "landed": 18,
+   "amount": 89
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 15,
+   "landed": 14,
+   "amount": 71
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 13
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 2,
+   "landed": 1,
+   "amount": 4
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 6
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "founded": 20,
+   "made": 33,
+   "landed": 32,
+   "amount": 160
+  },
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 3,
+   "landed": 3,
+   "amount": 13
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 3,
+   "landed": 2,
+   "amount": 10
+  }
+ ],
+ "best": [
+  {
+   "day": 1806,
+   "amount": 7,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   }
+  },
+  {
+   "day": 1821,
+   "amount": 7,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   }
+  },
+  {
+   "day": 1463,
+   "amount": 6,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   }
+  },
+  {
+   "day": 1736,
+   "amount": 6,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   }
+  },
+  {
+   "day": 1782,
+   "amount": 6,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4SC8MEHMX45G6",
+    "name": "The Element"
+   }
+  },
+  {
+   "day": 1463,
+   "amount": 5,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   }
+  },
+  {
+   "day": 1463,
+   "amount": 5,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   }
+  },
+  {
+   "day": 1463,
+   "amount": 5,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   }
+  },
+  {
+   "day": 1463,
+   "amount": 5,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   }
+  },
+  {
+   "day": 1463,
+   "amount": 5,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 12,
+   "landed": 12
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4B0TY5YRXM5WR",
+    "name": "Pano"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 8,
+   "landed": 8
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 6,
+   "landed": 6
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 4,
+   "landed": 4
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4BJQB19EPTSH9",
+    "name": "Krayzee Town"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 2,
+   "landed": 2
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4V24HWYFJX0W3",
+    "name": "Rydder"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 2,
+   "landed": 1
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1,
+   "landed": 1
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 1,
+   "landed": 0
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 1,
+   "landed": 1
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 1,
+   "landed": 1
+  }
+ ]
+}

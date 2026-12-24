@@ -1,0 +1,616 @@
+{
+ "id": "rel_01M6YWE5DAACKC4E",
+ "starts": 951,
+ "endedOn": 1055,
+ "by": "temps",
+ "sides": {
+  "declarer": {
+   "kingdom": {
+    "kind": "kingdom",
+    "id": "2:9",
+    "name": "Le Jeu"
+   },
+   "banner": "banners/2-9-3.webp",
+   "verdict": "egalite",
+   "acresTaken": 0,
+   "unitsKilled": 0
+  },
+  "receiver": {
+   "kingdom": {
+    "kind": "kingdom",
+    "id": "1:7",
+    "name": "Pipi-Caca-Couilles"
+   },
+   "banner": "banners/1-7-1.webp",
+   "verdict": "egalite",
+   "acresTaken": 0,
+   "unitsKilled": 0
+  }
+ },
+ "objectives": {
+  "declarer": [
+   {
+    "code": "A1",
+    "target": 594,
+    "reached": false,
+    "progress": 0
+   },
+   {
+    "code": "T1",
+    "target": 12,
+    "reached": false,
+    "progress": 0
+   },
+   {
+    "code": "E2",
+    "target": 165,
+    "reached": false,
+    "progress": 0
+   }
+  ],
+  "receiver": [
+   {
+    "code": "A1",
+    "target": 594,
+    "reached": false,
+    "progress": 0
+   },
+   {
+    "code": "T1",
+    "target": 9,
+    "reached": false,
+    "progress": 0
+   },
+   {
+    "code": "D3",
+    "target": 49,
+    "reached": false,
+    "progress": 0
+   }
+  ]
+ },
+ "gifts": {
+  "declarer": [],
+  "receiver": []
+ },
+ "lords": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "side": "declarer",
+   "values": {
+    "buildingsBurned": 2,
+    "favouriteSpell": 8,
+    "favouriteTheft": 7,
+    "favouriteVictim": 9,
+    "foodPoisoned": 162,
+    "goldRobbed": 126457,
+    "objectivesFed": 0.75,
+    "spellRate": 0.625,
+    "spellsCast": 8,
+    "spellsLanded": 5,
+    "theftDefenceRate": 0.25806451612903225,
+    "theftRate": 0.2222222222222222,
+    "thefts": 18,
+    "theftsFoiled": 8,
+    "theftsSucceeded": 4,
+    "theftsSuffered": 31,
+    "theftsUnmasked": 5,
+    "thievesKilledDefending": 332,
+    "thievesLostStealing": 47,
+    "warAcresWon": 0,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 0,
+    "warIntel": 0,
+    "warTops": 1,
+    "worstEnemy": 23
+   },
+   "gifts": []
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3YGJBWEQGXCG4",
+    "name": "Couilles-sur-mer"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "side": "receiver",
+   "values": {
+    "anonymousActs": 7,
+    "biggestHaul": 9401,
+    "buildingsBurnedLost": 2,
+    "favouriteTheft": 68,
+    "favouriteVictim": 24,
+    "foodRobbed": 162,
+    "goldStolen": 220971,
+    "objectivesFed": 1,
+    "peasantsKidnapped": 307,
+    "spellDefenceRate": 0.26666666666666666,
+    "spellsReceived": 15,
+    "spellsResisted": 4,
+    "spiedOn": 1,
+    "theftDefenceRate": 0.8,
+    "theftRate": 0.8082191780821918,
+    "thefts": 73,
+    "theftsFoiled": 16,
+    "theftsIntercepted": 4,
+    "theftsSucceeded": 59,
+    "theftsSuffered": 20,
+    "theftsUnmasked": 62,
+    "thievesKilledDefending": 57,
+    "thievesLostStealing": 589,
+    "warAcresWon": 0,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 0,
+    "warIntel": 1,
+    "warTops": 1,
+    "worstEnemy": 9
+   },
+   "gifts": []
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "side": "receiver",
+   "values": {
+    "objectivesFed": 0,
+    "spellDefenceRate": 0.5,
+    "spellsReceived": 2,
+    "spellsResisted": 1,
+    "spiedOn": 2,
+    "warAcresWon": 0,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 0,
+    "warIntel": 2,
+    "warTops": 0
+   },
+   "gifts": []
+  },
+  {
+   "lordship": {
+    "kind": "gone",
+    "id": "lord_01M49SCAG1JN46QP",
+    "name": "Zanarkand-X (partie au jour 1142)"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "side": "declarer",
+   "values": {
+    "objectivesFed": 0,
+    "spellRate": 0.75,
+    "spellsCast": 4,
+    "spellsLanded": 3,
+    "spyingLanded": 3,
+    "spyingMade": 4,
+    "spyingRate": 0.75,
+    "warAcresWon": 0,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 0,
+    "warIntel": 3,
+    "warTops": 0
+   },
+   "gifts": []
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4A063VPX800CJ",
+    "name": "PoopFiefdom"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "side": "receiver",
+   "values": {
+    "objectivesFed": 0,
+    "spellsReceived": 2,
+    "spiedOn": 2,
+    "theftDefenceRate": 1,
+    "theftsFoiled": 1,
+    "theftsSuffered": 1,
+    "thievesKilledDefending": 2,
+    "warAcresWon": 0,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 0,
+    "warIntel": 0,
+    "warTops": 0
+   },
+   "gifts": []
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4YK1S1512W2B7",
+    "name": "Monsieur"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "side": "declarer",
+   "values": {
+    "favouriteSpell": 6,
+    "favouriteVictim": 5,
+    "goldRobbed": 33972,
+    "objectivesFed": 0.25,
+    "spellPeasants": 175,
+    "spellRate": 0.8333333333333334,
+    "spellsCast": 6,
+    "spellsLanded": 5,
+    "theftDefenceRate": 0.29411764705882354,
+    "theftsFoiled": 5,
+    "theftsSuffered": 17,
+    "thievesKilledDefending": 124,
+    "warAcresWon": 0,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 0,
+    "warIntel": 2,
+    "warTops": 0,
+    "worstEnemy": 12
+   },
+   "gifts": []
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "side": "declarer",
+   "values": {
+    "favouriteTheft": 3,
+    "goldRobbed": 60542,
+    "objectivesFed": 0,
+    "peasantsLostToThieves": 307,
+    "spellRate": 1,
+    "spellsCast": 1,
+    "spellsLanded": 1,
+    "spyingLanded": 1,
+    "spyingMade": 1,
+    "spyingRate": 1,
+    "theftDefenceRate": 0.04,
+    "thefts": 3,
+    "theftsFoiled": 1,
+    "theftsSuffered": 25,
+    "thievesKilledDefending": 133,
+    "thievesLostStealing": 12,
+    "warAcresWon": 0,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 0,
+    "warIntel": 2,
+    "warTops": 0,
+    "worstEnemy": 24
+   },
+   "gifts": []
+  }
+ ],
+ "chronicle": {
+  "kind": "short",
+  "header": {
+   "warId": "rel_01M6YWE5DAACKC4E",
+   "number": 43,
+   "declarer": {
+    "address": {
+     "region": 2,
+     "kingdom": 9
+    },
+    "name": "L’alliance des tardifs",
+    "banner": "banners/2-9-1.webp",
+    "acresAtDeclaration": 2124,
+    "acresAtEnd": 2149,
+    "acresAtClose": 2149
+   },
+   "receiver": {
+    "address": {
+     "region": 1,
+     "kingdom": 7
+    },
+    "name": "Pipi-Caca-Couilles",
+    "banner": "banners/1-7-1.webp",
+    "acresAtDeclaration": 2120,
+    "acresAtEnd": 2736,
+    "acresAtClose": 2718
+   },
+   "declaredOn": 921,
+   "starts": 951,
+   "endedOn": 1055,
+   "closedOn": 1086,
+   "endedBy": "temps",
+   "verdicts": {
+    "declarer": "egalite",
+    "receiver": "egalite"
+   },
+   "winner": null,
+   "stake": 5069040,
+   "gains": {
+    "declarer": {},
+    "receiver": {}
+   }
+  },
+  "objectives": {
+   "declarer": [
+    {
+     "code": "A1",
+     "label": "Quantité d’acre à conquérir: élevé",
+     "target": 594,
+     "progress": 0,
+     "reached": false
+    },
+    {
+     "code": "T1",
+     "label": "Nombre d’attaque, tous types: élevé",
+     "target": 12,
+     "progress": 0,
+     "reached": false
+    },
+    {
+     "code": "E2",
+     "label": "Gain d’expérience du général offensif: Moyen",
+     "target": 165,
+     "progress": 0,
+     "reached": false
+    }
+   ],
+   "receiver": [
+    {
+     "code": "A1",
+     "label": "Quantité d’acre à conquérir: élevé",
+     "target": 594,
+     "progress": 0,
+     "reached": false
+    },
+    {
+     "code": "T1",
+     "label": "Nombre d’attaque, tous types: élevé",
+     "target": 9,
+     "progress": 0,
+     "reached": false
+    },
+    {
+     "code": "D3",
+     "label": "Nombre de bâtiments détruit par la magie: Faible",
+     "target": 49,
+     "progress": 0,
+     "reached": false
+    }
+   ]
+  },
+  "carriers": {
+   "declarer": null,
+   "receiver": null
+  },
+  "figures": [
+   {
+    "kind": "shadow",
+    "lord": "Couilles-sur-mer",
+    "side": "receiver"
+   }
+  ],
+  "totals": {
+   "declarer": {
+    "attacks": {},
+    "acresTaken": 0,
+    "acresLost": 0,
+    "lossesSuffered": 0,
+    "lossesInflicted": 0,
+    "walls": 0,
+    "loot": 164,
+    "thefts": {
+     "count": 21,
+     "succeeded": 4
+    },
+    "spells": {
+     "count": 14,
+     "succeeded": 10
+    },
+    "royalSpells": 0,
+    "intel": 5
+   },
+   "receiver": {
+    "attacks": {},
+    "acresTaken": 0,
+    "acresLost": 0,
+    "lossesSuffered": 0,
+    "lossesInflicted": 0,
+    "walls": 0,
+    "loot": 221278,
+    "thefts": {
+     "count": 73,
+     "succeeded": 59
+    },
+    "spells": {
+     "count": 0,
+     "succeeded": 0
+    },
+    "royalSpells": 0,
+    "intel": 0
+   }
+  },
+  "phases": {
+   "before": {
+    "declarer": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 0,
+     "thefts": {
+      "count": 7,
+      "succeeded": 0
+     },
+     "spells": {
+      "count": 8,
+      "succeeded": 8
+     },
+     "royalSpells": 0,
+     "intel": 18
+    },
+    "receiver": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 13265,
+     "thefts": {
+      "count": 16,
+      "succeeded": 15
+     },
+     "spells": {
+      "count": 0,
+      "succeeded": 0
+     },
+     "royalSpells": 0,
+     "intel": 7
+    }
+   },
+   "during": {
+    "declarer": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 164,
+     "thefts": {
+      "count": 21,
+      "succeeded": 4
+     },
+     "spells": {
+      "count": 14,
+      "succeeded": 10
+     },
+     "royalSpells": 0,
+     "intel": 5
+    },
+    "receiver": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 221278,
+     "thefts": {
+      "count": 73,
+      "succeeded": 59
+     },
+     "spells": {
+      "count": 0,
+      "succeeded": 0
+     },
+     "royalSpells": 0,
+     "intel": 0
+    }
+   },
+   "after": {
+    "declarer": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 0,
+     "thefts": {
+      "count": 0,
+      "succeeded": 0
+     },
+     "spells": {
+      "count": 9,
+      "succeeded": 9
+     },
+     "royalSpells": 0,
+     "intel": 0
+    },
+    "receiver": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 0,
+     "thefts": {
+      "count": 0,
+      "succeeded": 0
+     },
+     "spells": {
+      "count": 0,
+      "succeeded": 0
+     },
+     "royalSpells": 0,
+     "intel": 0
+    }
+   }
+  },
+  "byDay": {
+   "declarer": [],
+   "receiver": []
+  },
+  "landmarks": {},
+  "afterWar": "clean",
+  "story": "### Le conflit feutré entre L’alliance des tardifs et Pipi-Caca-Couilles\n\nL’animosité entre **L’alliance des tardifs** et **Pipi-Caca-Couilles** a pris une tournure officielle au jour 921 avec une déclaration de guerre qui fixait l’ouverture des hostilités au jour 951. Sans attendre que sonne l’heure des combats ouverts, les préparatifs ont tout de suite animé l’ombre entre les camps. Les gens de l’assaillant ont préparé le terrain en menant des opérations et en lançant des sorts contre les positions adverses, tandis que le camp d’en face a répliqué par des opérations pour ne pas se laisser distancer avant même le signal du départ.\n\nUne fois le jour 951 arrivé, cette confrontation a gardé la même allure secrète tout au long de son cours. Plutôt que de jeter des bataillons sur les routes pour croiser le fer en rase campagne, les seigneurs se sont affrontés à distance par la ruse des voleurs et le travail des mages. Dans le camp qui avait ouvert le conflit, **EckmulKingdom** a concentré son effort de guerre sur des opérations contre les terres ennemies, pendant que **Monsieur** a appuyé les siens par la magie en faisant usage du sort d’illumination.\n\nAux côtés de ses pairs, **Nil Tahak** s’est fait remarquer en menant de front le sabotage et l’incantation. Ses agents ont agi en pyromane chez l’adversaire pendant que ses mages abattaient la foudre en forêt sur le domaine d’en face. Dans le camp opposé, **Couilles-sur-mer** a porté la réplique pour les siens en envoyant ses propres équipes en mission, se distinguant notamment par le vol des coffres pour puiser dans les réserves ennemies.\n\nCes manœuvres dans l’ombre ont occupé toute la durée de l’affrontement sans qu’aucune armée ne vienne forcer la décision sur le terrain. Au jour 1055, la guerre a finalement pris fin à la fin du temps imparti, laissant la victoire entre les mains de **L’alliance des tardifs** face à **Pipi-Caca-Couilles**.",
+  "epilogue": "Aucune attaque n’a suivi la fin de la guerre.",
+  "names": {
+   "boule-de-cristal": "Boule de cristal",
+   "informationsMilitaires": "Informations militaires",
+   "coffres": "Vol des coffres",
+   "clairvoyance": "Clairvoyance",
+   "chevaux": "Vol de chevaux",
+   "kidnapping": "Kidnapping",
+   "illumination-lumiere": "Illumination",
+   "foudre-en-foret-air": "Foudre en forêt",
+   "sabotage": "Sabotage",
+   "souillure": "Souillure",
+   "pyromane": "Pyromane",
+   "or": "or",
+   "population": "population",
+   "ferme": "fermes",
+   "guerriers": "guerriers",
+   "nourriture": "nourriture"
+  }
+ }
+}

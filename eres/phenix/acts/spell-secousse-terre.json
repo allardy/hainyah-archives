@@ -1,0 +1,619 @@
+{
+ "key": "spell-secousse-terre",
+ "act": {
+  "family": "spell",
+  "key": "secousse-terre",
+  "label": "Secousse"
+ },
+ "unit": "buildings",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "buildings",
+   "amount": 97
+  }
+ ],
+ "made": 128,
+ "landed": 97,
+ "amount": 97,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4BJQB19EPTSH9",
+    "name": "Krayzee Town"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 30,
+   "landed": 26,
+   "amount": 26
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M40S5EKR0YJANF",
+    "name": "Pocheton-sur-mer"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 28,
+   "landed": 19,
+   "amount": 19
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 13,
+   "landed": 13,
+   "amount": 13
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 13,
+   "landed": 10,
+   "amount": 10
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 12,
+   "landed": 9,
+   "amount": 9
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WESQ15FRA248",
+    "name": "Alqualonde"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 9,
+   "landed": 7,
+   "amount": 7
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 6,
+   "landed": 6,
+   "amount": 6
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9BNQ80RQPPX",
+    "name": "Eldenhall"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 6,
+   "landed": 1,
+   "amount": 1
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WM1SA75SWM2V",
+    "name": "Land H"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 4,
+   "landed": 3,
+   "amount": 3
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2NHX7GZJFJB",
+    "name": "Terre Sauvage"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 3,
+   "landed": 2,
+   "amount": 2
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4CMRPE7GT6X3Q",
+    "name": "LeBrun"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 2,
+   "landed": 1,
+   "amount": 1
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M49901MMRCBJXM",
+    "name": "L’uniyeux"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "founded": 38,
+   "made": 88,
+   "landed": 64,
+   "amount": 64
+  },
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 12,
+   "landed": 9,
+   "amount": 9
+  },
+  {
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "founded": 23,
+   "made": 13,
+   "landed": 13,
+   "amount": 13
+  },
+  {
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "founded": 10,
+   "made": 5,
+   "landed": 2,
+   "amount": 2
+  },
+  {
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "founded": 20,
+   "made": 4,
+   "landed": 3,
+   "amount": 3
+  },
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 6,
+   "landed": 6,
+   "amount": 6
+  }
+ ],
+ "best": [
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  },
+  {
+   "day": 946,
+   "amount": 1,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 24,
+   "landed": 18
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T64TZGTNEKJ8",
+    "name": "Elcyclodindent"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 23,
+   "landed": 17
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 17,
+   "landed": 15
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 13,
+   "landed": 13
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SHT0822ZEA24",
+    "name": "R4zor"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 10,
+   "landed": 10
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 4,
+   "landed": 0
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4KFB5V9B1CA5F",
+    "name": "Targaryen"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 4,
+   "landed": 4
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 3,
+   "landed": 1
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 3,
+   "landed": 3
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 3,
+   "landed": 0
+  }
+ ]
+}

@@ -1,0 +1,654 @@
+{
+ "key": "circle-eau",
+ "group": "circle",
+ "kind": "eau",
+ "name": "Eau",
+ "lords": 32,
+ "standing": 18,
+ "amount": 32,
+ "share": 0.12648221343873517,
+ "acres": 1290.4444444444443,
+ "won": 461,
+ "race": {
+  "id": 3,
+  "ref": "cyclope",
+  "name": "Cyclope"
+ },
+ "marched": null,
+ "races": [
+  {
+   "of": 9,
+   "won": 185,
+   "acres": 1499.6,
+   "among": 9,
+   "lords": 5,
+   "amount": 5,
+   "standing": 5,
+   "marched": null,
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "forced": false
+  },
+  {
+   "of": 6,
+   "won": 0,
+   "acres": null,
+   "among": 6,
+   "lords": 2,
+   "amount": 2,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "forced": false
+  },
+  {
+   "of": 15,
+   "won": 27,
+   "acres": 768,
+   "among": 15,
+   "lords": 5,
+   "amount": 5,
+   "standing": 3,
+   "marched": null,
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "forced": false
+  },
+  {
+   "of": 16,
+   "won": 100,
+   "acres": 1103,
+   "among": 16,
+   "lords": 4,
+   "amount": 4,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "forced": false
+  },
+  {
+   "of": 10,
+   "won": 47,
+   "acres": 2463,
+   "among": 10,
+   "lords": 2,
+   "amount": 2,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "forced": false
+  },
+  {
+   "of": 5,
+   "won": 31,
+   "acres": 2044,
+   "among": 5,
+   "lords": 1,
+   "amount": 1,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "forced": false
+  },
+  {
+   "of": 22,
+   "won": 18,
+   "acres": 770.5,
+   "among": 22,
+   "lords": 3,
+   "amount": 3,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "forced": false
+  },
+  {
+   "of": 18,
+   "won": 0,
+   "acres": null,
+   "among": 18,
+   "lords": 2,
+   "amount": 2,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "forced": false
+  },
+  {
+   "of": 20,
+   "won": 0,
+   "acres": null,
+   "among": 20,
+   "lords": 2,
+   "amount": 2,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "forced": false
+  },
+  {
+   "of": 37,
+   "won": 31,
+   "acres": 1554,
+   "among": 37,
+   "lords": 3,
+   "amount": 3,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "forced": false
+  },
+  {
+   "of": 27,
+   "won": 22,
+   "acres": 1032,
+   "among": 27,
+   "lords": 2,
+   "amount": 2,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "forced": false
+  },
+  {
+   "of": 25,
+   "won": 0,
+   "acres": null,
+   "among": 25,
+   "lords": 1,
+   "amount": 1,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "forced": false
+  }
+ ],
+ "users": [
+  {
+   "won": 47,
+   "acres": 2463,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   }
+  },
+  {
+   "won": 31,
+   "acres": 2044,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4B0TY5YRXM5WR",
+    "name": "Pano"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   }
+  },
+  {
+   "won": 61,
+   "acres": 1953,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   }
+  },
+  {
+   "won": 22,
+   "acres": 1926,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3X2HXT8TSTH7Y",
+    "name": "Domaine des dieux"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  },
+  {
+   "won": 39,
+   "acres": 1731,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T64TZGTNEKJ8",
+    "name": "Elcyclodindent"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   }
+  },
+  {
+   "won": 27,
+   "acres": 1655,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   }
+  },
+  {
+   "won": 31,
+   "acres": 1461,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M49901MMRCBJXM",
+    "name": "L’uniyeux"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   }
+  },
+  {
+   "won": 15,
+   "acres": 1339,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 34,
+   "acres": 1324,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4SC8MEHMX45G6",
+    "name": "The Element"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   }
+  },
+  {
+   "won": 68,
+   "acres": 1261,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "name": "Warnar"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   }
+  },
+  {
+   "won": 9,
+   "acres": 1182,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3Z32269DCWY9A",
+    "name": "Dragon Lair"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  },
+  {
+   "won": 20,
+   "acres": 1029,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2NHX7GZJFJB",
+    "name": "Terre Sauvage"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   }
+  },
+  {
+   "won": 14,
+   "acres": 964,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7KE21TK979TD0",
+    "name": "TerreurCom"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 32,
+   "acres": 945,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7REF8VDMTYEQ5",
+    "name": "The reBirth LegIon"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   }
+  },
+  {
+   "won": 7,
+   "acres": 725,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7ENVM2Z24XZSH",
+    "name": "New Almekia"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 4,
+   "acres": 577,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M8PXD2HTM3BJ07",
+    "name": "Farador"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 0,
+   "acres": 399,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M9VMT71ABGQN19",
+    "name": "IHateDuriel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   }
+  },
+  {
+   "won": 0,
+   "acres": 250,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M9W06GEJ0W4GR8",
+    "name": "ZzmaladezZ"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   }
+  }
+ ],
+ "acts": [
+  {
+   "act": {
+    "family": "own",
+    "key": "irrigation-eau",
+    "label": "Irrigation"
+   },
+   "made": 2883,
+   "landed": 2799,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-d-eau-eau",
+    "label": "Mur d’eau"
+   },
+   "made": 1728,
+   "landed": 1515,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "elemental-d-eau-eau",
+    "label": "Élémental d’eau"
+   },
+   "made": 1324,
+   "landed": 1198,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "brume-eau",
+    "label": "Brume"
+   },
+   "made": 1133,
+   "landed": 1049,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "pluie-en-foret-eau",
+    "label": "Pluie en forêt"
+   },
+   "made": 673,
+   "landed": 613,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "inondation-eau",
+    "label": "Inondation"
+   },
+   "made": 613,
+   "landed": 236,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-de-glace-eau",
+    "label": "Mur de glace"
+   },
+   "made": 503,
+   "landed": 417,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "arc-en-ciel-eau",
+    "label": "Arc-en-ciel"
+   },
+   "made": 427,
+   "landed": 361,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "bouclier-de-glace-eau",
+    "label": "Bouclier de glace"
+   },
+   "made": 401,
+   "landed": 330,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "osmose-eau",
+    "label": "Osmose"
+   },
+   "made": 47,
+   "landed": 36,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "raz-de-maree-eau",
+    "label": "Raz de marée"
+   },
+   "made": 42,
+   "landed": 29,
+   "amount": 31
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "riviere-magique-eau",
+    "label": "Rivière magique"
+   },
+   "made": 26,
+   "landed": 9,
+   "amount": 82
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "sphere-d-eau-eau",
+    "label": "Sphère d’eau"
+   },
+   "made": 13,
+   "landed": 7,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-de-cristal-eau",
+    "label": "Mur de cristal"
+   },
+   "made": 6,
+   "landed": 4,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tsunami-ii-eau",
+    "label": "Tsunami II"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 3
+  }
+ ]
+}

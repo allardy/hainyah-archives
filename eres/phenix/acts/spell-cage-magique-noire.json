@@ -1,0 +1,130 @@
+{
+ "key": "spell-cage-magique-noire",
+ "act": {
+  "family": "spell",
+  "key": "cage-magique-noire",
+  "label": "Cage magique"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 8,
+ "landed": 7,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 5,
+   "landed": 4,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 3,
+   "landed": 3,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 5,
+   "landed": 4,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 5,
+   "landed": 4
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 1,
+   "landed": 1
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "name": "Warnar"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 1,
+   "landed": 1
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 1,
+   "landed": 1
+  }
+ ]
+}

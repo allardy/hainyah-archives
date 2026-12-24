@@ -1,0 +1,623 @@
+{
+ "key": "spell-carnivore-noire",
+ "act": {
+  "family": "spell",
+  "key": "carnivore-noire",
+  "label": "Carnivore"
+ },
+ "unit": "units",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "units",
+   "amount": 24100
+  }
+ ],
+ "made": 510,
+ "landed": 376,
+ "amount": 24100,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 132,
+   "landed": 107,
+   "amount": 8836
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 113,
+   "landed": 100,
+   "amount": 1798
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7JS6KFQ60ZE3R",
+    "name": "Mulf"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 71,
+   "landed": 60,
+   "amount": 3326
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SRAYP133X7GZ",
+    "name": "Baldo-au-gré-du-vent"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 46,
+   "landed": 16,
+   "amount": 1609
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 44,
+   "landed": 30,
+   "amount": 3329
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 22,
+   "landed": 21,
+   "amount": 830
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T4RADDQV8T86",
+    "name": "Eternal Forest"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 14,
+   "landed": 12,
+   "amount": 830
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7FWWX1MDZQGXT",
+    "name": "Orc-Hestral"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 14,
+   "landed": 2,
+   "amount": 500
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 9,
+   "landed": 9,
+   "amount": 974
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 9,
+   "landed": 2,
+   "amount": 250
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 5,
+   "landed": 2,
+   "amount": 122
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 4,
+   "landed": 3,
+   "amount": 148
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7FRBJPA6B4W1A",
+    "name": "petitpoisvert22"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 4,
+   "landed": 3,
+   "amount": 750
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 2,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 245,
+   "landed": 207,
+   "amount": 10634
+  },
+  {
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "founded": 7,
+   "made": 44,
+   "landed": 30,
+   "amount": 3329
+  },
+  {
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "founded": 22,
+   "made": 108,
+   "landed": 43,
+   "amount": 4527
+  },
+  {
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "founded": 17,
+   "made": 71,
+   "landed": 60,
+   "amount": 3326
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 42,
+   "landed": 36,
+   "amount": 2284
+  }
+ ],
+ "best": [
+  {
+   "day": 1522,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1522,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1522,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   }
+  },
+  {
+   "day": 1710,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   }
+  },
+  {
+   "day": 1710,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   }
+  },
+  {
+   "day": 1710,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   }
+  },
+  {
+   "day": 1728,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   }
+  },
+  {
+   "day": 1728,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   }
+  },
+  {
+   "day": 1728,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   }
+  },
+  {
+   "day": 1728,
+   "amount": 250,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 74,
+   "landed": 49
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 55,
+   "landed": 49
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 49,
+   "landed": 33
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M8W6CWTPFNMK9R",
+    "name": "Bonies"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 31,
+   "landed": 27
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 27,
+   "landed": 24
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3YGJBWEQGXCG4",
+    "name": "Couilles-sur-mer"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 27,
+   "landed": 26
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 24,
+   "landed": 20
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M91TMXQTD8Y4SN",
+    "name": "Fiendlord Castle"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 22,
+   "landed": 20
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3SHT0822ZEA24",
+    "name": "R4zor"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 20,
+   "landed": 12
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 20,
+   "landed": 20
+  }
+ ]
+}

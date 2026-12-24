@@ -1,0 +1,62 @@
+{
+ "key": "own-mort-aux-trousses-mort-vivant",
+ "act": {
+  "family": "own",
+  "key": "mort-aux-trousses-mort-vivant",
+  "label": "Mort aux trousses"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 27,
+ "landed": 24,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "name": "Warnar"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 15,
+   "landed": 12,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 12,
+   "landed": 12,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "founded": 17,
+   "made": 27,
+   "landed": 24,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

@@ -1,0 +1,102 @@
+{
+ "key": "spell-epidemie-noire",
+ "act": {
+  "family": "spell",
+  "key": "epidemie-noire",
+  "label": "Épidémie"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 9,
+ "landed": 1,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 7,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 2,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 7,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "founded": 22,
+   "made": 2,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4SC8MEHMX45G6",
+    "name": "The Element"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 7,
+   "landed": 1
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3WD4J2C9WMV4Q",
+    "name": "Pot8to Doubleb8ked"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 2,
+   "landed": 0
+  }
+ ]
+}

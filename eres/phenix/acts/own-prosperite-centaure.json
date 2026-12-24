@@ -1,0 +1,120 @@
+{
+ "key": "own-prosperite-centaure",
+ "act": {
+  "family": "own",
+  "key": "prosperite-centaure",
+  "label": "Prospérité"
+ },
+ "unit": "goods",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "food",
+   "amount": 571978
+  },
+  {
+   "unit": "gold",
+   "amount": 788536
+  },
+  {
+   "unit": "wood",
+   "amount": 2474538
+  }
+ ],
+ "made": 384,
+ "landed": 290,
+ "amount": 3835052,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 223,
+   "landed": 167,
+   "amount": 2455119
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 77,
+   "landed": 63,
+   "amount": 837449
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 38,
+   "landed": 29,
+   "amount": 158774
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4V24HWYFJX0W3",
+    "name": "Rydder"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 32,
+   "landed": 20,
+   "amount": 265971
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M44GFPT377N37P",
+    "name": "Le Gobelin"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 14,
+   "landed": 11,
+   "amount": 117739
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "founded": 11,
+   "made": 384,
+   "landed": 290,
+   "amount": 3835052
+  }
+ ],
+ "best": [],
+ "targets": []
+}

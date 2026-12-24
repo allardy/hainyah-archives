@@ -1,0 +1,510 @@
+{
+ "key": "spell-osmose-eau",
+ "act": {
+  "family": "spell",
+  "key": "osmose-eau",
+  "label": "Osmose"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 47,
+ "landed": 36,
+ "amount": 0,
+ "drawn": [
+  {
+   "act": {
+    "family": "spell",
+    "key": "secousse-terre",
+    "label": "Secousse"
+   },
+   "made": 5,
+   "landed": 2,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "feu-de-foret-feu",
+    "label": "Feu de forêt"
+   },
+   "made": 4,
+   "landed": 3,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "foudre-i-lumiere",
+    "label": "Foudre I"
+   },
+   "made": 4,
+   "landed": 3,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "eruption-volcanique-feu",
+    "label": "Éruption volcanique"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "foudre-en-foret-air",
+    "label": "Foudre en forêt"
+   },
+   "made": 3,
+   "landed": 2,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "secheresse-feu",
+    "label": "Sécheresse"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "attaque-venimeuse-i-noire",
+    "label": "Attaque venimeuse I"
+   },
+   "made": 2,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "attaque-venimeuse-ii-noire",
+    "label": "Attaque venimeuse II"
+   },
+   "made": 2,
+   "landed": 2,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "boule-de-feu-feu",
+    "label": "Boule de feu"
+   },
+   "made": 2,
+   "landed": 2,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "famine-noire",
+    "label": "Famine"
+   },
+   "made": 2,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "incendie-i-feu",
+    "label": "Incendie I"
+   },
+   "made": 2,
+   "landed": 2,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "sterilisation-terre",
+    "label": "Stérilisation"
+   },
+   "made": 2,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "devastation-i-noire",
+    "label": "Dévastation I"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "eblouissement-lumiere",
+    "label": "Éblouissement"
+   },
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "elemental-de-feu-feu",
+    "label": "Élémental de feu"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "fusion-feu",
+    "label": "Fusion"
+   },
+   "made": 1,
+   "landed": 0,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "nuage-furtif-air",
+    "label": "Nuage furtif"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "peur-noire-noire",
+    "label": "Peur noire"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tempete-de-vent-air",
+    "label": "Tempête de vent"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tornade-i-air",
+    "label": "Tornade I"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tornade-ii-air",
+    "label": "Tornade II"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tornade-iii-air",
+    "label": "Tornade III"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tremblement-de-terre-i-terre",
+    "label": "Tremblement de terre I"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tremblement-de-terre-ii-terre",
+    "label": "Tremblement de terre II"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "vaccum-air",
+    "label": "Vacuum"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  }
+ ],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M49901MMRCBJXM",
+    "name": "L’uniyeux"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 17,
+   "landed": 14,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2NHX7GZJFJB",
+    "name": "Terre Sauvage"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 17,
+   "landed": 12,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 11,
+   "landed": 8,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "founded": 10,
+   "made": 45,
+   "landed": 34,
+   "amount": 0
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 2,
+   "landed": 2,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4V24HWYFJX0W3",
+    "name": "Rydder"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 7,
+   "landed": 7
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M7M59YT3JHHQET",
+    "name": "ZzcaribouzZ"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 7,
+   "landed": 4
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 6,
+   "landed": 6
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 5,
+   "landed": 4
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 4,
+   "landed": 3
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4YK1S1512W2B7",
+    "name": "Monsieur"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 3,
+   "landed": 2
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M8N5N81VSA6NK5",
+    "name": "Pátzcuaro"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 3,
+   "landed": 3
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 2,
+   "landed": 0
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M3T9BNQ80RQPPX",
+    "name": "Eldenhall"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 2,
+   "landed": 0
+  },
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M7MYM74QSMA98B",
+    "name": "BonSwag"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 2,
+   "landed": 2
+  }
+ ]
+}

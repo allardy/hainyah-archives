@@ -1,0 +1,144 @@
+{
+ "key": "spell-carnivore-ii-noire",
+ "act": {
+  "family": "spell",
+  "key": "carnivore-ii-noire",
+  "label": "Carnivore II"
+ },
+ "unit": "units",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "units",
+   "amount": 1624
+  }
+ ],
+ "made": 5,
+ "landed": 4,
+ "amount": 1624,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 5,
+   "landed": 4,
+   "amount": 1624
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 5,
+   "landed": 4,
+   "amount": 1624
+  }
+ ],
+ "best": [
+  {
+   "day": 1799,
+   "amount": 500,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   }
+  },
+  {
+   "day": 1799,
+   "amount": 499,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   }
+  },
+  {
+   "day": 1799,
+   "amount": 403,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   }
+  },
+  {
+   "day": 1799,
+   "amount": 222,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 5,
+   "landed": 4
+  }
+ ]
+}

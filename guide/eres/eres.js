@@ -4426,6 +4426,128 @@ const ERES = [
   ]
  },
  {
+  "slug": "phenix",
+  "name": "Phénix",
+  "title": "L’Ère du Phénix",
+  "start": "2026-10-01",
+  "end": "2026-12-23",
+  "aside": false,
+  "revival": true,
+  "front": "bases.html",
+  "menu": true,
+  "frameset": null,
+  "pages": [
+   {
+    "file": "bases.html",
+    "label": "Les bases"
+   },
+   {
+    "file": "depart.html",
+    "label": "Le départ"
+   },
+   {
+    "file": "races.html",
+    "label": "Les races"
+   },
+   {
+    "file": "economie.html",
+    "label": "L’économie"
+   },
+   {
+    "file": "marche.html",
+    "label": "Le marché"
+   },
+   {
+    "file": "population.html",
+    "label": "La population"
+   },
+   {
+    "file": "batiments.html",
+    "label": "Les bâtiments"
+   },
+   {
+    "file": "sciences.html",
+    "label": "Les sciences"
+   },
+   {
+    "file": "exploration.html",
+    "label": "L’exploration"
+   },
+   {
+    "file": "unites.html",
+    "label": "Les unités"
+   },
+   {
+    "file": "chevaux.html",
+    "label": "Les chevaux"
+   },
+   {
+    "file": "combats.html",
+    "label": "Les combats"
+   },
+   {
+    "file": "magie.html",
+    "label": "La magie"
+   },
+   {
+    "file": "magie-details.html",
+    "label": "La magie — détails"
+   },
+   {
+    "file": "lancer-un-sort.html",
+    "label": "Le mage et ses sorts"
+   },
+   {
+    "file": "sorts-hors-cercle.html",
+    "label": "Les sorts hors des cercles"
+   },
+   {
+    "file": "sorts-de-race.html",
+    "label": "Les sorts de votre race"
+   },
+   {
+    "file": "voleurs.html",
+    "label": "La guilde des voleurs"
+   },
+   {
+    "file": "conseillers.html",
+    "label": "Les conseillers"
+   },
+   {
+    "file": "royaumes.html",
+    "label": "Le royaume et la monarchie"
+   },
+   {
+    "file": "guerre.html",
+    "label": "La guerre et les périodes"
+   },
+   {
+    "file": "ordres-scelles.html",
+    "label": "Les ordres scellés"
+   },
+   {
+    "file": "nouvelles.html",
+    "label": "Les nouvelles"
+   },
+   {
+    "file": "partage.html",
+    "label": "Le partage"
+   },
+   {
+    "file": "vacances.html",
+    "label": "Le mode vacances"
+   },
+   {
+    "file": "cote.html",
+    "label": "La cote"
+   },
+   {
+    "file": "prestige.html",
+    "label": "La noblesse"
+   }
+  ]
+ },
+ {
   "slug": "domination",
   "name": "Domination (2006)",
   "title": "Domination (2006)",

@@ -1,0 +1,1947 @@
+{
+ "day": 1934,
+ "regions": 2,
+ "kingdomsPerRegion": 13,
+ "seats": [
+  {
+   "id": "lord_01M3SGSAFDD0DD1Z",
+   "name": "Myrkull",
+   "race": 3,
+   "address": {
+    "region": 2,
+    "kingdom": 2
+   },
+   "acres": 1953,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3SHT0822ZEA24",
+   "name": "R4zor",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 8
+   },
+   "acres": 1176,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SJ2Q03R0YAMV",
+   "name": "Aarklash",
+   "race": 4,
+   "address": {
+    "region": 2,
+    "kingdom": 7
+   },
+   "acres": 1474,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SJJ35GWXJFY3",
+   "name": "Iranor",
+   "race": 4,
+   "address": {
+    "region": 1,
+    "kingdom": 1
+   },
+   "acres": 1272,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3SK2WQYMZ60GN",
+   "name": "Pulsar",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 7
+   },
+   "acres": 1474,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SK4TANRSHXZF",
+   "name": "Jetdail-sur-colline",
+   "race": 8,
+   "address": {
+    "region": 2,
+    "kingdom": 8
+   },
+   "acres": 1223,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SK8ZAAYNXS5K",
+   "name": "Frakiland",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 7
+   },
+   "acres": 1751,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SMXGECX3ZEEY",
+   "name": "Enma-o",
+   "race": 16,
+   "address": {
+    "region": 1,
+    "kingdom": 4
+   },
+   "acres": 2004,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SN0QK7V80F7A",
+   "name": "Terres du Dragon",
+   "race": 12,
+   "address": {
+    "region": 1,
+    "kingdom": 1
+   },
+   "acres": 1495,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SQFZW3NXVJ8A",
+   "name": "Dark Phoenix",
+   "race": 5,
+   "address": {
+    "region": 2,
+    "kingdom": 8
+   },
+   "acres": 1213,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3SRAYP133X7GZ",
+   "name": "Baldo-au-gré-du-vent",
+   "race": 12,
+   "address": {
+    "region": 2,
+    "kingdom": 8
+   },
+   "acres": 813,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SSPECP29WA2Q",
+   "name": "Itak",
+   "race": 5,
+   "address": {
+    "region": 1,
+    "kingdom": 5
+   },
+   "acres": 1131,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3SVG55NP41H5B",
+   "name": "Borthuria",
+   "race": 7,
+   "address": {
+    "region": 2,
+    "kingdom": 10
+   },
+   "acres": 2065,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3T0QC3VXEBT7C",
+   "name": "Disciple Of Death",
+   "race": 7,
+   "address": {
+    "region": 2,
+    "kingdom": 1
+   },
+   "acres": 808,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3T2NHX7GZJFJB",
+   "name": "Terre Sauvage",
+   "race": 3,
+   "address": {
+    "region": 1,
+    "kingdom": 3
+   },
+   "acres": 1029,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3T2REWVBGPY9S",
+   "name": "Cerberus",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 4
+   },
+   "acres": 1890,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3T4RADDQV8T86",
+   "name": "Eternal Forest",
+   "race": 12,
+   "address": {
+    "region": 1,
+    "kingdom": 10
+   },
+   "acres": 1965,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3T64TZGTNEKJ8",
+   "name": "Elcyclodindent",
+   "race": 3,
+   "address": {
+    "region": 1,
+    "kingdom": 1
+   },
+   "acres": 1731,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3T8MWKAB6JS66",
+   "name": "Kirkland",
+   "race": 8,
+   "address": {
+    "region": 2,
+    "kingdom": 1
+   },
+   "acres": 1116,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3T9BNQ80RQPPX",
+   "name": "Eldenhall",
+   "race": 11,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 496,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3T9MXMGT4TCNR",
+   "name": "Warnar",
+   "race": 10,
+   "address": {
+    "region": 1,
+    "kingdom": 6
+   },
+   "acres": 1261,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3TA5BPSRSFNX8",
+   "name": "Le CiMeTièRe D’EléPhAnTs",
+   "race": 16,
+   "address": {
+    "region": 1,
+    "kingdom": 10
+   },
+   "acres": 1396,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3TDFRQ7MT9EXP",
+   "name": "Eldoria",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 10
+   },
+   "acres": 2055,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3THZYA3ESCMR9",
+   "name": "Légendaire",
+   "race": 4,
+   "address": {
+    "region": 2,
+    "kingdom": 8
+   },
+   "acres": 1234,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3TJ6DTDHHAD4E",
+   "name": "Meridias",
+   "race": 14,
+   "address": {
+    "region": 1,
+    "kingdom": 10
+   },
+   "acres": 2024,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3TJW3T2NENVYR",
+   "name": "Thornvale",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 10
+   },
+   "acres": 1861,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3TK50ZN5A88YS",
+   "name": "The End",
+   "race": 15,
+   "address": {
+    "region": 2,
+    "kingdom": 2
+   },
+   "acres": 2096,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3TKG6G13JTAY1",
+   "name": "The Old Forest",
+   "race": 6,
+   "address": {
+    "region": 2,
+    "kingdom": 4
+   },
+   "acres": 2659,
+   "dead": false,
+   "crowned": true,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3TTR3MNH1RMAB",
+   "name": "La cité des Dragons",
+   "race": 15,
+   "address": {
+    "region": 2,
+    "kingdom": 2
+   },
+   "acres": 1793,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3VJPJTSMB73NC",
+   "name": "Nogard",
+   "race": 14,
+   "address": {
+    "region": 2,
+    "kingdom": 1
+   },
+   "acres": 1297,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3VS41N7ZEBMT8",
+   "name": "Nil Tahak",
+   "race": 2,
+   "address": {
+    "region": 1,
+    "kingdom": 13
+   },
+   "acres": 1077,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3VT85SBRQAX27",
+   "name": "Yama",
+   "race": 10,
+   "address": {
+    "region": 1,
+    "kingdom": 4
+   },
+   "acres": 1520,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3VXDR7SAYJFS1",
+   "name": "Erebor",
+   "race": 13,
+   "address": {
+    "region": 1,
+    "kingdom": 10
+   },
+   "acres": 1171,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3W13MK0RD6ZPQ",
+   "name": "Pot8to Old Dutch",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 8
+   },
+   "acres": 3508,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3W1VMAV2S56DR",
+   "name": "Pot8to sad de chips",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 8
+   },
+   "acres": 4176,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3W1X9Z3HMKQ11",
+   "name": "Seth",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 4
+   },
+   "acres": 2252,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3W245D4MFWJ46",
+   "name": "Osiris",
+   "race": 9,
+   "address": {
+    "region": 1,
+    "kingdom": 4
+   },
+   "acres": 1999,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3W24H06ACYQQY",
+   "name": "Pot8to Tom8to",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 8
+   },
+   "acres": 3473,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3W2KJ425HXVKX",
+   "name": "McFly",
+   "race": 2,
+   "address": {
+    "region": 2,
+    "kingdom": 2
+   },
+   "acres": 2463,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3W7ZSQ4DHV542",
+   "name": "Pot8to Ruffles",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 8
+   },
+   "acres": 3116,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3WD4J2C9WMV4Q",
+   "name": "Pot8to Doubleb8ked",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 8
+   },
+   "acres": 2978,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3WESQ15FRA248",
+   "name": "Alqualonde",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 7
+   },
+   "acres": 1891,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3WM1SA75SWM2V",
+   "name": "Land H",
+   "race": 7,
+   "address": {
+    "region": 2,
+    "kingdom": 5
+   },
+   "acres": 1526,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3WTPWY3V6GYJB",
+   "name": "Sable de mer",
+   "race": 14,
+   "address": {
+    "region": 1,
+    "kingdom": 6
+   },
+   "acres": 1596,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M3X2HXT8TSTH7Y",
+   "name": "Domaine des dieux",
+   "race": 11,
+   "address": {
+    "region": 1,
+    "kingdom": 1
+   },
+   "acres": 1926,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3YGJBWEQGXCG4",
+   "name": "Couilles-sur-mer",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 4
+   },
+   "acres": 1746,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M3Z32269DCWY9A",
+   "name": "Dragon Lair",
+   "race": 11,
+   "address": {
+    "region": 1,
+    "kingdom": 12
+   },
+   "acres": 1182,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M40S5EKR0YJANF",
+   "name": "Pocheton-sur-mer",
+   "race": 11,
+   "address": {
+    "region": 1,
+    "kingdom": 7
+   },
+   "acres": 1256,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M4197Q5268RDDZ",
+   "name": "PIPIvillage",
+   "race": 2,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 310,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M42BMG1KHQYKJC",
+   "name": "Seigneurie de Lafontaine",
+   "race": 12,
+   "address": {
+    "region": 1,
+    "kingdom": 6
+   },
+   "acres": 1412,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M44GFPT377N37P",
+   "name": "Le Gobelin",
+   "race": 2,
+   "address": {
+    "region": 2,
+    "kingdom": 10
+   },
+   "acres": 1799,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M49901MMRCBJXM",
+   "name": "L’uniyeux",
+   "race": 3,
+   "address": {
+    "region": 1,
+    "kingdom": 7
+   },
+   "acres": 1461,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4A063VPX800CJ",
+   "name": "PoopFiefdom",
+   "race": 16,
+   "address": {
+    "region": 1,
+    "kingdom": 7
+   },
+   "acres": 1509,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4B0TY5YRXM5WR",
+   "name": "Pano",
+   "race": 16,
+   "address": {
+    "region": 2,
+    "kingdom": 5
+   },
+   "acres": 2044,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4BJQB19EPTSH9",
+   "name": "Krayzee Town",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 10
+   },
+   "acres": 1809,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4BNMB8YWJV7VH",
+   "name": "Galzadar",
+   "race": 1,
+   "address": {
+    "region": 2,
+    "kingdom": 5
+   },
+   "acres": 2168,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M4CMRPE7GT6X3Q",
+   "name": "LeBrun",
+   "race": 11,
+   "address": {
+    "region": 1,
+    "kingdom": 1
+   },
+   "acres": 2010,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4KFB5V9B1CA5F",
+   "name": "Targaryen",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 5
+   },
+   "acres": 1217,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4MC9AXFQCPC3K",
+   "name": "Black Citadel",
+   "race": 15,
+   "address": {
+    "region": 1,
+    "kingdom": 9
+   },
+   "acres": 1655,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4SC8MEHMX45G6",
+   "name": "The Element",
+   "race": 3,
+   "address": {
+    "region": 1,
+    "kingdom": 9
+   },
+   "acres": 1324,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M4V24HWYFJX0W3",
+   "name": "Rydder",
+   "race": 2,
+   "address": {
+    "region": 1,
+    "kingdom": 9
+   },
+   "acres": 1522,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4VCBR5JEF5FA3",
+   "name": "Casa Genius",
+   "race": 7,
+   "address": {
+    "region": 1,
+    "kingdom": 9
+   },
+   "acres": 1249,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4VVWQFAMGDBKR",
+   "name": "Faradora",
+   "race": 12,
+   "address": {
+    "region": 2,
+    "kingdom": 5
+   },
+   "acres": 1174,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M4YK1S1512W2B7",
+   "name": "Monsieur",
+   "race": 14,
+   "address": {
+    "region": 1,
+    "kingdom": 6
+   },
+   "acres": 1465,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M5324RKTAM3DHB",
+   "name": "Mysteri Land",
+   "race": 13,
+   "address": {
+    "region": 2,
+    "kingdom": 7
+   },
+   "acres": 1041,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M5MA1MNEJHQRK7",
+   "name": "Nezthsa",
+   "race": 14,
+   "address": {
+    "region": 1,
+    "kingdom": 9
+   },
+   "acres": 1262,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M678ZR98YGVYJB",
+   "name": "EckmulKingdom",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 1
+   },
+   "acres": 1339,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M6BV9GGPX8F516",
+   "name": "Patoush",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 2
+   },
+   "acres": 1714,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M6PQ3CNA6TW6EY",
+   "name": "Ferron",
+   "race": 9,
+   "address": {
+    "region": 1,
+    "kingdom": 12
+   },
+   "acres": 455,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M789MXECX2BS98",
+   "name": "Le Potvin",
+   "race": 11,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 210,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7E758FY1BDGEY",
+   "name": "Azzylamina",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 1
+   },
+   "acres": 616,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7E866Z29M64SP",
+   "name": "Oakenshield",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 12
+   },
+   "acres": 657,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7EAYEFV7WJRSC",
+   "name": "Saint-Goerge",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 12
+   },
+   "acres": 532,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7ENVM2Z24XZSH",
+   "name": "New Almekia",
+   "race": 9,
+   "address": {
+    "region": 1,
+    "kingdom": 12
+   },
+   "acres": 725,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7EREA5ZSWFB6M",
+   "name": "Angriff",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 11
+   },
+   "acres": 686,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7EYP46MSTYYZ3",
+   "name": "Bito",
+   "race": 12,
+   "address": {
+    "region": 2,
+    "kingdom": 4
+   },
+   "acres": 956,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7FC9487J3J6VH",
+   "name": "Les Terres de Breizh",
+   "race": 1,
+   "address": {
+    "region": 2,
+    "kingdom": 12
+   },
+   "acres": 691,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7FN70AGAHSRWY",
+   "name": "Moork",
+   "race": 11,
+   "address": {
+    "region": 1,
+    "kingdom": 12
+   },
+   "acres": 511,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7FRBJPA6B4W1A",
+   "name": "petitpoisvert22",
+   "race": 12,
+   "address": {
+    "region": 1,
+    "kingdom": 3
+   },
+   "acres": 605,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7FW3KE09CF7DW",
+   "name": "Testeur",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 6
+   },
+   "acres": 677,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7FWWX1MDZQGXT",
+   "name": "Orc-Hestral",
+   "race": 12,
+   "address": {
+    "region": 1,
+    "kingdom": 3
+   },
+   "acres": 615,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7G52SZQX5S6N1",
+   "name": "Mithrandir",
+   "race": 7,
+   "address": {
+    "region": 1,
+    "kingdom": 11
+   },
+   "acres": 1279,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7GN6VAMTEGR8C",
+   "name": "zDeViLz",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 3
+   },
+   "acres": 703,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M7GRN9HV4HFQRT",
+   "name": "Ageris",
+   "race": 2,
+   "address": {
+    "region": 2,
+    "kingdom": 3
+   },
+   "acres": 742,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7H0Q9KFDW12NH",
+   "name": "Ambaria",
+   "race": 8,
+   "address": {
+    "region": 2,
+    "kingdom": 3
+   },
+   "acres": 716,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7H7SGMT8JJFPG",
+   "name": "Hellway",
+   "race": 4,
+   "address": {
+    "region": 1,
+    "kingdom": 11
+   },
+   "acres": 972,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7H7WGM0SPN6W5",
+   "name": "Jérusalem",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 11
+   },
+   "acres": 1194,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7HCCCR4CXA7DP",
+   "name": "Armorika",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 6
+   },
+   "acres": 891,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7JQ926SCE66ST",
+   "name": "AshenOne",
+   "race": 3,
+   "address": {
+    "region": 1,
+    "kingdom": 11
+   },
+   "acres": 929,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7JQSP79D7AD1D",
+   "name": "MODMP",
+   "race": 4,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 250,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7JS6KFQ60ZE3R",
+   "name": "Mulf",
+   "race": 10,
+   "address": {
+    "region": 2,
+    "kingdom": 9
+   },
+   "acres": 408,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7K31CHY1BC5BJ",
+   "name": "Rider94",
+   "race": 6,
+   "address": {
+    "region": 2,
+    "kingdom": 3
+   },
+   "acres": 724,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7KE21TK979TD0",
+   "name": "TerreurCom",
+   "race": 1,
+   "address": {
+    "region": 2,
+    "kingdom": 12
+   },
+   "acres": 964,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7KF0MHXJB2YCG",
+   "name": "Fm4sse",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 12
+   },
+   "acres": 673,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M7KZ2KJ2QTVRGJ",
+   "name": "Clos-des-Girolles",
+   "race": 8,
+   "address": {
+    "region": 1,
+    "kingdom": 2
+   },
+   "acres": 688,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7M59YT3JHHQET",
+   "name": "ZzcaribouzZ",
+   "race": 4,
+   "address": {
+    "region": 2,
+    "kingdom": 11
+   },
+   "acres": 467,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7MS2KGB8BZ85S",
+   "name": "Les terres de Bourgogne",
+   "race": 7,
+   "address": {
+    "region": 1,
+    "kingdom": 3
+   },
+   "acres": 810,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7MT46ARAMHBX8",
+   "name": "Lulu1er",
+   "race": 3,
+   "address": {
+    "region": 2,
+    "kingdom": 11
+   },
+   "acres": 524,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7MXTK0CW7KQ1K",
+   "name": "SmexyTrio",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 9
+   },
+   "acres": 596,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M7MYM74QSMA98B",
+   "name": "BonSwag",
+   "race": 6,
+   "address": {
+    "region": 1,
+    "kingdom": 11
+   },
+   "acres": 1256,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M7PH7YXE5YBY4W",
+   "name": "Fangebourg",
+   "race": 16,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 250,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7Q19DJQ269DSC",
+   "name": "Daddygroot",
+   "race": 4,
+   "address": {
+    "region": 2,
+    "kingdom": 6
+   },
+   "acres": 831,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M7QJ8WWZDC73ZY",
+   "name": "Manx",
+   "race": 9,
+   "address": {
+    "region": 1,
+    "kingdom": 2
+   },
+   "acres": 568,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7REF8VDMTYEQ5",
+   "name": "The reBirth LegIon",
+   "race": 10,
+   "address": {
+    "region": 2,
+    "kingdom": 6
+   },
+   "acres": 945,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7RGXTMRD5KNJN",
+   "name": "DARKSIDE",
+   "race": 4,
+   "address": {
+    "region": 2,
+    "kingdom": 6
+   },
+   "acres": 594,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M7Y305DZ9ZCJ1G",
+   "name": "TurboShaft",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 13
+   },
+   "acres": 263,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M82G16CAC196S1",
+   "name": "34TH Poseidon",
+   "race": 13,
+   "address": {
+    "region": 1,
+    "kingdom": 3
+   },
+   "acres": 510,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M86KFKKTKWVZK9",
+   "name": "Azul",
+   "race": 14,
+   "address": {
+    "region": 2,
+    "kingdom": 3
+   },
+   "acres": 782,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M8J6VKR8Z079QK",
+   "name": "Globco International",
+   "race": 13,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 205,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M8MS9SRWG2PKMQ",
+   "name": "NudistLand",
+   "race": 14,
+   "address": {
+    "region": 2,
+    "kingdom": 13
+   },
+   "acres": 517,
+   "dead": false,
+   "crowned": true,
+   "duke": false
+  },
+  {
+   "id": "lord_01M8N5N81VSA6NK5",
+   "name": "Pátzcuaro",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 11
+   },
+   "acres": 705,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M8PXD2HTM3BJ07",
+   "name": "Farador",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 12
+   },
+   "acres": 577,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M8W6CWTPFNMK9R",
+   "name": "Bonies",
+   "race": 1,
+   "address": {
+    "region": 1,
+    "kingdom": 2
+   },
+   "acres": 585,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M8YJ88NKEYARVH",
+   "name": "Pdfh",
+   "race": 12,
+   "address": {
+    "region": 1,
+    "kingdom": 13
+   },
+   "acres": 423,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M8Z9S17DPTKJ0B",
+   "name": "AUX FEUX LES POMPIERS",
+   "race": 7,
+   "address": {
+    "region": 1,
+    "kingdom": 13
+   },
+   "acres": 293,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M91TMXQTD8Y4SN",
+   "name": "Fiendlord Castle",
+   "race": 10,
+   "address": {
+    "region": 1,
+    "kingdom": 2
+   },
+   "acres": 446,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9B7MR81SSPXJ9",
+   "name": "Cowland",
+   "race": 12,
+   "address": {
+    "region": 2,
+    "kingdom": 11
+   },
+   "acres": 646,
+   "dead": false,
+   "crowned": false,
+   "duke": true
+  },
+  {
+   "id": "lord_01M9C2MYYD6W7DGH",
+   "name": "Arkanoide",
+   "race": 11,
+   "address": {
+    "region": 1,
+    "kingdom": 2
+   },
+   "acres": 497,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9EPY36JHR6GWH",
+   "name": "Topper",
+   "race": 4,
+   "address": {
+    "region": 2,
+    "kingdom": 13
+   },
+   "acres": 259,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9PCQP5SJ4J996",
+   "name": "Achnebede",
+   "race": 15,
+   "address": {
+    "region": 2,
+    "kingdom": 9
+   },
+   "acres": 388,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9RFSPWGJDHT42",
+   "name": "Belleterre",
+   "race": 3,
+   "address": {
+    "region": 2,
+    "kingdom": 9
+   },
+   "acres": 422,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9RGRK4C084MEY",
+   "name": "Mikexes",
+   "race": 11,
+   "address": {
+    "region": 2,
+    "kingdom": 9
+   },
+   "acres": 492,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9TP2SXMZ3V8DX",
+   "name": "Mumble",
+   "race": 15,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 320,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9TV7TKX77MN0E",
+   "name": "StormWind",
+   "race": 14,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 388,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9VMT71ABGQN19",
+   "name": "IHateDuriel",
+   "race": 15,
+   "address": {
+    "region": 1,
+    "kingdom": 13
+   },
+   "acres": 399,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9VXF7YS7THH65",
+   "name": "Palisaden",
+   "race": 6,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 524,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9W06GEJ0W4GR8",
+   "name": "ZzmaladezZ",
+   "race": 15,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 250,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01M9XZH06EXBYT52",
+   "name": "zZ Le Malade Zz",
+   "race": 9,
+   "address": {
+    "region": 2,
+    "kingdom": 4
+   },
+   "acres": 292,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01MA5FRVXVAD1KD1",
+   "name": "Odiirnn’s graveyard",
+   "race": 11,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 288,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01MA5NS7WZPKBMP9",
+   "name": "PerymalSector",
+   "race": 10,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 264,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  },
+  {
+   "id": "lord_01MA8N3Q5T968P4R",
+   "name": "Afiore",
+   "race": 7,
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "acres": 288,
+   "dead": false,
+   "crowned": false,
+   "duke": false
+  }
+ ],
+ "kingdoms": [
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 1
+   },
+   "name": "The One",
+   "banner": "banners/1-1-1.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 2
+   },
+   "name": "Le Royaume du Haut-Boc",
+   "banner": "banners/1-2-1.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 3
+   },
+   "name": "Les tueurs d’ennemis",
+   "banner": "banners/1-3-11.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 4
+   },
+   "name": "Royaume de la mort",
+   "banner": "banners/1-4-6.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 5
+   },
+   "name": "Agent du Chaos",
+   "banner": "banners/1-5-3.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 6
+   },
+   "name": "The Bad Boys",
+   "banner": "banners/1-6-6.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 7
+   },
+   "name": "Pipi-Caca-Couilles",
+   "banner": "banners/1-7-1.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 8
+   },
+   "name": "Pot8to",
+   "banner": "banners/1-8-58.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 9
+   },
+   "name": "The New Birth",
+   "banner": "banners/1-9-2.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 10
+   },
+   "name": "Les boulangers",
+   "banner": "banners/1-10-31.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 11
+   },
+   "name": "La Vallée des Anciens",
+   "banner": "banners/1-11-5.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 12
+   },
+   "name": "Le Royaume de Forsena",
+   "banner": "banners/1-12-1.webp"
+  },
+  {
+   "address": {
+    "region": 1,
+    "kingdom": 13
+   },
+   "name": null,
+   "banner": null
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 1
+   },
+   "name": "Les déserteurs",
+   "banner": "banners/2-1-5.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 2
+   },
+   "name": "Le sanctuaire II",
+   "banner": "banners/2-2-12.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 3
+   },
+   "name": "Les vas nu pieds",
+   "banner": "banners/2-3-1.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 4
+   },
+   "name": "Gargantua-sur-Pierre",
+   "banner": "banners/2-4-4.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 5
+   },
+   "name": "Le Pacte",
+   "banner": "banners/2-5-2.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 6
+   },
+   "name": "Les lAte stArteR",
+   "banner": "banners/2-6-1.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 7
+   },
+   "name": "Les Vrais",
+   "banner": "banners/2-7-9.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 8
+   },
+   "name": "Les Cinq Bannières",
+   "banner": "banners/2-8-2.jpg"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 9
+   },
+   "name": "Le Jeu",
+   "banner": "banners/2-9-3.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 10
+   },
+   "name": "Les Frères et cie",
+   "banner": "banners/2-10-24.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 11
+   },
+   "name": "Awasaki aharoura",
+   "banner": "banners/2-11-1.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 12
+   },
+   "name": "L’alliance Erebor-Rohan",
+   "banner": "banners/2-12-3.webp"
+  },
+  {
+   "address": {
+    "region": 2,
+    "kingdom": 13
+   },
+   "name": "Les Durs",
+   "banner": null
+  },
+  {
+   "address": {
+    "region": 10,
+    "kingdom": 50
+   },
+   "name": null,
+   "banner": null
+  }
+ ],
+ "relations": [
+  [
+   "2:8",
+   "1:1",
+   "apresGuerre"
+  ],
+  [
+   "2:9",
+   "1:2",
+   "apresGuerre"
+  ]
+ ],
+ "divine": [
+  "2:1"
+ ],
+ "pen": {
+  "region": 10,
+  "kingdom": 50
+ }
+}

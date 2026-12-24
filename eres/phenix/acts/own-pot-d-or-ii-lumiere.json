@@ -1,0 +1,164 @@
+{
+ "key": "own-pot-d-or-ii-lumiere",
+ "act": {
+  "family": "own",
+  "key": "pot-d-or-ii-lumiere",
+  "label": "Pot d’or II"
+ },
+ "unit": "gold",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "gold",
+   "amount": 1125098
+  }
+ ],
+ "made": 179,
+ "landed": 110,
+ "amount": 1125098,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 64,
+   "landed": 42,
+   "amount": 352648
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 42,
+   "landed": 31,
+   "amount": 612875
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7Q19DJQ269DSC",
+    "name": "Daddygroot"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 23,
+   "landed": 13,
+   "amount": 44300
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 14,
+   "landed": 4,
+   "amount": 38827
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7RGXTMRD5KNJN",
+    "name": "DARKSIDE"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 8,
+   "landed": 4,
+   "amount": 6848
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 5,
+   "landed": 2,
+   "amount": 8100
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7M59YT3JHHQET",
+    "name": "ZzcaribouzZ"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 4,
+   "landed": 0,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "founded": 28,
+   "made": 132,
+   "landed": 77,
+   "amount": 504123
+  },
+  {
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "founded": 23,
+   "made": 42,
+   "landed": 31,
+   "amount": 612875
+  },
+  {
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "founded": 24,
+   "made": 5,
+   "landed": 2,
+   "amount": 8100
+  }
+ ],
+ "best": [],
+ "targets": []
+}

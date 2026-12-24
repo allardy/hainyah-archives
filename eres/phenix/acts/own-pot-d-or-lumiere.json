@@ -1,0 +1,392 @@
+{
+ "key": "own-pot-d-or-lumiere",
+ "act": {
+  "family": "own",
+  "key": "pot-d-or-lumiere",
+  "label": "Pot d’or"
+ },
+ "unit": "gold",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "gold",
+   "amount": 39773267
+  }
+ ],
+ "made": 10550,
+ "landed": 9588,
+ "amount": 39773267,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1856,
+   "landed": 1752,
+   "amount": 7393544
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1226,
+   "landed": 1099,
+   "amount": 4348833
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 656,
+   "landed": 625,
+   "amount": 4651123
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WTPWY3V6GYJB",
+    "name": "Sable de mer"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 561,
+   "landed": 525,
+   "amount": 1882420
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 524,
+   "landed": 460,
+   "amount": 2124256
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W245D4MFWJ46",
+    "name": "Osiris"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 503,
+   "landed": 475,
+   "amount": 3827214
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7RGXTMRD5KNJN",
+    "name": "DARKSIDE"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 491,
+   "landed": 453,
+   "amount": 789314
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7M59YT3JHHQET",
+    "name": "ZzcaribouzZ"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 486,
+   "landed": 412,
+   "amount": 941454
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7H7SGMT8JJFPG",
+    "name": "Hellway"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 485,
+   "landed": 422,
+   "amount": 1168946
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 457,
+   "landed": 424,
+   "amount": 2055489
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M5MA1MNEJHQRK7",
+    "name": "Nezthsa"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 340,
+   "landed": 315,
+   "amount": 1316567
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VJPJTSMB73NC",
+    "name": "Nogard"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 332,
+   "landed": 306,
+   "amount": 1259396
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 304,
+   "landed": 277,
+   "amount": 1442784
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7Q19DJQ269DSC",
+    "name": "Daddygroot"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 240,
+   "landed": 217,
+   "amount": 447332
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4YK1S1512W2B7",
+    "name": "Monsieur"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 198,
+   "landed": 180,
+   "amount": 272863
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 194,
+   "landed": 182,
+   "amount": 1219718
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M86KFKKTKWVZK9",
+    "name": "Azul"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 193,
+   "landed": 147,
+   "amount": 251352
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7FC9487J3J6VH",
+    "name": "Les Terres de Breizh"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 186,
+   "landed": 156,
+   "amount": 744079
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 126,
+   "landed": 101,
+   "amount": 353086
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 93,
+   "landed": 84,
+   "amount": 447104
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "founded": 28,
+   "made": 5688,
+   "landed": 5176,
+   "amount": 17513049
+  },
+  {
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "founded": 6,
+   "made": 761,
+   "landed": 701,
+   "amount": 3498273
+  },
+  {
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "founded": 24,
+   "made": 2223,
+   "landed": 1993,
+   "amount": 7294625
+  },
+  {
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "founded": 23,
+   "made": 1134,
+   "landed": 1052,
+   "amount": 7067667
+  },
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 503,
+   "landed": 475,
+   "amount": 3827214
+  },
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 241,
+   "landed": 191,
+   "amount": 572439
+  }
+ ],
+ "best": [],
+ "targets": []
+}

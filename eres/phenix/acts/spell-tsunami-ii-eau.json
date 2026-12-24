@@ -1,0 +1,87 @@
+{
+ "key": "spell-tsunami-ii-eau",
+ "act": {
+  "family": "spell",
+  "key": "tsunami-ii-eau",
+  "label": "Tsunami II"
+ },
+ "unit": "buildings",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "buildings",
+   "amount": 3
+  }
+ ],
+ "made": 1,
+ "landed": 1,
+ "amount": 3,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 3
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 1,
+   "landed": 1,
+   "amount": 3
+  }
+ ],
+ "best": [
+  {
+   "day": 1852,
+   "amount": 3,
+   "holder": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "against": {
+    "kind": "lordship",
+    "id": "lord_01M7ENVM2Z24XZSH",
+    "name": "New Almekia"
+   }
+  }
+ ],
+ "targets": [
+  {
+   "target": {
+    "kind": "lordship",
+    "id": "lord_01M7ENVM2Z24XZSH",
+    "name": "New Almekia"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 1,
+   "landed": 1
+  }
+ ]
+}

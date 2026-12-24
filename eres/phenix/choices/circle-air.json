@@ -1,0 +1,710 @@
+{
+ "key": "circle-air",
+ "group": "circle",
+ "kind": "air",
+ "name": "Air",
+ "lords": 52,
+ "standing": 26,
+ "amount": 52,
+ "share": 0.20553359683794467,
+ "acres": 1010.1153846153846,
+ "won": 438,
+ "race": {
+  "id": 8,
+  "ref": "hobbit",
+  "name": "Hobbit"
+ },
+ "marched": null,
+ "races": [
+  {
+   "of": 18,
+   "won": 118,
+   "acres": 1039.75,
+   "among": 18,
+   "lords": 18,
+   "amount": 18,
+   "standing": 8,
+   "marched": null,
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "forced": true
+  },
+  {
+   "of": 5,
+   "won": 18,
+   "acres": 702,
+   "among": 5,
+   "lords": 2,
+   "amount": 2,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "forced": false
+  },
+  {
+   "of": 6,
+   "won": 53,
+   "acres": 1691.5,
+   "among": 6,
+   "lords": 2,
+   "amount": 2,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "forced": false
+  },
+  {
+   "of": 16,
+   "won": 80,
+   "acres": 1520,
+   "among": 16,
+   "lords": 5,
+   "amount": 5,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "forced": false
+  },
+  {
+   "of": 10,
+   "won": 27,
+   "acres": 909.5,
+   "among": 10,
+   "lords": 3,
+   "amount": 3,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "forced": false
+  },
+  {
+   "of": 27,
+   "won": 76,
+   "acres": 1504,
+   "among": 27,
+   "lords": 7,
+   "amount": 7,
+   "standing": 3,
+   "marched": null,
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "forced": false
+  },
+  {
+   "of": 37,
+   "won": 22,
+   "acres": 486.8,
+   "among": 37,
+   "lords": 7,
+   "amount": 7,
+   "standing": 5,
+   "marched": null,
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "forced": false
+  },
+  {
+   "of": 22,
+   "won": 17,
+   "acres": 1194,
+   "among": 22,
+   "lords": 4,
+   "amount": 4,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "forced": false
+  },
+  {
+   "of": 25,
+   "won": 27,
+   "acres": 1474,
+   "among": 25,
+   "lords": 2,
+   "amount": 2,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "forced": false
+  },
+  {
+   "of": 15,
+   "won": 0,
+   "acres": 205,
+   "among": 15,
+   "lords": 1,
+   "amount": 1,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "forced": false
+  },
+  {
+   "of": 15,
+   "won": 0,
+   "acres": null,
+   "among": 15,
+   "lords": 1,
+   "amount": 1,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "forced": false
+  }
+ ],
+ "users": [
+  {
+   "won": 37,
+   "acres": 2659,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TKG6G13JTAY1",
+    "name": "The Old Forest"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   }
+  },
+  {
+   "won": 29,
+   "acres": 2065,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 30,
+   "acres": 2055,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "name": "Eldoria"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 33,
+   "acres": 1861,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 13,
+   "acres": 1526,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WM1SA75SWM2V",
+    "name": "Land H"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 80,
+   "acres": 1520,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   }
+  },
+  {
+   "won": 27,
+   "acres": 1474,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   }
+  },
+  {
+   "won": 11,
+   "acres": 1279,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7G52SZQX5S6N1",
+    "name": "Mithrandir"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 30,
+   "acres": 1249,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 17,
+   "acres": 1194,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7H7WGM0SPN6W5",
+    "name": "Jérusalem"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 12,
+   "acres": 1077,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   }
+  },
+  {
+   "won": 7,
+   "acres": 810,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 27,
+   "acres": 808,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 15,
+   "acres": 742,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7GRN9HV4HFQRT",
+    "name": "Ageris"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   }
+  },
+  {
+   "won": 16,
+   "acres": 724,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7K31CHY1BC5BJ",
+    "name": "Rider94"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   }
+  },
+  {
+   "won": 10,
+   "acres": 716,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7H0Q9KFDW12NH",
+    "name": "Ambaria"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   }
+  },
+  {
+   "won": 10,
+   "acres": 703,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7GN6VAMTEGR8C",
+    "name": "zDeViLz"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  },
+  {
+   "won": 8,
+   "acres": 688,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7KZ2KJ2QTVRGJ",
+    "name": "Clos-des-Girolles"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   }
+  },
+  {
+   "won": 13,
+   "acres": 596,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MXTK0CW7KQ1K",
+    "name": "SmexyTrio"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 9,
+   "acres": 532,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7EAYEFV7WJRSC",
+    "name": "Saint-Goerge"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  }
+ ],
+ "acts": [
+  {
+   "act": {
+    "family": "own",
+    "key": "elemental-d-air-air",
+    "label": "Élémental d’air"
+   },
+   "made": 2084,
+   "landed": 1984,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "ombrage-air",
+    "label": "Ombrage"
+   },
+   "made": 1754,
+   "landed": 1614,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "marche-rapide-air",
+    "label": "Marche rapide"
+   },
+   "made": 1539,
+   "landed": 1433,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "foudre-en-foret-air",
+    "label": "Foudre en forêt"
+   },
+   "made": 1155,
+   "landed": 652,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-d-air-air",
+    "label": "Mur d’air"
+   },
+   "made": 514,
+   "landed": 476,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-electrique-air",
+    "label": "Mur électrique"
+   },
+   "made": 402,
+   "landed": 339,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "nuage-furtif-air",
+    "label": "Nuage furtif"
+   },
+   "made": 355,
+   "landed": 220,
+   "amount": 643895
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "invisibilite-air",
+    "label": "Invisibilité"
+   },
+   "made": 350,
+   "landed": 303,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "souffle-de-l-etalon-air",
+    "label": "Souffle de l’étalon"
+   },
+   "made": 312,
+   "landed": 271,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "oeil-du-faucon-air",
+    "label": "Oeil du faucon"
+   },
+   "made": 305,
+   "landed": 271,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "sphere-d-air-air",
+    "label": "Sphère d’air"
+   },
+   "made": 294,
+   "landed": 253,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "elemental-d-air-ii-air",
+    "label": "Élémental d’air II"
+   },
+   "made": 223,
+   "landed": 188,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tornade-ii-air",
+    "label": "Tornade II"
+   },
+   "made": 164,
+   "landed": 131,
+   "amount": 1077
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "souffle-de-l-etalon-ii-air",
+    "label": "Souffle de l’étalon II"
+   },
+   "made": 138,
+   "landed": 112,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tornade-i-air",
+    "label": "Tornade I"
+   },
+   "made": 130,
+   "landed": 107,
+   "amount": 191
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "invisibilite-ii-air",
+    "label": "Invisibilité II"
+   },
+   "made": 85,
+   "landed": 77,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "vaccum-air",
+    "label": "Vacuum"
+   },
+   "made": 78,
+   "landed": 68,
+   "amount": 10194
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tornade-iii-air",
+    "label": "Tornade III"
+   },
+   "made": 31,
+   "landed": 22,
+   "amount": 254
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "tempete-de-vent-air",
+    "label": "Tempête de vent"
+   },
+   "made": 5,
+   "landed": 4,
+   "amount": 0
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "key": "own-travaux-forces-orc",
+ "act": {
+  "family": "own",
+  "key": "travaux-forces-orc",
+  "label": "Travaux forcés"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 180,
+ "landed": 133,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T4RADDQV8T86",
+    "name": "Eternal Forest"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 91,
+   "landed": 67,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 66,
+   "landed": 49,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 23,
+   "landed": 17,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "founded": 22,
+   "made": 180,
+   "landed": 133,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

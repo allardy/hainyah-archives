@@ -1,0 +1,599 @@
+{
+ "key": "building-chateau",
+ "group": "building",
+ "kind": "chateau",
+ "name": "Châteaux",
+ "lords": 114,
+ "standing": 108,
+ "amount": 185748,
+ "share": 0.0012709761302365028,
+ "acres": 1326.0092592592594,
+ "won": 2675,
+ "race": {
+  "id": 1,
+  "ref": "amazone",
+  "name": "Amazone"
+ },
+ "marched": null,
+ "races": [
+  {
+   "of": 24076710,
+   "won": 374,
+   "acres": 2120.923076923077,
+   "among": 20,
+   "lords": 14,
+   "amount": 37563,
+   "standing": 13,
+   "marched": null,
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "forced": false
+  },
+  {
+   "of": 3355736,
+   "won": 66,
+   "acres": 1290.75,
+   "among": 4,
+   "lords": 4,
+   "amount": 4829,
+   "standing": 4,
+   "marched": null,
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "forced": false
+  },
+  {
+   "of": 6806357,
+   "won": 98,
+   "acres": 1738.25,
+   "among": 6,
+   "lords": 4,
+   "amount": 9572,
+   "standing": 4,
+   "marched": null,
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "forced": false
+  },
+  {
+   "of": 3578898,
+   "won": 101,
+   "acres": 935.75,
+   "among": 5,
+   "lords": 4,
+   "amount": 4704,
+   "standing": 4,
+   "marched": null,
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "forced": false
+  },
+  {
+   "of": 3460461,
+   "won": 62,
+   "acres": 1172,
+   "among": 5,
+   "lords": 3,
+   "amount": 4518,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "forced": false
+  },
+  {
+   "of": 9911112,
+   "won": 153,
+   "acres": 1318.8333333333333,
+   "among": 10,
+   "lords": 6,
+   "amount": 12848,
+   "standing": 6,
+   "marched": null,
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "forced": false
+  },
+  {
+   "of": 16049337,
+   "won": 283,
+   "acres": 1161.9285714285713,
+   "among": 25,
+   "lords": 14,
+   "amount": 20264,
+   "standing": 14,
+   "marched": null,
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "forced": false
+  },
+  {
+   "of": 8330728,
+   "won": 198,
+   "acres": 1404.5,
+   "among": 8,
+   "lords": 6,
+   "amount": 10357,
+   "standing": 6,
+   "marched": null,
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "forced": false
+  },
+  {
+   "of": 7097347,
+   "won": 115,
+   "acres": 1848,
+   "among": 17,
+   "lords": 4,
+   "amount": 8725,
+   "standing": 3,
+   "marched": null,
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "forced": false
+  },
+  {
+   "of": 9683404,
+   "won": 241,
+   "acres": 1075.6666666666667,
+   "among": 14,
+   "lords": 10,
+   "amount": 11820,
+   "standing": 9,
+   "marched": null,
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "forced": false
+  },
+  {
+   "of": 21208274,
+   "won": 260,
+   "acres": 1154.7058823529412,
+   "among": 36,
+   "lords": 17,
+   "amount": 25659,
+   "standing": 17,
+   "marched": null,
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "forced": false
+  },
+  {
+   "of": 9162942,
+   "won": 143,
+   "acres": 1277.5714285714287,
+   "among": 17,
+   "lords": 7,
+   "amount": 10894,
+   "standing": 7,
+   "marched": null,
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "forced": false
+  },
+  {
+   "of": 7313160,
+   "won": 117,
+   "acres": 1289.5,
+   "among": 17,
+   "lords": 6,
+   "amount": 8136,
+   "standing": 6,
+   "marched": null,
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "forced": false
+  },
+  {
+   "of": 4782309,
+   "won": 180,
+   "acres": 1242,
+   "among": 13,
+   "lords": 3,
+   "amount": 4819,
+   "standing": 3,
+   "marched": null,
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "forced": false
+  },
+  {
+   "of": 3305631,
+   "won": 131,
+   "acres": 907.3333333333334,
+   "among": 12,
+   "lords": 3,
+   "amount": 3316,
+   "standing": 3,
+   "marched": null,
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "forced": false
+  },
+  {
+   "of": 8023533,
+   "won": 153,
+   "acres": 977.7142857142857,
+   "among": 22,
+   "lords": 9,
+   "amount": 7724,
+   "standing": 7,
+   "marched": null,
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "forced": false
+  }
+ ],
+ "users": [
+  {
+   "won": 29,
+   "acres": 4176,
+   "share": 0.0017287586862745682,
+   "amount": 5799,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W1VMAV2S56DR",
+    "name": "Pot8to sad de chips"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 38,
+   "acres": 3473,
+   "share": 0.0017267628537530387,
+   "amount": 4995,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 37,
+   "acres": 3508,
+   "share": 0.0017077526756964633,
+   "amount": 5109,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 31,
+   "acres": 3116,
+   "share": 0.00169350535949024,
+   "amount": 4996,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W7ZSQ4DHV542",
+    "name": "Pot8to Ruffles"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 27,
+   "acres": 2978,
+   "share": 0.0016795454129067446,
+   "amount": 4767,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WD4J2C9WMV4Q",
+    "name": "Pot8to Doubleb8ked"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 12,
+   "acres": 1077,
+   "share": 0.0016219706030716713,
+   "amount": 2045,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   }
+  },
+  {
+   "won": 29,
+   "acres": 1799,
+   "share": 0.001598175578034682,
+   "amount": 3539,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M44GFPT377N37P",
+    "name": "Le Gobelin"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   }
+  },
+  {
+   "won": 33,
+   "acres": 1861,
+   "share": 0.0015976247267076127,
+   "amount": 3631,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 24,
+   "acres": 2024,
+   "share": 0.0015938022291640292,
+   "amount": 3248,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   }
+  },
+  {
+   "won": 25,
+   "acres": 1809,
+   "share": 0.0015913522006443448,
+   "amount": 2447,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4BJQB19EPTSH9",
+    "name": "Krayzee Town"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  },
+  {
+   "won": 18,
+   "acres": 1891,
+   "share": 0.0015799168167373561,
+   "amount": 3075,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WESQ15FRA248",
+    "name": "Alqualonde"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  },
+  {
+   "won": 37,
+   "acres": 2659,
+   "share": 0.0015629301939482515,
+   "amount": 3775,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TKG6G13JTAY1",
+    "name": "The Old Forest"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   }
+  },
+  {
+   "won": 30,
+   "acres": 2055,
+   "share": 0.0015513639110801907,
+   "amount": 3550,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "name": "Eldoria"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 43,
+   "acres": 2096,
+   "share": 0.0015463973597244854,
+   "amount": 3554,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   }
+  },
+  {
+   "won": 17,
+   "acres": 496,
+   "share": 0.0015428204471495722,
+   "amount": 3277,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9BNQ80RQPPX",
+    "name": "Eldenhall"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  },
+  {
+   "won": 25,
+   "acres": 1474,
+   "share": 0.0015310088080330638,
+   "amount": 2669,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   }
+  },
+  {
+   "won": 33,
+   "acres": 2004,
+   "share": 0.001528290973842207,
+   "amount": 3258,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "name": "Enma-o"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   }
+  },
+  {
+   "won": 21,
+   "acres": 1751,
+   "share": 0.0015194478451565766,
+   "amount": 2795,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   }
+  },
+  {
+   "won": 35,
+   "acres": 2168,
+   "share": 0.0015114602435755378,
+   "amount": 2499,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   }
+  },
+  {
+   "won": 61,
+   "acres": 1953,
+   "share": 0.0015030590222434375,
+   "amount": 3111,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   }
+  }
+ ],
+ "acts": []
+}

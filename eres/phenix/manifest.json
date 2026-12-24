@@ -1,0 +1,2663 @@
+{
+ "era": {
+  "slug": "phenix",
+  "name": "Ère du Phénix",
+  "startedAt": "2026-10-01T15:00:00.000Z",
+  "dayIntervalMs": 3600000,
+  "cutoffDay": 1933
+ },
+ "draft": false,
+ "source": "https://hainyah.com/stats/phenix",
+ "game": {
+  "ok": true,
+  "version": "3.44.0",
+  "build": "66aee7ae8e3273858bb62268843b2989d8746c6e"
+ },
+ "exportedAt": "2026-12-24T15:15:42.364Z",
+ "files": [
+  {
+   "path": "acts/attack-mageVoleur.json",
+   "bytes": 12885
+  },
+  {
+   "path": "acts/attack-raid.json",
+   "bytes": 12701
+  },
+  {
+   "path": "acts/attack-siege.json",
+   "bytes": 12876
+  },
+  {
+   "path": "acts/attack-traditionnelle.json",
+   "bytes": 13222
+  },
+  {
+   "path": "acts/own-acte-noble.json",
+   "bytes": 7464
+  },
+  {
+   "path": "acts/own-antimagie-lumiere.json",
+   "bytes": 1313
+  },
+  {
+   "path": "acts/own-arc-divin-lumiere.json",
+   "bytes": 5189
+  },
+  {
+   "path": "acts/own-arc-en-ciel-eau.json",
+   "bytes": 4696
+  },
+  {
+   "path": "acts/own-archers-zombies-mort-vivant.json",
+   "bytes": 715
+  },
+  {
+   "path": "acts/own-armure-instantannee-gobelin.json",
+   "bytes": 967
+  },
+  {
+   "path": "acts/own-aura-lumineuse-i-lumiere.json",
+   "bytes": 3351
+  },
+  {
+   "path": "acts/own-aura-lumineuse-ii-lumiere.json",
+   "bytes": 714
+  },
+  {
+   "path": "acts/own-aurore-boreale-terre.json",
+   "bytes": 3834
+  },
+  {
+   "path": "acts/own-benediction-lumiere.json",
+   "bytes": 1391
+  },
+  {
+   "path": "acts/own-bouclier-d-assaut-genie.json",
+   "bytes": 1897
+  },
+  {
+   "path": "acts/own-bouclier-de-glace-eau.json",
+   "bytes": 4329
+  },
+  {
+   "path": "acts/own-brume-eau.json",
+   "bytes": 5814
+  },
+  {
+   "path": "acts/own-camouflage-malea.json",
+   "bytes": 1160
+  },
+  {
+   "path": "acts/own-chevaux-fantomes-noire.json",
+   "bytes": 1974
+  },
+  {
+   "path": "acts/own-coeur-de-feu-feu.json",
+   "bytes": 3906
+  },
+  {
+   "path": "acts/own-corne-d-abondance-terre.json",
+   "bytes": 2992
+  },
+  {
+   "path": "acts/own-corruption-elfe-noir.json",
+   "bytes": 941
+  },
+  {
+   "path": "acts/own-culture-instantanee-terre.json",
+   "bytes": 6490
+  },
+  {
+   "path": "acts/own-dome-de-roc-nain.json",
+   "bytes": 2314
+  },
+  {
+   "path": "acts/own-dome-divin-lumiere.json",
+   "bytes": 1940
+  },
+  {
+   "path": "acts/own-economie-prolifique-malea.json",
+   "bytes": 1200
+  },
+  {
+   "path": "acts/own-elemental-d-air-air.json",
+   "bytes": 6784
+  },
+  {
+   "path": "acts/own-elemental-d-air-ii-air.json",
+   "bytes": 3703
+  },
+  {
+   "path": "acts/own-elemental-d-eau-eau.json",
+   "bytes": 5615
+  },
+  {
+   "path": "acts/own-ensoleillement-feu.json",
+   "bytes": 4246
+  },
+  {
+   "path": "acts/own-etalon-de-lumiere-lumiere.json",
+   "bytes": 5117
+  },
+  {
+   "path": "acts/own-etincelle-lumiere.json",
+   "bytes": 6112
+  },
+  {
+   "path": "acts/own-etoile-brillante-lumiere.json",
+   "bytes": 3245
+  },
+  {
+   "path": "acts/own-filon-d-or-ii-terre.json",
+   "bytes": 1569
+  },
+  {
+   "path": "acts/own-filon-d-or-terre.json",
+   "bytes": 4916
+  },
+  {
+   "path": "acts/own-frenesie-totale-gargouille.json",
+   "bytes": 724
+  },
+  {
+   "path": "acts/own-furie-en-siege-amazone.json",
+   "bytes": 2143
+  },
+  {
+   "path": "acts/own-golem-de-pierre-terre.json",
+   "bytes": 2210
+  },
+  {
+   "path": "acts/own-invisibilite-air.json",
+   "bytes": 3838
+  },
+  {
+   "path": "acts/own-invisibilite-ii-air.json",
+   "bytes": 2569
+  },
+  {
+   "path": "acts/own-invisibilite-noire.json",
+   "bytes": 1341
+  },
+  {
+   "path": "acts/own-irrigation-eau.json",
+   "bytes": 6096
+  },
+  {
+   "path": "acts/own-jardin-d-eden-terre.json",
+   "bytes": 6422
+  },
+  {
+   "path": "acts/own-marche-rapide-air.json",
+   "bytes": 6615
+  },
+  {
+   "path": "acts/own-mobilisation-humain.json",
+   "bytes": 2104
+  },
+  {
+   "path": "acts/own-mort-aux-trousses-mort-vivant.json",
+   "bytes": 971
+  },
+  {
+   "path": "acts/own-mur-d-air-air.json",
+   "bytes": 6568
+  },
+  {
+   "path": "acts/own-mur-d-eau-eau.json",
+   "bytes": 5839
+  },
+  {
+   "path": "acts/own-mur-de-cristal-eau.json",
+   "bytes": 1067
+  },
+  {
+   "path": "acts/own-mur-de-feu-feu.json",
+   "bytes": 3432
+  },
+  {
+   "path": "acts/own-mur-de-glace-eau.json",
+   "bytes": 4702
+  },
+  {
+   "path": "acts/own-mur-de-granite-terre.json",
+   "bytes": 5794
+  },
+  {
+   "path": "acts/own-mur-de-magma-feu.json",
+   "bytes": 2175
+  },
+  {
+   "path": "acts/own-mur-de-pierre-terre.json",
+   "bytes": 6375
+  },
+  {
+   "path": "acts/own-mur-des-horreurs-noire.json",
+   "bytes": 1498
+  },
+  {
+   "path": "acts/own-mur-des-tenebres-noire.json",
+   "bytes": 3390
+  },
+  {
+   "path": "acts/own-mur-electrique-air.json",
+   "bytes": 3859
+  },
+  {
+   "path": "acts/own-oeil-du-faucon-air.json",
+   "bytes": 5099
+  },
+  {
+   "path": "acts/own-ombrage-air.json",
+   "bytes": 6596
+  },
+  {
+   "path": "acts/own-patrouille-elfe-des-bois.json",
+   "bytes": 1729
+  },
+  {
+   "path": "acts/own-pepiniere-ii-terre.json",
+   "bytes": 3214
+  },
+  {
+   "path": "acts/own-pepiniere-terre.json",
+   "bytes": 6527
+  },
+  {
+   "path": "acts/own-pluie-en-foret-eau.json",
+   "bytes": 4711
+  },
+  {
+   "path": "acts/own-pot-d-or-ii-lumiere.json",
+   "bytes": 2573
+  },
+  {
+   "path": "acts/own-pot-d-or-lumiere.json",
+   "bytes": 6353
+  },
+  {
+   "path": "acts/own-prosperite-centaure.json",
+   "bytes": 1842
+  },
+  {
+   "path": "acts/own-revelation-lumiere.json",
+   "bytes": 3088
+  },
+  {
+   "path": "acts/own-riviere-magique-eau.json",
+   "bytes": 1128
+  },
+  {
+   "path": "acts/own-soif-de-combat-hobbit.json",
+   "bytes": 1177
+  },
+  {
+   "path": "acts/own-souffle-de-l-etalon-air.json",
+   "bytes": 4741
+  },
+  {
+   "path": "acts/own-souffle-de-l-etalon-ii-air.json",
+   "bytes": 1723
+  },
+  {
+   "path": "acts/own-sphere-d-air-air.json",
+   "bytes": 3840
+  },
+  {
+   "path": "acts/own-sphere-d-eau-eau.json",
+   "bytes": 1303
+  },
+  {
+   "path": "acts/own-sphere-de-feu-feu.json",
+   "bytes": 2557
+  },
+  {
+   "path": "acts/own-sphere-de-terre-terre.json",
+   "bytes": 5761
+  },
+  {
+   "path": "acts/own-sphere-noire-noire.json",
+   "bytes": 1955
+  },
+  {
+   "path": "acts/own-terres-fertiles-ii-terre.json",
+   "bytes": 6055
+  },
+  {
+   "path": "acts/own-terres-fertiles-iii-terre.json",
+   "bytes": 1963
+  },
+  {
+   "path": "acts/own-terres-fertiles-terre.json",
+   "bytes": 6909
+  },
+  {
+   "path": "acts/own-travaux-forces-orc.json",
+   "bytes": 1169
+  },
+  {
+   "path": "acts/own-trou-noir.json",
+   "bytes": 5176
+  },
+  {
+   "path": "acts/own-vide-noir.json",
+   "bytes": 6830
+  },
+  {
+   "path": "acts/royal-ralentissement.json",
+   "bytes": 3133
+  },
+  {
+   "path": "acts/royal-verrou-de-reserve.json",
+   "bytes": 3651
+  },
+  {
+   "path": "acts/spell-appropriation-genie.json",
+   "bytes": 4342
+  },
+  {
+   "path": "acts/spell-attaque-venimeuse-i-noire.json",
+   "bytes": 11053
+  },
+  {
+   "path": "acts/spell-attaque-venimeuse-ii-noire.json",
+   "bytes": 8086
+  },
+  {
+   "path": "acts/spell-aura-malefique-noire.json",
+   "bytes": 1801
+  },
+  {
+   "path": "acts/spell-boule-de-cristal.json",
+   "bytes": 7601
+  },
+  {
+   "path": "acts/spell-boule-de-feu-feu.json",
+   "bytes": 7644
+  },
+  {
+   "path": "acts/spell-boule-de-lumiere-lumiere.json",
+   "bytes": 5114
+  },
+  {
+   "path": "acts/spell-brasier-i-feu.json",
+   "bytes": 7791
+  },
+  {
+   "path": "acts/spell-cage-magique-noire.json",
+   "bytes": 1948
+  },
+  {
+   "path": "acts/spell-carnivore-ii-noire.json",
+   "bytes": 2259
+  },
+  {
+   "path": "acts/spell-carnivore-noire.json",
+   "bytes": 10137
+  },
+  {
+   "path": "acts/spell-clairvoyance.json",
+   "bytes": 7529
+  },
+  {
+   "path": "acts/spell-devastation-i-noire.json",
+   "bytes": 4545
+  },
+  {
+   "path": "acts/spell-eblouissement-lumiere.json",
+   "bytes": 6970
+  },
+  {
+   "path": "acts/spell-effondrement-cyclope.json",
+   "bytes": 2486
+  },
+  {
+   "path": "acts/spell-elemental-de-feu-feu.json",
+   "bytes": 5128
+  },
+  {
+   "path": "acts/spell-envoutement-amazone.json",
+   "bytes": 3449
+  },
+  {
+   "path": "acts/spell-epidemie-noire.json",
+   "bytes": 1502
+  },
+  {
+   "path": "acts/spell-eruption-volcanique-feu.json",
+   "bytes": 3572
+  },
+  {
+   "path": "acts/spell-famine-noire.json",
+   "bytes": 7282
+  },
+  {
+   "path": "acts/spell-feu-de-foret-feu.json",
+   "bytes": 9598
+  },
+  {
+   "path": "acts/spell-foudre-en-foret-air.json",
+   "bytes": 8993
+  },
+  {
+   "path": "acts/spell-foudre-i-lumiere.json",
+   "bytes": 11535
+  },
+  {
+   "path": "acts/spell-fusion-feu.json",
+   "bytes": 4729
+  },
+  {
+   "path": "acts/spell-illumination-ii-lumiere.json",
+   "bytes": 7169
+  },
+  {
+   "path": "acts/spell-illumination-lumiere.json",
+   "bytes": 10924
+  },
+  {
+   "path": "acts/spell-incendie-i-feu.json",
+   "bytes": 9204
+  },
+  {
+   "path": "acts/spell-incendie-ii-feu.json",
+   "bytes": 9293
+  },
+  {
+   "path": "acts/spell-incendie-iii-feu.json",
+   "bytes": 7387
+  },
+  {
+   "path": "acts/spell-inondation-eau.json",
+   "bytes": 7297
+  },
+  {
+   "path": "acts/spell-main-d-abondance-elfe-noble.json",
+   "bytes": 7695
+  },
+  {
+   "path": "acts/spell-nuage-furtif-air.json",
+   "bytes": 8937
+  },
+  {
+   "path": "acts/spell-osmose-eau.json",
+   "bytes": 7899
+  },
+  {
+   "path": "acts/spell-peur-noire-noire.json",
+   "bytes": 3653
+  },
+  {
+   "path": "acts/spell-pluie-de-meteores-i-feu.json",
+   "bytes": 1326
+  },
+  {
+   "path": "acts/spell-raz-de-maree-eau.json",
+   "bytes": 8663
+  },
+  {
+   "path": "acts/spell-secheresse-feu.json",
+   "bytes": 6508
+  },
+  {
+   "path": "acts/spell-secheresse-totale-feu.json",
+   "bytes": 5405
+  },
+  {
+   "path": "acts/spell-secousse-terre.json",
+   "bytes": 9791
+  },
+  {
+   "path": "acts/spell-sterilisation-terre.json",
+   "bytes": 7558
+  },
+  {
+   "path": "acts/spell-tempete-de-vent-air.json",
+   "bytes": 1982
+  },
+  {
+   "path": "acts/spell-tornade-i-air.json",
+   "bytes": 8456
+  },
+  {
+   "path": "acts/spell-tornade-ii-air.json",
+   "bytes": 8716
+  },
+  {
+   "path": "acts/spell-tornade-iii-air.json",
+   "bytes": 6846
+  },
+  {
+   "path": "acts/spell-tremblement-de-terre-i-terre.json",
+   "bytes": 9026
+  },
+  {
+   "path": "acts/spell-tremblement-de-terre-ii-terre.json",
+   "bytes": 6065
+  },
+  {
+   "path": "acts/spell-trouille-cyclope.json",
+   "bytes": 3156
+  },
+  {
+   "path": "acts/spell-tsunami-ii-eau.json",
+   "bytes": 1280
+  },
+  {
+   "path": "acts/spell-vaccum-air.json",
+   "bytes": 8475
+  },
+  {
+   "path": "acts/theft-attentat.json",
+   "bytes": 12989
+  },
+  {
+   "path": "acts/theft-chevaux.json",
+   "bytes": 13273
+  },
+  {
+   "path": "acts/theft-coffres.json",
+   "bytes": 13573
+  },
+  {
+   "path": "acts/theft-embuscade.json",
+   "bytes": 11146
+  },
+  {
+   "path": "acts/theft-informationCommandement.json",
+   "bytes": 7523
+  },
+  {
+   "path": "acts/theft-informationConseillers.json",
+   "bytes": 7503
+  },
+  {
+   "path": "acts/theft-informationMage.json",
+   "bytes": 7518
+  },
+  {
+   "path": "acts/theft-informationsMilitaires.json",
+   "bytes": 7615
+  },
+  {
+   "path": "acts/theft-informationVille.json",
+   "bytes": 7566
+  },
+  {
+   "path": "acts/theft-kidnapping.json",
+   "bytes": 13346
+  },
+  {
+   "path": "acts/theft-objetsMagiques.json",
+   "bytes": 13229
+  },
+  {
+   "path": "acts/theft-onagres.json",
+   "bytes": 12936
+  },
+  {
+   "path": "acts/theft-pyromane.json",
+   "bytes": 13268
+  },
+  {
+   "path": "acts/theft-rumeurs.json",
+   "bytes": 7503
+  },
+  {
+   "path": "acts/theft-rumeursDeGuerre.json",
+   "bytes": 7470
+  },
+  {
+   "path": "acts/theft-sabotage.json",
+   "bytes": 13161
+  },
+  {
+   "path": "acts/theft-scierie.json",
+   "bytes": 13366
+  },
+  {
+   "path": "acts/theft-silos.json",
+   "bytes": 13317
+  },
+  {
+   "path": "acts/theft-souillure.json",
+   "bytes": 13163
+  },
+  {
+   "path": "acts/theft-trebuchets.json",
+   "bytes": 12511
+  },
+  {
+   "path": "acts/theft-volArmure.json",
+   "bytes": 6557
+  },
+  {
+   "path": "advisers.json",
+   "bytes": 195034
+  },
+  {
+   "path": "arsenal.json",
+   "bytes": 83267
+  },
+  {
+   "path": "banners/1-1-1.webp",
+   "bytes": 110856
+  },
+  {
+   "path": "banners/1-10-1.webp",
+   "bytes": 144292
+  },
+  {
+   "path": "banners/1-10-10.webp",
+   "bytes": 156650
+  },
+  {
+   "path": "banners/1-10-11.webp",
+   "bytes": 169300
+  },
+  {
+   "path": "banners/1-10-12.webp",
+   "bytes": 169836
+  },
+  {
+   "path": "banners/1-10-13.webp",
+   "bytes": 177730
+  },
+  {
+   "path": "banners/1-10-14.webp",
+   "bytes": 189922
+  },
+  {
+   "path": "banners/1-10-15.webp",
+   "bytes": 159928
+  },
+  {
+   "path": "banners/1-10-16.webp",
+   "bytes": 164870
+  },
+  {
+   "path": "banners/1-10-17.webp",
+   "bytes": 197008
+  },
+  {
+   "path": "banners/1-10-18.webp",
+   "bytes": 212276
+  },
+  {
+   "path": "banners/1-10-19.webp",
+   "bytes": 180910
+  },
+  {
+   "path": "banners/1-10-2.jpg",
+   "bytes": 88880
+  },
+  {
+   "path": "banners/1-10-20.webp",
+   "bytes": 142204
+  },
+  {
+   "path": "banners/1-10-21.webp",
+   "bytes": 210550
+  },
+  {
+   "path": "banners/1-10-22.webp",
+   "bytes": 139396
+  },
+  {
+   "path": "banners/1-10-23.webp",
+   "bytes": 178146
+  },
+  {
+   "path": "banners/1-10-24.webp",
+   "bytes": 205120
+  },
+  {
+   "path": "banners/1-10-25.webp",
+   "bytes": 141592
+  },
+  {
+   "path": "banners/1-10-26.webp",
+   "bytes": 169130
+  },
+  {
+   "path": "banners/1-10-27.webp",
+   "bytes": 215800
+  },
+  {
+   "path": "banners/1-10-28.webp",
+   "bytes": 138292
+  },
+  {
+   "path": "banners/1-10-29.webp",
+   "bytes": 194338
+  },
+  {
+   "path": "banners/1-10-3.jpg",
+   "bytes": 151744
+  },
+  {
+   "path": "banners/1-10-30.webp",
+   "bytes": 169114
+  },
+  {
+   "path": "banners/1-10-31.webp",
+   "bytes": 140214
+  },
+  {
+   "path": "banners/1-10-4.webp",
+   "bytes": 145548
+  },
+  {
+   "path": "banners/1-10-5.webp",
+   "bytes": 159780
+  },
+  {
+   "path": "banners/1-10-6.webp",
+   "bytes": 81922
+  },
+  {
+   "path": "banners/1-10-7.webp",
+   "bytes": 149988
+  },
+  {
+   "path": "banners/1-10-8.webp",
+   "bytes": 168044
+  },
+  {
+   "path": "banners/1-10-9.webp",
+   "bytes": 172852
+  },
+  {
+   "path": "banners/1-11-1.webp",
+   "bytes": 59478
+  },
+  {
+   "path": "banners/1-11-2.webp",
+   "bytes": 170982
+  },
+  {
+   "path": "banners/1-11-3.webp",
+   "bytes": 104460
+  },
+  {
+   "path": "banners/1-11-4.webp",
+   "bytes": 149564
+  },
+  {
+   "path": "banners/1-11-5.webp",
+   "bytes": 160456
+  },
+  {
+   "path": "banners/1-12-1.webp",
+   "bytes": 67716
+  },
+  {
+   "path": "banners/1-2-1.webp",
+   "bytes": 31278
+  },
+  {
+   "path": "banners/1-3-1.webp",
+   "bytes": 231314
+  },
+  {
+   "path": "banners/1-3-10.webp",
+   "bytes": 100834
+  },
+  {
+   "path": "banners/1-3-11.webp",
+   "bytes": 218166
+  },
+  {
+   "path": "banners/1-3-2.webp",
+   "bytes": 232810
+  },
+  {
+   "path": "banners/1-3-3.webp",
+   "bytes": 123112
+  },
+  {
+   "path": "banners/1-3-4.webp",
+   "bytes": 93596
+  },
+  {
+   "path": "banners/1-3-5.webp",
+   "bytes": 230808
+  },
+  {
+   "path": "banners/1-3-6.webp",
+   "bytes": 114186
+  },
+  {
+   "path": "banners/1-3-7.webp",
+   "bytes": 153728
+  },
+  {
+   "path": "banners/1-3-8.webp",
+   "bytes": 158772
+  },
+  {
+   "path": "banners/1-3-9.webp",
+   "bytes": 164864
+  },
+  {
+   "path": "banners/1-4-1.jpg",
+   "bytes": 167562
+  },
+  {
+   "path": "banners/1-4-2.jpg",
+   "bytes": 138086
+  },
+  {
+   "path": "banners/1-4-3.webp",
+   "bytes": 167222
+  },
+  {
+   "path": "banners/1-4-4.webp",
+   "bytes": 91198
+  },
+  {
+   "path": "banners/1-4-5.webp",
+   "bytes": 170784
+  },
+  {
+   "path": "banners/1-4-6.webp",
+   "bytes": 179768
+  },
+  {
+   "path": "banners/1-5-1.webp",
+   "bytes": 35300
+  },
+  {
+   "path": "banners/1-5-2.webp",
+   "bytes": 90002
+  },
+  {
+   "path": "banners/1-5-3.webp",
+   "bytes": 96004
+  },
+  {
+   "path": "banners/1-6-1.jpg",
+   "bytes": 161507
+  },
+  {
+   "path": "banners/1-6-2.webp",
+   "bytes": 86216
+  },
+  {
+   "path": "banners/1-6-3.webp",
+   "bytes": 79780
+  },
+  {
+   "path": "banners/1-6-4.webp",
+   "bytes": 80210
+  },
+  {
+   "path": "banners/1-6-5.webp",
+   "bytes": 77746
+  },
+  {
+   "path": "banners/1-6-6.webp",
+   "bytes": 70856
+  },
+  {
+   "path": "banners/1-7-1.webp",
+   "bytes": 114620
+  },
+  {
+   "path": "banners/1-8-1.jpg",
+   "bytes": 184640
+  },
+  {
+   "path": "banners/1-8-10.webp",
+   "bytes": 171900
+  },
+  {
+   "path": "banners/1-8-11.webp",
+   "bytes": 136778
+  },
+  {
+   "path": "banners/1-8-12.webp",
+   "bytes": 170390
+  },
+  {
+   "path": "banners/1-8-13.webp",
+   "bytes": 182886
+  },
+  {
+   "path": "banners/1-8-14.webp",
+   "bytes": 135000
+  },
+  {
+   "path": "banners/1-8-15.webp",
+   "bytes": 162078
+  },
+  {
+   "path": "banners/1-8-16.webp",
+   "bytes": 177668
+  },
+  {
+   "path": "banners/1-8-17.webp",
+   "bytes": 175960
+  },
+  {
+   "path": "banners/1-8-18.webp",
+   "bytes": 184404
+  },
+  {
+   "path": "banners/1-8-19.webp",
+   "bytes": 184448
+  },
+  {
+   "path": "banners/1-8-2.webp",
+   "bytes": 187392
+  },
+  {
+   "path": "banners/1-8-20.webp",
+   "bytes": 207748
+  },
+  {
+   "path": "banners/1-8-21.webp",
+   "bytes": 197798
+  },
+  {
+   "path": "banners/1-8-22.webp",
+   "bytes": 173250
+  },
+  {
+   "path": "banners/1-8-23.webp",
+   "bytes": 190990
+  },
+  {
+   "path": "banners/1-8-24.webp",
+   "bytes": 209342
+  },
+  {
+   "path": "banners/1-8-25.webp",
+   "bytes": 205494
+  },
+  {
+   "path": "banners/1-8-26.webp",
+   "bytes": 216422
+  },
+  {
+   "path": "banners/1-8-27.webp",
+   "bytes": 165742
+  },
+  {
+   "path": "banners/1-8-28.webp",
+   "bytes": 177038
+  },
+  {
+   "path": "banners/1-8-29.webp",
+   "bytes": 219156
+  },
+  {
+   "path": "banners/1-8-3.webp",
+   "bytes": 183272
+  },
+  {
+   "path": "banners/1-8-30.webp",
+   "bytes": 169244
+  },
+  {
+   "path": "banners/1-8-31.webp",
+   "bytes": 211488
+  },
+  {
+   "path": "banners/1-8-32.webp",
+   "bytes": 195482
+  },
+  {
+   "path": "banners/1-8-33.webp",
+   "bytes": 156138
+  },
+  {
+   "path": "banners/1-8-34.webp",
+   "bytes": 158848
+  },
+  {
+   "path": "banners/1-8-35.webp",
+   "bytes": 147000
+  },
+  {
+   "path": "banners/1-8-36.webp",
+   "bytes": 136906
+  },
+  {
+   "path": "banners/1-8-37.webp",
+   "bytes": 187322
+  },
+  {
+   "path": "banners/1-8-38.webp",
+   "bytes": 201878
+  },
+  {
+   "path": "banners/1-8-39.webp",
+   "bytes": 208622
+  },
+  {
+   "path": "banners/1-8-4.webp",
+   "bytes": 171050
+  },
+  {
+   "path": "banners/1-8-40.webp",
+   "bytes": 203666
+  },
+  {
+   "path": "banners/1-8-41.webp",
+   "bytes": 214020
+  },
+  {
+   "path": "banners/1-8-42.webp",
+   "bytes": 183364
+  },
+  {
+   "path": "banners/1-8-43.webp",
+   "bytes": 193796
+  },
+  {
+   "path": "banners/1-8-44.webp",
+   "bytes": 166300
+  },
+  {
+   "path": "banners/1-8-45.webp",
+   "bytes": 182492
+  },
+  {
+   "path": "banners/1-8-46.webp",
+   "bytes": 202314
+  },
+  {
+   "path": "banners/1-8-47.webp",
+   "bytes": 189064
+  },
+  {
+   "path": "banners/1-8-48.webp",
+   "bytes": 175738
+  },
+  {
+   "path": "banners/1-8-49.webp",
+   "bytes": 198876
+  },
+  {
+   "path": "banners/1-8-5.webp",
+   "bytes": 152658
+  },
+  {
+   "path": "banners/1-8-50.webp",
+   "bytes": 221144
+  },
+  {
+   "path": "banners/1-8-51.webp",
+   "bytes": 197704
+  },
+  {
+   "path": "banners/1-8-52.webp",
+   "bytes": 212346
+  },
+  {
+   "path": "banners/1-8-53.webp",
+   "bytes": 194560
+  },
+  {
+   "path": "banners/1-8-54.webp",
+   "bytes": 208890
+  },
+  {
+   "path": "banners/1-8-55.webp",
+   "bytes": 206674
+  },
+  {
+   "path": "banners/1-8-56.webp",
+   "bytes": 203716
+  },
+  {
+   "path": "banners/1-8-57.webp",
+   "bytes": 204814
+  },
+  {
+   "path": "banners/1-8-58.webp",
+   "bytes": 187642
+  },
+  {
+   "path": "banners/1-8-6.webp",
+   "bytes": 154214
+  },
+  {
+   "path": "banners/1-8-7.webp",
+   "bytes": 163504
+  },
+  {
+   "path": "banners/1-8-8.webp",
+   "bytes": 178702
+  },
+  {
+   "path": "banners/1-8-9.webp",
+   "bytes": 174680
+  },
+  {
+   "path": "banners/1-9-1.webp",
+   "bytes": 51346
+  },
+  {
+   "path": "banners/1-9-2.webp",
+   "bytes": 65062
+  },
+  {
+   "path": "banners/2-1-1.webp",
+   "bytes": 78548
+  },
+  {
+   "path": "banners/2-1-2.webp",
+   "bytes": 84262
+  },
+  {
+   "path": "banners/2-1-3.webp",
+   "bytes": 240368
+  },
+  {
+   "path": "banners/2-1-4.webp",
+   "bytes": 101036
+  },
+  {
+   "path": "banners/2-1-5.webp",
+   "bytes": 122452
+  },
+  {
+   "path": "banners/2-10-1.jpg",
+   "bytes": 117138
+  },
+  {
+   "path": "banners/2-10-10.webp",
+   "bytes": 255502
+  },
+  {
+   "path": "banners/2-10-11.webp",
+   "bytes": 235392
+  },
+  {
+   "path": "banners/2-10-12.webp",
+   "bytes": 227082
+  },
+  {
+   "path": "banners/2-10-13.webp",
+   "bytes": 225276
+  },
+  {
+   "path": "banners/2-10-14.webp",
+   "bytes": 121506
+  },
+  {
+   "path": "banners/2-10-15.webp",
+   "bytes": 215628
+  },
+  {
+   "path": "banners/2-10-16.webp",
+   "bytes": 220226
+  },
+  {
+   "path": "banners/2-10-17.webp",
+   "bytes": 244946
+  },
+  {
+   "path": "banners/2-10-18.webp",
+   "bytes": 227130
+  },
+  {
+   "path": "banners/2-10-19.webp",
+   "bytes": 99532
+  },
+  {
+   "path": "banners/2-10-2.webp",
+   "bytes": 142432
+  },
+  {
+   "path": "banners/2-10-20.webp",
+   "bytes": 196340
+  },
+  {
+   "path": "banners/2-10-21.webp",
+   "bytes": 187816
+  },
+  {
+   "path": "banners/2-10-22.webp",
+   "bytes": 60302
+  },
+  {
+   "path": "banners/2-10-23.webp",
+   "bytes": 115724
+  },
+  {
+   "path": "banners/2-10-24.webp",
+   "bytes": 114198
+  },
+  {
+   "path": "banners/2-10-3.webp",
+   "bytes": 147884
+  },
+  {
+   "path": "banners/2-10-4.webp",
+   "bytes": 162514
+  },
+  {
+   "path": "banners/2-10-5.webp",
+   "bytes": 137478
+  },
+  {
+   "path": "banners/2-10-6.webp",
+   "bytes": 170170
+  },
+  {
+   "path": "banners/2-10-7.webp",
+   "bytes": 273648
+  },
+  {
+   "path": "banners/2-10-8.webp",
+   "bytes": 265412
+  },
+  {
+   "path": "banners/2-10-9.webp",
+   "bytes": 245016
+  },
+  {
+   "path": "banners/2-11-1.webp",
+   "bytes": 142450
+  },
+  {
+   "path": "banners/2-12-1.webp",
+   "bytes": 17736
+  },
+  {
+   "path": "banners/2-12-2.webp",
+   "bytes": 55330
+  },
+  {
+   "path": "banners/2-12-3.webp",
+   "bytes": 17590
+  },
+  {
+   "path": "banners/2-2-1.jpg",
+   "bytes": 146968
+  },
+  {
+   "path": "banners/2-2-10.webp",
+   "bytes": 176760
+  },
+  {
+   "path": "banners/2-2-11.webp",
+   "bytes": 134636
+  },
+  {
+   "path": "banners/2-2-12.webp",
+   "bytes": 76286
+  },
+  {
+   "path": "banners/2-2-2.jpg",
+   "bytes": 186627
+  },
+  {
+   "path": "banners/2-2-3.webp",
+   "bytes": 184662
+  },
+  {
+   "path": "banners/2-2-4.webp",
+   "bytes": 193380
+  },
+  {
+   "path": "banners/2-2-5.webp",
+   "bytes": 190454
+  },
+  {
+   "path": "banners/2-2-6.webp",
+   "bytes": 201886
+  },
+  {
+   "path": "banners/2-2-7.webp",
+   "bytes": 211376
+  },
+  {
+   "path": "banners/2-2-8.webp",
+   "bytes": 222140
+  },
+  {
+   "path": "banners/2-2-9.webp",
+   "bytes": 207198
+  },
+  {
+   "path": "banners/2-3-1.webp",
+   "bytes": 159074
+  },
+  {
+   "path": "banners/2-4-1.webp",
+   "bytes": 229880
+  },
+  {
+   "path": "banners/2-4-2.webp",
+   "bytes": 201972
+  },
+  {
+   "path": "banners/2-4-3.webp",
+   "bytes": 199480
+  },
+  {
+   "path": "banners/2-4-4.webp",
+   "bytes": 84298
+  },
+  {
+   "path": "banners/2-5-1.webp",
+   "bytes": 127822
+  },
+  {
+   "path": "banners/2-5-2.webp",
+   "bytes": 153188
+  },
+  {
+   "path": "banners/2-6-1.webp",
+   "bytes": 158942
+  },
+  {
+   "path": "banners/2-7-1.jpg",
+   "bytes": 65691
+  },
+  {
+   "path": "banners/2-7-2.webp",
+   "bytes": 177084
+  },
+  {
+   "path": "banners/2-7-3.webp",
+   "bytes": 86908
+  },
+  {
+   "path": "banners/2-7-4.webp",
+   "bytes": 174962
+  },
+  {
+   "path": "banners/2-7-5.webp",
+   "bytes": 186920
+  },
+  {
+   "path": "banners/2-7-6.webp",
+   "bytes": 175478
+  },
+  {
+   "path": "banners/2-7-7.webp",
+   "bytes": 108156
+  },
+  {
+   "path": "banners/2-7-8.webp",
+   "bytes": 120054
+  },
+  {
+   "path": "banners/2-7-9.webp",
+   "bytes": 112070
+  },
+  {
+   "path": "banners/2-8-1.jpg",
+   "bytes": 139580
+  },
+  {
+   "path": "banners/2-8-2.jpg",
+   "bytes": 158957
+  },
+  {
+   "path": "banners/2-9-1.webp",
+   "bytes": 162166
+  },
+  {
+   "path": "banners/2-9-2.webp",
+   "bytes": 171024
+  },
+  {
+   "path": "banners/2-9-3.webp",
+   "bytes": 95404
+  },
+  {
+   "path": "banners/autre-1.webp",
+   "bytes": 84668
+  },
+  {
+   "path": "boards/acre.json",
+   "bytes": 22907
+  },
+  {
+   "path": "boards/attaque.json",
+   "bytes": 5722
+  },
+  {
+   "path": "boards/gain.json",
+   "bytes": 21929
+  },
+  {
+   "path": "boards/general-defensif.json",
+   "bytes": 22166
+  },
+  {
+   "path": "boards/general-offensif.json",
+   "bytes": 22835
+  },
+  {
+   "path": "boards/mage.json",
+   "bytes": 24118
+  },
+  {
+   "path": "boards/militaire.json",
+   "bytes": 22259
+  },
+  {
+   "path": "boards/race.json",
+   "bytes": 35071
+  },
+  {
+   "path": "boards/royaume-vic.json",
+   "bytes": 4904
+  },
+  {
+   "path": "boards/royaume.json",
+   "bytes": 3958
+  },
+  {
+   "path": "boards/valeur.json",
+   "bytes": 22754
+  },
+  {
+   "path": "boards/voleur.json",
+   "bytes": 22058
+  },
+  {
+   "path": "choices.json",
+   "bytes": 173356
+  },
+  {
+   "path": "choices/building-atelier.json",
+   "bytes": 9157
+  },
+  {
+   "path": "choices/building-campement.json",
+   "bytes": 9950
+  },
+  {
+   "path": "choices/building-chateau.json",
+   "bytes": 9928
+  },
+  {
+   "path": "choices/building-ecurie.json",
+   "bytes": 9116
+  },
+  {
+   "path": "choices/building-ferme.json",
+   "bytes": 9828
+  },
+  {
+   "path": "choices/building-forge.json",
+   "bytes": 9983
+  },
+  {
+   "path": "choices/building-fortification.json",
+   "bytes": 9871
+  },
+  {
+   "path": "choices/building-maison.json",
+   "bytes": 9918
+  },
+  {
+   "path": "choices/building-mine.json",
+   "bytes": 9853
+  },
+  {
+   "path": "choices/building-monument.json",
+   "bytes": 9690
+  },
+  {
+   "path": "choices/building-placeforte.json",
+   "bytes": 9967
+  },
+  {
+   "path": "choices/building-scierie.json",
+   "bytes": 9863
+  },
+  {
+   "path": "choices/building-temple.json",
+   "bytes": 9975
+  },
+  {
+   "path": "choices/building-tourdeguet.json",
+   "bytes": 9936
+  },
+  {
+   "path": "choices/circle-air.json",
+   "bytes": 11022
+  },
+  {
+   "path": "choices/circle-eau.json",
+   "bytes": 10062
+  },
+  {
+   "path": "choices/circle-feu.json",
+   "bytes": 8707
+  },
+  {
+   "path": "choices/circle-lumiere.json",
+   "bytes": 10194
+  },
+  {
+   "path": "choices/circle-noire.json",
+   "bytes": 7719
+  },
+  {
+   "path": "choices/circle-terre.json",
+   "bytes": 11616
+  },
+  {
+   "path": "choices/guild-espionnage.json",
+   "bytes": 11053
+  },
+  {
+   "path": "choices/guild-vol.json",
+   "bytes": 10615
+  },
+  {
+   "path": "choices/science-agriculture.json",
+   "bytes": 9168
+  },
+  {
+   "path": "choices/science-balistique.json",
+   "bytes": 8598
+  },
+  {
+   "path": "choices/science-commerce.json",
+   "bytes": 9402
+  },
+  {
+   "path": "choices/science-demographie.json",
+   "bytes": 9330
+  },
+  {
+   "path": "choices/science-ebenisterie.json",
+   "bytes": 9370
+  },
+  {
+   "path": "choices/science-furtivite.json",
+   "bytes": 9100
+  },
+  {
+   "path": "choices/science-ingenierie.json",
+   "bytes": 8340
+  },
+  {
+   "path": "choices/science-logistique.json",
+   "bytes": 9368
+  },
+  {
+   "path": "choices/science-mysticisme.json",
+   "bytes": 9099
+  },
+  {
+   "path": "choices/science-tactique.json",
+   "bytes": 9400
+  },
+  {
+   "path": "choices/unit-archers.json",
+   "bytes": 11167
+  },
+  {
+   "path": "choices/unit-elites.json",
+   "bytes": 10865
+  },
+  {
+   "path": "choices/unit-guerriers.json",
+   "bytes": 11158
+  },
+  {
+   "path": "choices/unit-sentinelles.json",
+   "bytes": 10867
+  },
+  {
+   "path": "choices/unit-voleurs.json",
+   "bytes": 11108
+  },
+  {
+   "path": "dictionary.json",
+   "bytes": 50222
+  },
+  {
+   "path": "duels.json",
+   "bytes": 1090
+  },
+  {
+   "path": "kingdoms/1-1.json",
+   "bytes": 79654
+  },
+  {
+   "path": "kingdoms/1-10.json",
+   "bytes": 93570
+  },
+  {
+   "path": "kingdoms/1-11.json",
+   "bytes": 60834
+  },
+  {
+   "path": "kingdoms/1-12.json",
+   "bytes": 51181
+  },
+  {
+   "path": "kingdoms/1-13.json",
+   "bytes": 37860
+  },
+  {
+   "path": "kingdoms/1-2.json",
+   "bytes": 56482
+  },
+  {
+   "path": "kingdoms/1-3.json",
+   "bytes": 61840
+  },
+  {
+   "path": "kingdoms/1-4.json",
+   "bytes": 92509
+  },
+  {
+   "path": "kingdoms/1-5.json",
+   "bytes": 44830
+  },
+  {
+   "path": "kingdoms/1-6.json",
+   "bytes": 93017
+  },
+  {
+   "path": "kingdoms/1-7.json",
+   "bytes": 80487
+  },
+  {
+   "path": "kingdoms/1-8.json",
+   "bytes": 121783
+  },
+  {
+   "path": "kingdoms/1-9.json",
+   "bytes": 78683
+  },
+  {
+   "path": "kingdoms/2-1.json",
+   "bytes": 69623
+  },
+  {
+   "path": "kingdoms/2-10.json",
+   "bytes": 91185
+  },
+  {
+   "path": "kingdoms/2-11.json",
+   "bytes": 57122
+  },
+  {
+   "path": "kingdoms/2-12.json",
+   "bytes": 57738
+  },
+  {
+   "path": "kingdoms/2-13.json",
+   "bytes": 41621
+  },
+  {
+   "path": "kingdoms/2-2.json",
+   "bytes": 107321
+  },
+  {
+   "path": "kingdoms/2-3.json",
+   "bytes": 57033
+  },
+  {
+   "path": "kingdoms/2-4.json",
+   "bytes": 63340
+  },
+  {
+   "path": "kingdoms/2-5.json",
+   "bytes": 72643
+  },
+  {
+   "path": "kingdoms/2-6.json",
+   "bytes": 67748
+  },
+  {
+   "path": "kingdoms/2-7.json",
+   "bytes": 85535
+  },
+  {
+   "path": "kingdoms/2-8.json",
+   "bytes": 89143
+  },
+  {
+   "path": "kingdoms/2-9.json",
+   "bytes": 70034
+  },
+  {
+   "path": "leaders/army.json",
+   "bytes": 27504
+  },
+  {
+   "path": "leaders/combat.json",
+   "bytes": 94337
+  },
+  {
+   "path": "leaders/council.json",
+   "bytes": 11391
+  },
+  {
+   "path": "leaders/crown.json",
+   "bytes": 7066
+  },
+  {
+   "path": "leaders/economy.json",
+   "bytes": 39705
+  },
+  {
+   "path": "leaders/intel.json",
+   "bytes": 7302
+  },
+  {
+   "path": "leaders/kingdom.json",
+   "bytes": 43422
+  },
+  {
+   "path": "leaders/magic.json",
+   "bytes": 59667
+  },
+  {
+   "path": "leaders/oddity.json",
+   "bytes": 37941
+  },
+  {
+   "path": "leaders/rivalry.json",
+   "bytes": 19507
+  },
+  {
+   "path": "leaders/theft.json",
+   "bytes": 73910
+  },
+  {
+   "path": "leaders/war.json",
+   "bytes": 39683
+  },
+  {
+   "path": "lordships/lord_01M3SGSAFDD0DD1Z.json",
+   "bytes": 60086
+  },
+  {
+   "path": "lordships/lord_01M3SHT0822ZEA24.json",
+   "bytes": 53155
+  },
+  {
+   "path": "lordships/lord_01M3SJ2Q03R0YAMV.json",
+   "bytes": 56386
+  },
+  {
+   "path": "lordships/lord_01M3SJJ35GWXJFY3.json",
+   "bytes": 55149
+  },
+  {
+   "path": "lordships/lord_01M3SK2WQYMZ60GN.json",
+   "bytes": 58181
+  },
+  {
+   "path": "lordships/lord_01M3SK4TANRSHXZF.json",
+   "bytes": 60693
+  },
+  {
+   "path": "lordships/lord_01M3SK8ZAAYNXS5K.json",
+   "bytes": 57501
+  },
+  {
+   "path": "lordships/lord_01M3SMXGECX3ZEEY.json",
+   "bytes": 62253
+  },
+  {
+   "path": "lordships/lord_01M3SN0QK7V80F7A.json",
+   "bytes": 54185
+  },
+  {
+   "path": "lordships/lord_01M3SQFZW3NXVJ8A.json",
+   "bytes": 59527
+  },
+  {
+   "path": "lordships/lord_01M3SRAYP133X7GZ.json",
+   "bytes": 54387
+  },
+  {
+   "path": "lordships/lord_01M3SSPECP29WA2Q.json",
+   "bytes": 57018
+  },
+  {
+   "path": "lordships/lord_01M3SVG55NP41H5B.json",
+   "bytes": 60493
+  },
+  {
+   "path": "lordships/lord_01M3T0QC3VXEBT7C.json",
+   "bytes": 56719
+  },
+  {
+   "path": "lordships/lord_01M3T2NHX7GZJFJB.json",
+   "bytes": 57555
+  },
+  {
+   "path": "lordships/lord_01M3T2REWVBGPY9S.json",
+   "bytes": 60647
+  },
+  {
+   "path": "lordships/lord_01M3T4RADDQV8T86.json",
+   "bytes": 55759
+  },
+  {
+   "path": "lordships/lord_01M3T64TZGTNEKJ8.json",
+   "bytes": 53315
+  },
+  {
+   "path": "lordships/lord_01M3T8MWKAB6JS66.json",
+   "bytes": 56188
+  },
+  {
+   "path": "lordships/lord_01M3T9BNQ80RQPPX.json",
+   "bytes": 53612
+  },
+  {
+   "path": "lordships/lord_01M3T9MXMGT4TCNR.json",
+   "bytes": 51674
+  },
+  {
+   "path": "lordships/lord_01M3TA5BPSRSFNX8.json",
+   "bytes": 56914
+  },
+  {
+   "path": "lordships/lord_01M3TDFRQ7MT9EXP.json",
+   "bytes": 58800
+  },
+  {
+   "path": "lordships/lord_01M3THZYA3ESCMR9.json",
+   "bytes": 55631
+  },
+  {
+   "path": "lordships/lord_01M3TJ6DTDHHAD4E.json",
+   "bytes": 54489
+  },
+  {
+   "path": "lordships/lord_01M3TJW3T2NENVYR.json",
+   "bytes": 59212
+  },
+  {
+   "path": "lordships/lord_01M3TK50ZN5A88YS.json",
+   "bytes": 68594
+  },
+  {
+   "path": "lordships/lord_01M3TKG6G13JTAY1.json",
+   "bytes": 66512
+  },
+  {
+   "path": "lordships/lord_01M3TTR3MNH1RMAB.json",
+   "bytes": 65529
+  },
+  {
+   "path": "lordships/lord_01M3VJPJTSMB73NC.json",
+   "bytes": 56531
+  },
+  {
+   "path": "lordships/lord_01M3VS41N7ZEBMT8.json",
+   "bytes": 48547
+  },
+  {
+   "path": "lordships/lord_01M3VT85SBRQAX27.json",
+   "bytes": 55470
+  },
+  {
+   "path": "lordships/lord_01M3VXDR7SAYJFS1.json",
+   "bytes": 52804
+  },
+  {
+   "path": "lordships/lord_01M3W13MK0RD6ZPQ.json",
+   "bytes": 65894
+  },
+  {
+   "path": "lordships/lord_01M3W1VMAV2S56DR.json",
+   "bytes": 63298
+  },
+  {
+   "path": "lordships/lord_01M3W1X9Z3HMKQ11.json",
+   "bytes": 62426
+  },
+  {
+   "path": "lordships/lord_01M3W245D4MFWJ46.json",
+   "bytes": 57012
+  },
+  {
+   "path": "lordships/lord_01M3W24H06ACYQQY.json",
+   "bytes": 67053
+  },
+  {
+   "path": "lordships/lord_01M3W2KJ425HXVKX.json",
+   "bytes": 59165
+  },
+  {
+   "path": "lordships/lord_01M3W7ZSQ4DHV542.json",
+   "bytes": 64880
+  },
+  {
+   "path": "lordships/lord_01M3WD4J2C9WMV4Q.json",
+   "bytes": 64252
+  },
+  {
+   "path": "lordships/lord_01M3WESQ15FRA248.json",
+   "bytes": 55181
+  },
+  {
+   "path": "lordships/lord_01M3WM1SA75SWM2V.json",
+   "bytes": 53207
+  },
+  {
+   "path": "lordships/lord_01M3WTPWY3V6GYJB.json",
+   "bytes": 53730
+  },
+  {
+   "path": "lordships/lord_01M3X2HXT8TSTH7Y.json",
+   "bytes": 55999
+  },
+  {
+   "path": "lordships/lord_01M3YGJBWEQGXCG4.json",
+   "bytes": 55891
+  },
+  {
+   "path": "lordships/lord_01M3Z32269DCWY9A.json",
+   "bytes": 52935
+  },
+  {
+   "path": "lordships/lord_01M40S5EKR0YJANF.json",
+   "bytes": 52991
+  },
+  {
+   "path": "lordships/lord_01M4197Q5268RDDZ.json",
+   "bytes": 53606
+  },
+  {
+   "path": "lordships/lord_01M42BMG1KHQYKJC.json",
+   "bytes": 53142
+  },
+  {
+   "path": "lordships/lord_01M44GFPT377N37P.json",
+   "bytes": 58084
+  },
+  {
+   "path": "lordships/lord_01M49901MMRCBJXM.json",
+   "bytes": 54324
+  },
+  {
+   "path": "lordships/lord_01M4A063VPX800CJ.json",
+   "bytes": 51575
+  },
+  {
+   "path": "lordships/lord_01M4B0TY5YRXM5WR.json",
+   "bytes": 53246
+  },
+  {
+   "path": "lordships/lord_01M4BJQB19EPTSH9.json",
+   "bytes": 53915
+  },
+  {
+   "path": "lordships/lord_01M4BNMB8YWJV7VH.json",
+   "bytes": 52813
+  },
+  {
+   "path": "lordships/lord_01M4CMRPE7GT6X3Q.json",
+   "bytes": 54020
+  },
+  {
+   "path": "lordships/lord_01M4KFB5V9B1CA5F.json",
+   "bytes": 48148
+  },
+  {
+   "path": "lordships/lord_01M4MC9AXFQCPC3K.json",
+   "bytes": 58487
+  },
+  {
+   "path": "lordships/lord_01M4SC8MEHMX45G6.json",
+   "bytes": 54523
+  },
+  {
+   "path": "lordships/lord_01M4V24HWYFJX0W3.json",
+   "bytes": 52953
+  },
+  {
+   "path": "lordships/lord_01M4VCBR5JEF5FA3.json",
+   "bytes": 58252
+  },
+  {
+   "path": "lordships/lord_01M4VVWQFAMGDBKR.json",
+   "bytes": 50658
+  },
+  {
+   "path": "lordships/lord_01M4YK1S1512W2B7.json",
+   "bytes": 50298
+  },
+  {
+   "path": "lordships/lord_01M5324RKTAM3DHB.json",
+   "bytes": 52868
+  },
+  {
+   "path": "lordships/lord_01M5MA1MNEJHQRK7.json",
+   "bytes": 52477
+  },
+  {
+   "path": "lordships/lord_01M678ZR98YGVYJB.json",
+   "bytes": 50989
+  },
+  {
+   "path": "lordships/lord_01M6BV9GGPX8F516.json",
+   "bytes": 50035
+  },
+  {
+   "path": "lordships/lord_01M6PQ3CNA6TW6EY.json",
+   "bytes": 43529
+  },
+  {
+   "path": "lordships/lord_01M789MXECX2BS98.json",
+   "bytes": 41404
+  },
+  {
+   "path": "lordships/lord_01M7E758FY1BDGEY.json",
+   "bytes": 48005
+  },
+  {
+   "path": "lordships/lord_01M7E866Z29M64SP.json",
+   "bytes": 48192
+  },
+  {
+   "path": "lordships/lord_01M7EAYEFV7WJRSC.json",
+   "bytes": 47775
+  },
+  {
+   "path": "lordships/lord_01M7ENVM2Z24XZSH.json",
+   "bytes": 45319
+  },
+  {
+   "path": "lordships/lord_01M7EREA5ZSWFB6M.json",
+   "bytes": 44478
+  },
+  {
+   "path": "lordships/lord_01M7EYP46MSTYYZ3.json",
+   "bytes": 46441
+  },
+  {
+   "path": "lordships/lord_01M7FC9487J3J6VH.json",
+   "bytes": 49534
+  },
+  {
+   "path": "lordships/lord_01M7FN70AGAHSRWY.json",
+   "bytes": 42931
+  },
+  {
+   "path": "lordships/lord_01M7FRBJPA6B4W1A.json",
+   "bytes": 50307
+  },
+  {
+   "path": "lordships/lord_01M7FW3KE09CF7DW.json",
+   "bytes": 45163
+  },
+  {
+   "path": "lordships/lord_01M7FWWX1MDZQGXT.json",
+   "bytes": 49776
+  },
+  {
+   "path": "lordships/lord_01M7G52SZQX5S6N1.json",
+   "bytes": 48720
+  },
+  {
+   "path": "lordships/lord_01M7GN6VAMTEGR8C.json",
+   "bytes": 44761
+  },
+  {
+   "path": "lordships/lord_01M7GRN9HV4HFQRT.json",
+   "bytes": 46686
+  },
+  {
+   "path": "lordships/lord_01M7H0Q9KFDW12NH.json",
+   "bytes": 48365
+  },
+  {
+   "path": "lordships/lord_01M7H7SGMT8JJFPG.json",
+   "bytes": 48341
+  },
+  {
+   "path": "lordships/lord_01M7H7WGM0SPN6W5.json",
+   "bytes": 47950
+  },
+  {
+   "path": "lordships/lord_01M7HCCCR4CXA7DP.json",
+   "bytes": 45595
+  },
+  {
+   "path": "lordships/lord_01M7JQ926SCE66ST.json",
+   "bytes": 47473
+  },
+  {
+   "path": "lordships/lord_01M7JQSP79D7AD1D.json",
+   "bytes": 34406
+  },
+  {
+   "path": "lordships/lord_01M7JS6KFQ60ZE3R.json",
+   "bytes": 47676
+  },
+  {
+   "path": "lordships/lord_01M7K31CHY1BC5BJ.json",
+   "bytes": 48939
+  },
+  {
+   "path": "lordships/lord_01M7KE21TK979TD0.json",
+   "bytes": 46488
+  },
+  {
+   "path": "lordships/lord_01M7KF0MHXJB2YCG.json",
+   "bytes": 49301
+  },
+  {
+   "path": "lordships/lord_01M7KZ2KJ2QTVRGJ.json",
+   "bytes": 49606
+  },
+  {
+   "path": "lordships/lord_01M7M59YT3JHHQET.json",
+   "bytes": 47538
+  },
+  {
+   "path": "lordships/lord_01M7MS2KGB8BZ85S.json",
+   "bytes": 50958
+  },
+  {
+   "path": "lordships/lord_01M7MT46ARAMHBX8.json",
+   "bytes": 43675
+  },
+  {
+   "path": "lordships/lord_01M7MXTK0CW7KQ1K.json",
+   "bytes": 48389
+  },
+  {
+   "path": "lordships/lord_01M7MYM74QSMA98B.json",
+   "bytes": 47922
+  },
+  {
+   "path": "lordships/lord_01M7PH7YXE5YBY4W.json",
+   "bytes": 33609
+  },
+  {
+   "path": "lordships/lord_01M7Q19DJQ269DSC.json",
+   "bytes": 48471
+  },
+  {
+   "path": "lordships/lord_01M7QJ8WWZDC73ZY.json",
+   "bytes": 44635
+  },
+  {
+   "path": "lordships/lord_01M7REF8VDMTYEQ5.json",
+   "bytes": 45608
+  },
+  {
+   "path": "lordships/lord_01M7RGXTMRD5KNJN.json",
+   "bytes": 45024
+  },
+  {
+   "path": "lordships/lord_01M7Y305DZ9ZCJ1G.json",
+   "bytes": 36436
+  },
+  {
+   "path": "lordships/lord_01M82G16CAC196S1.json",
+   "bytes": 46413
+  },
+  {
+   "path": "lordships/lord_01M86KFKKTKWVZK9.json",
+   "bytes": 46707
+  },
+  {
+   "path": "lordships/lord_01M8J6VKR8Z079QK.json",
+   "bytes": 36463
+  },
+  {
+   "path": "lordships/lord_01M8MS9SRWG2PKMQ.json",
+   "bytes": 43233
+  },
+  {
+   "path": "lordships/lord_01M8N5N81VSA6NK5.json",
+   "bytes": 44169
+  },
+  {
+   "path": "lordships/lord_01M8PXD2HTM3BJ07.json",
+   "bytes": 43117
+  },
+  {
+   "path": "lordships/lord_01M8W6CWTPFNMK9R.json",
+   "bytes": 44700
+  },
+  {
+   "path": "lordships/lord_01M8YJ88NKEYARVH.json",
+   "bytes": 40191
+  },
+  {
+   "path": "lordships/lord_01M8Z9S17DPTKJ0B.json",
+   "bytes": 40293
+  },
+  {
+   "path": "lordships/lord_01M91TMXQTD8Y4SN.json",
+   "bytes": 43665
+  },
+  {
+   "path": "lordships/lord_01M9B7MR81SSPXJ9.json",
+   "bytes": 44238
+  },
+  {
+   "path": "lordships/lord_01M9C2MYYD6W7DGH.json",
+   "bytes": 41747
+  },
+  {
+   "path": "lordships/lord_01M9EPY36JHR6GWH.json",
+   "bytes": 39655
+  },
+  {
+   "path": "lordships/lord_01M9PCQP5SJ4J996.json",
+   "bytes": 41660
+  },
+  {
+   "path": "lordships/lord_01M9RFSPWGJDHT42.json",
+   "bytes": 38421
+  },
+  {
+   "path": "lordships/lord_01M9RGRK4C084MEY.json",
+   "bytes": 36270
+  },
+  {
+   "path": "lordships/lord_01M9TP2SXMZ3V8DX.json",
+   "bytes": 34050
+  },
+  {
+   "path": "lordships/lord_01M9TV7TKX77MN0E.json",
+   "bytes": 31545
+  },
+  {
+   "path": "lordships/lord_01M9VMT71ABGQN19.json",
+   "bytes": 33878
+  },
+  {
+   "path": "lordships/lord_01M9VXF7YS7THH65.json",
+   "bytes": 32334
+  },
+  {
+   "path": "lordships/lord_01M9W06GEJ0W4GR8.json",
+   "bytes": 30326
+  },
+  {
+   "path": "lordships/lord_01M9XZH06EXBYT52.json",
+   "bytes": 34785
+  },
+  {
+   "path": "lordships/lord_01MA5FRVXVAD1KD1.json",
+   "bytes": 27874
+  },
+  {
+   "path": "lordships/lord_01MA5NS7WZPKBMP9.json",
+   "bytes": 28368
+  },
+  {
+   "path": "lordships/lord_01MA8N3Q5T968P4R.json",
+   "bytes": 24812
+  },
+  {
+   "path": "overview.json",
+   "bytes": 42526
+  },
+  {
+   "path": "races.json",
+   "bytes": 31040
+  },
+  {
+   "path": "races/amazone.json",
+   "bytes": 41822
+  },
+  {
+   "path": "races/centaure.json",
+   "bytes": 37616
+  },
+  {
+   "path": "races/cyclope.json",
+   "bytes": 35990
+  },
+  {
+   "path": "races/elfe-des-bois.json",
+   "bytes": 32795
+  },
+  {
+   "path": "races/elfe-noble.json",
+   "bytes": 38418
+  },
+  {
+   "path": "races/elfe-noir.json",
+   "bytes": 33399
+  },
+  {
+   "path": "races/gargouille.json",
+   "bytes": 31769
+  },
+  {
+   "path": "races/genie.json",
+   "bytes": 37752
+  },
+  {
+   "path": "races/gobelin.json",
+   "bytes": 35209
+  },
+  {
+   "path": "races/hobbit.json",
+   "bytes": 29692
+  },
+  {
+   "path": "races/humain.json",
+   "bytes": 41461
+  },
+  {
+   "path": "races/lycan.json",
+   "bytes": 29449
+  },
+  {
+   "path": "races/malea.json",
+   "bytes": 48295
+  },
+  {
+   "path": "races/mort-vivant.json",
+   "bytes": 32192
+  },
+  {
+   "path": "races/nain.json",
+   "bytes": 39255
+  },
+  {
+   "path": "races/orc.json",
+   "bytes": 32362
+  },
+  {
+   "path": "totals.json",
+   "bytes": 229140
+  },
+  {
+   "path": "wars.json",
+   "bytes": 42471
+  },
+  {
+   "path": "wars/rel_01M43PVZREF5T0TS.json",
+   "bytes": 35995
+  },
+  {
+   "path": "wars/rel_01M43PW0YXKZV345.json",
+   "bytes": 32230
+  },
+  {
+   "path": "wars/rel_01M43XSPEY4AY1F2.json",
+   "bytes": 38372
+  },
+  {
+   "path": "wars/rel_01M47PY29M2FERM5.json",
+   "bytes": 37204
+  },
+  {
+   "path": "wars/rel_01M4E0F8B1QG7RY3.json",
+   "bytes": 39797
+  },
+  {
+   "path": "wars/rel_01M4MCMS6GX1TTZ7.json",
+   "bytes": 33364
+  },
+  {
+   "path": "wars/rel_01M4R5MX3HQ6JTJ6.json",
+   "bytes": 33227
+  },
+  {
+   "path": "wars/rel_01M4RMNEF7ZQHFWZ.json",
+   "bytes": 37927
+  },
+  {
+   "path": "wars/rel_01M4VHQFGZW8CZDD.json",
+   "bytes": 38360
+  },
+  {
+   "path": "wars/rel_01M5364C0HZ681EF.json",
+   "bytes": 32474
+  },
+  {
+   "path": "wars/rel_01M54VTETT5TFQH8.json",
+   "bytes": 39376
+  },
+  {
+   "path": "wars/rel_01M56BT650CN6F3S.json",
+   "bytes": 32915
+  },
+  {
+   "path": "wars/rel_01M56F59DMPX9R7K.json",
+   "bytes": 37878
+  },
+  {
+   "path": "wars/rel_01M5ACCGAHQCYV67.json",
+   "bytes": 38705
+  },
+  {
+   "path": "wars/rel_01M5JA36ECG1P9CZ.json",
+   "bytes": 36058
+  },
+  {
+   "path": "wars/rel_01M5PS1G85XDGHFT.json",
+   "bytes": 38207
+  },
+  {
+   "path": "wars/rel_01M5QYW3SYE39796.json",
+   "bytes": 38799
+  },
+  {
+   "path": "wars/rel_01M5W33WJRMBNYXS.json",
+   "bytes": 34031
+  },
+  {
+   "path": "wars/rel_01M602HWJNGRB1F4.json",
+   "bytes": 40064
+  },
+  {
+   "path": "wars/rel_01M62SKS65ZX7YF6.json",
+   "bytes": 39559
+  },
+  {
+   "path": "wars/rel_01M63P79DVTH1M24.json",
+   "bytes": 36329
+  },
+  {
+   "path": "wars/rel_01M6BKRHY4PFN3AW.json",
+   "bytes": 39497
+  },
+  {
+   "path": "wars/rel_01M6EBQK11D6NC7H.json",
+   "bytes": 40487
+  },
+  {
+   "path": "wars/rel_01M6FNN1WVHF3MDY.json",
+   "bytes": 36617
+  },
+  {
+   "path": "wars/rel_01M6MFXKP4F79NWB.json",
+   "bytes": 33744
+  },
+  {
+   "path": "wars/rel_01M6PCQVAZH95BVG.json",
+   "bytes": 35690
+  },
+  {
+   "path": "wars/rel_01M6TA0AEA207SKB.json",
+   "bytes": 37277
+  },
+  {
+   "path": "wars/rel_01M6YBTWJCXHMG7K.json",
+   "bytes": 37752
+  },
+  {
+   "path": "wars/rel_01M6YWE5DAACKC4E.json",
+   "bytes": 13809
+  },
+  {
+   "path": "wars/rel_01M72GWNDZQZ9E7Q.json",
+   "bytes": 37956
+  },
+  {
+   "path": "wars/rel_01M73GN0GFP6YVKE.json",
+   "bytes": 36990
+  },
+  {
+   "path": "wars/rel_01M73QKYJX8BSRDM.json",
+   "bytes": 28767
+  },
+  {
+   "path": "wars/rel_01M78ZVBYQGSDW29.json",
+   "bytes": 38360
+  },
+  {
+   "path": "wars/rel_01M7G3K9Y0MH8M9G.json",
+   "bytes": 39420
+  },
+  {
+   "path": "wars/rel_01M7KTK7N85GB04B.json",
+   "bytes": 37532
+  },
+  {
+   "path": "wars/rel_01M7MWVNH0GPQSC2.json",
+   "bytes": 36572
+  },
+  {
+   "path": "wars/rel_01M7QFC29DTX9794.json",
+   "bytes": 36083
+  },
+  {
+   "path": "wars/rel_01M7XC4VAT53VCW6.json",
+   "bytes": 38701
+  },
+  {
+   "path": "wars/rel_01M7XC5Q83SJXY9H.json",
+   "bytes": 39874
+  },
+  {
+   "path": "wars/rel_01M7XFMN5B5DDMT9.json",
+   "bytes": 39453
+  },
+  {
+   "path": "wars/rel_01M7Y7VM5S42Z8QY.json",
+   "bytes": 35422
+  },
+  {
+   "path": "wars/rel_01M8244YAEDY3RTK.json",
+   "bytes": 37848
+  },
+  {
+   "path": "wars/rel_01M89G634NBWFK76.json",
+   "bytes": 29920
+  },
+  {
+   "path": "wars/rel_01M8AF8842BK3A0R.json",
+   "bytes": 34586
+  },
+  {
+   "path": "wars/rel_01M8B3XYTEA8BMSA.json",
+   "bytes": 36529
+  },
+  {
+   "path": "wars/rel_01M8CKQ25TDBST29.json",
+   "bytes": 33535
+  },
+  {
+   "path": "wars/rel_01M8EEQXH6TTYVGX.json",
+   "bytes": 33996
+  },
+  {
+   "path": "wars/rel_01M8EZC6EA00H8C9.json",
+   "bytes": 36468
+  },
+  {
+   "path": "wars/rel_01M8MZBFGGS41A0N.json",
+   "bytes": 40727
+  },
+  {
+   "path": "wars/rel_01M8QZP1DDT1VBFT.json",
+   "bytes": 38933
+  },
+  {
+   "path": "wars/rel_01M8REBEZ2JAQ3Z6.json",
+   "bytes": 37701
+  },
+  {
+   "path": "wars/rel_01M8T7P6J1055BBM.json",
+   "bytes": 39028
+  },
+  {
+   "path": "wars/rel_01M8X11Z04D2Q09B.json",
+   "bytes": 31182
+  },
+  {
+   "path": "wars/rel_01M8XNJ7A51P4PYP.json",
+   "bytes": 38100
+  },
+  {
+   "path": "wars/rel_01M946PNJY0JQG9V.json",
+   "bytes": 31552
+  },
+  {
+   "path": "wars/rel_01M94R408CVE48VF.json",
+   "bytes": 35156
+  },
+  {
+   "path": "wars/rel_01M95NM3F8SJAWH7.json",
+   "bytes": 39120
+  },
+  {
+   "path": "wars/rel_01M96FCHYHVASQ05.json",
+   "bytes": 37463
+  },
+  {
+   "path": "wars/rel_01M9E041TX4CDM38.json",
+   "bytes": 36083
+  },
+  {
+   "path": "wars/rel_01M9EM09PRTSGQPE.json",
+   "bytes": 33225
+  },
+  {
+   "path": "wars/rel_01M9GV5Z29K9FGMN.json",
+   "bytes": 33158
+  },
+  {
+   "path": "wars/rel_01M9JEKR0VJF6C2E.json",
+   "bytes": 29572
+  },
+  {
+   "path": "wars/rel_01M9K0RTAY6D8YT6.json",
+   "bytes": 34237
+  },
+  {
+   "path": "wars/rel_01M9MRYFDZNW8HCB.json",
+   "bytes": 31720
+  },
+  {
+   "path": "wars/rel_01M9QGZ98SJK5TCY.json",
+   "bytes": 36960
+  },
+  {
+   "path": "wars/rel_01M9QYWDFVMTPFDR.json",
+   "bytes": 37635
+  },
+  {
+   "path": "wars/rel_01M9XH7D36SQGED9.json",
+   "bytes": 38650
+  },
+  {
+   "path": "wars/rel_01M9ZNCJ44NX1P03.json",
+   "bytes": 33490
+  },
+  {
+   "path": "wars/rel_01MA0N5GVN491JZ8.json",
+   "bytes": 34548
+  },
+  {
+   "path": "world.json",
+   "bytes": 31529
+  }
+ ]
+}

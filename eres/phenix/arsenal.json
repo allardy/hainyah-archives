@@ -1,0 +1,5076 @@
+[
+ {
+  "key": "attack-traditionnelle",
+  "act": {
+   "family": "attack",
+   "key": "traditionnelle",
+   "label": "Traditionelle"
+  },
+  "unit": "acres",
+  "made": 1858,
+  "landed": 1687,
+  "amount": 98934,
+  "best": 312,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 73,
+   "landed": 67,
+   "amount": 4882
+  },
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  }
+ },
+ {
+  "key": "attack-siege",
+  "act": {
+   "family": "attack",
+   "key": "siege",
+   "label": "Siège"
+  },
+  "unit": "acres",
+  "made": 747,
+  "landed": 718,
+  "amount": 47004,
+  "best": 181,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 35,
+   "landed": 34,
+   "amount": 2513
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "attack-mageVoleur",
+  "act": {
+   "family": "attack",
+   "key": "mageVoleur",
+   "label": "Mage-voleur"
+  },
+  "unit": "acres",
+  "made": 256,
+  "landed": 235,
+  "amount": 9700,
+  "best": 133,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 29,
+   "landed": 24,
+   "amount": 898
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "attack-raid",
+  "act": {
+   "family": "attack",
+   "key": "raid",
+   "label": "Raid"
+  },
+  "unit": "acres",
+  "made": 186,
+  "landed": 152,
+  "amount": 2275,
+  "best": 56,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 29,
+   "landed": 24,
+   "amount": 356
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "spell-boule-de-cristal",
+  "act": {
+   "family": "spell",
+   "key": "boule-de-cristal",
+   "label": "Boule de cristal"
+  },
+  "unit": null,
+  "made": 13370,
+  "landed": 5833,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7M59YT3JHHQET",
+    "name": "ZzcaribouzZ"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 509,
+   "landed": 280,
+   "amount": 0
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "spell-clairvoyance",
+  "act": {
+   "family": "spell",
+   "key": "clairvoyance",
+   "label": "Clairvoyance"
+  },
+  "unit": null,
+  "made": 2708,
+  "landed": 1233,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 106,
+   "landed": 70,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "spell-illumination-lumiere",
+  "act": {
+   "family": "spell",
+   "key": "illumination-lumiere",
+   "label": "Illumination"
+  },
+  "unit": "peasantsReceived",
+  "made": 2328,
+  "landed": 1787,
+  "amount": 71483,
+  "best": 246,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 307,
+   "landed": 214,
+   "amount": 7608
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "spell-famine-noire",
+  "act": {
+   "family": "spell",
+   "key": "famine-noire",
+   "label": "Famine"
+  },
+  "unit": null,
+  "made": 1626,
+  "landed": 675,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SRAYP133X7GZ",
+    "name": "Baldo-au-gré-du-vent"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 271,
+   "landed": 51,
+   "amount": 0
+  },
+  "race": {
+   "id": 12,
+   "ref": "orc",
+   "name": "Orc"
+  }
+ },
+ {
+  "key": "spell-foudre-en-foret-air",
+  "act": {
+   "family": "spell",
+   "key": "foudre-en-foret-air",
+   "label": "Foudre en forêt"
+  },
+  "unit": null,
+  "made": 1155,
+  "landed": 652,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 229,
+   "landed": 111,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-attaque-venimeuse-i-noire",
+  "act": {
+   "family": "spell",
+   "key": "attaque-venimeuse-i-noire",
+   "label": "Attaque venimeuse I"
+  },
+  "unit": "peasants",
+  "made": 734,
+  "landed": 462,
+  "amount": 3745,
+  "best": 81,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 168,
+   "landed": 150,
+   "amount": 1232
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-incendie-ii-feu",
+  "act": {
+   "family": "spell",
+   "key": "incendie-ii-feu",
+   "label": "Incendie II"
+  },
+  "unit": "buildings",
+  "made": 629,
+  "landed": 539,
+  "amount": 2706,
+  "best": 19,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 190,
+   "landed": 152,
+   "amount": 598
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-inondation-eau",
+  "act": {
+   "family": "spell",
+   "key": "inondation-eau",
+   "label": "Inondation"
+  },
+  "unit": null,
+  "made": 613,
+  "landed": 236,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3X2HXT8TSTH7Y",
+    "name": "Domaine des dieux"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 186,
+   "landed": 31,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "spell-boule-de-lumiere-lumiere",
+  "act": {
+   "family": "spell",
+   "key": "boule-de-lumiere-lumiere",
+   "label": "Boule de lumière"
+  },
+  "unit": null,
+  "made": 590,
+  "landed": 302,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 157,
+   "landed": 115,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "spell-eblouissement-lumiere",
+  "act": {
+   "family": "spell",
+   "key": "eblouissement-lumiere",
+   "label": "Éblouissement"
+  },
+  "unit": null,
+  "made": 544,
+  "landed": 336,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VJPJTSMB73NC",
+    "name": "Nogard"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 155,
+   "landed": 115,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "spell-incendie-i-feu",
+  "act": {
+   "family": "spell",
+   "key": "incendie-i-feu",
+   "label": "Incendie I"
+  },
+  "unit": "buildings",
+  "made": 523,
+  "landed": 420,
+  "amount": 420,
+  "best": 1,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 204,
+   "landed": 183,
+   "amount": 183
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-carnivore-noire",
+  "act": {
+   "family": "spell",
+   "key": "carnivore-noire",
+   "label": "Carnivore"
+  },
+  "unit": "units",
+  "made": 510,
+  "landed": 376,
+  "amount": 24100,
+  "best": 250,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 132,
+   "landed": 107,
+   "amount": 8836
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-foudre-i-lumiere",
+  "act": {
+   "family": "spell",
+   "key": "foudre-i-lumiere",
+   "label": "Foudre I"
+  },
+  "unit": "buildings",
+  "made": 481,
+  "landed": 308,
+  "amount": 557,
+  "best": 4,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 116,
+   "landed": 56,
+   "amount": 110
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "spell-secheresse-feu",
+  "act": {
+   "family": "spell",
+   "key": "secheresse-feu",
+   "label": "Sécheresse"
+  },
+  "unit": null,
+  "made": 466,
+  "landed": 280,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 108,
+   "landed": 94,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-sterilisation-terre",
+  "act": {
+   "family": "spell",
+   "key": "sterilisation-terre",
+   "label": "Stérilisation"
+  },
+  "unit": null,
+  "made": 407,
+  "landed": 267,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 84,
+   "landed": 54,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "spell-nuage-furtif-air",
+  "act": {
+   "family": "spell",
+   "key": "nuage-furtif-air",
+   "label": "Nuage furtif"
+  },
+  "unit": "goods",
+  "made": 355,
+  "landed": 220,
+  "amount": 643895,
+  "best": 29464,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 97,
+   "landed": 65,
+   "amount": 173120
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-secheresse-totale-feu",
+  "act": {
+   "family": "spell",
+   "key": "secheresse-totale-feu",
+   "label": "Sécheresse totale"
+  },
+  "unit": null,
+  "made": 314,
+  "landed": 222,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 68,
+   "landed": 56,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-tremblement-de-terre-i-terre",
+  "act": {
+   "family": "spell",
+   "key": "tremblement-de-terre-i-terre",
+   "label": "Tremblement de terre I"
+  },
+  "unit": "buildings",
+  "made": 240,
+  "landed": 166,
+  "amount": 2504,
+  "best": 30,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 55,
+   "landed": 44,
+   "amount": 723
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "spell-fusion-feu",
+  "act": {
+   "family": "spell",
+   "key": "fusion-feu",
+   "label": "Fusion"
+  },
+  "unit": null,
+  "made": 206,
+  "landed": 150,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 102,
+   "landed": 75,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-main-d-abondance-elfe-noble",
+  "act": {
+   "family": "spell",
+   "key": "main-d-abondance-elfe-noble",
+   "label": "Main d’abondance"
+  },
+  "unit": "goods",
+  "made": 171,
+  "landed": 171,
+  "amount": 2326000,
+  "best": 60000,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 77,
+   "landed": 77,
+   "amount": 1234000
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "spell-illumination-ii-lumiere",
+  "act": {
+   "family": "spell",
+   "key": "illumination-ii-lumiere",
+   "label": "Illumination II"
+  },
+  "unit": "peasantsReceived",
+  "made": 165,
+  "landed": 128,
+  "amount": 19348,
+  "best": 535,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 147,
+   "landed": 116,
+   "amount": 18769
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "spell-tornade-ii-air",
+  "act": {
+   "family": "spell",
+   "key": "tornade-ii-air",
+   "label": "Tornade II"
+  },
+  "unit": "buildings",
+  "made": 164,
+  "landed": 131,
+  "amount": 1077,
+  "best": 19,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 62,
+   "landed": 51,
+   "amount": 344
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-tornade-i-air",
+  "act": {
+   "family": "spell",
+   "key": "tornade-i-air",
+   "label": "Tornade I"
+  },
+  "unit": "buildings",
+  "made": 130,
+  "landed": 107,
+  "amount": 191,
+  "best": 6,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 84,
+   "landed": 73,
+   "amount": 111
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "spell-secousse-terre",
+  "act": {
+   "family": "spell",
+   "key": "secousse-terre",
+   "label": "Secousse"
+  },
+  "unit": "buildings",
+  "made": 128,
+  "landed": 97,
+  "amount": 97,
+  "best": 1,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4BJQB19EPTSH9",
+    "name": "Krayzee Town"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 30,
+   "landed": 26,
+   "amount": 26
+  },
+  "race": {
+   "id": 11,
+   "ref": "nain",
+   "name": "Nain"
+  }
+ },
+ {
+  "key": "spell-attaque-venimeuse-ii-noire",
+  "act": {
+   "family": "spell",
+   "key": "attaque-venimeuse-ii-noire",
+   "label": "Attaque venimeuse II"
+  },
+  "unit": "peasants",
+  "made": 96,
+  "landed": 75,
+  "amount": 3031,
+  "best": 191,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 35,
+   "landed": 33,
+   "amount": 891
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "spell-boule-de-feu-feu",
+  "act": {
+   "family": "spell",
+   "key": "boule-de-feu-feu",
+   "label": "Boule de feu"
+  },
+  "unit": "peasants",
+  "made": 79,
+  "landed": 64,
+  "amount": 6084,
+  "best": 305,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 61,
+   "landed": 47,
+   "amount": 4096
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-vaccum-air",
+  "act": {
+   "family": "spell",
+   "key": "vaccum-air",
+   "label": "Vacuum"
+  },
+  "unit": "peasants",
+  "made": 78,
+  "landed": 68,
+  "amount": 10194,
+  "best": 587,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 66,
+   "landed": 60,
+   "amount": 9643
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "spell-feu-de-foret-feu",
+  "act": {
+   "family": "spell",
+   "key": "feu-de-foret-feu",
+   "label": "Feu de forêt"
+  },
+  "unit": "wood",
+  "made": 71,
+  "landed": 54,
+  "amount": 37232,
+  "best": 2146,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 23,
+   "landed": 14,
+   "amount": 4905
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-brasier-i-feu",
+  "act": {
+   "family": "spell",
+   "key": "brasier-i-feu",
+   "label": "Brasier I"
+  },
+  "unit": "buildings",
+  "made": 67,
+  "landed": 53,
+  "amount": 102,
+  "best": 4,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 28,
+   "landed": 25,
+   "amount": 55
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-peur-noire-noire",
+  "act": {
+   "family": "spell",
+   "key": "peur-noire-noire",
+   "label": "Peur noire"
+  },
+  "unit": null,
+  "made": 62,
+  "landed": 45,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 55,
+   "landed": 42,
+   "amount": 0
+  },
+  "race": {
+   "id": 15,
+   "ref": "malea",
+   "name": "Maléa"
+  }
+ },
+ {
+  "key": "spell-elemental-de-feu-feu",
+  "act": {
+   "family": "spell",
+   "key": "elemental-de-feu-feu",
+   "label": "Élémental de feu"
+  },
+  "unit": null,
+  "made": 60,
+  "landed": 58,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 30,
+   "landed": 29,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-devastation-i-noire",
+  "act": {
+   "family": "spell",
+   "key": "devastation-i-noire",
+   "label": "Dévastation I"
+  },
+  "unit": null,
+  "made": 54,
+  "landed": 46,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 26,
+   "landed": 22,
+   "amount": 0
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "spell-osmose-eau",
+  "act": {
+   "family": "spell",
+   "key": "osmose-eau",
+   "label": "Osmose"
+  },
+  "unit": null,
+  "made": 47,
+  "landed": 36,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M49901MMRCBJXM",
+    "name": "L’uniyeux"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 17,
+   "landed": 14,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "spell-tremblement-de-terre-ii-terre",
+  "act": {
+   "family": "spell",
+   "key": "tremblement-de-terre-ii-terre",
+   "label": "Tremblement de terre II"
+  },
+  "unit": "buildings",
+  "made": 47,
+  "landed": 33,
+  "amount": 561,
+  "best": 23,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 26,
+   "landed": 18,
+   "amount": 283
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "spell-raz-de-maree-eau",
+  "act": {
+   "family": "spell",
+   "key": "raz-de-maree-eau",
+   "label": "Raz de marée"
+  },
+  "unit": "buildings",
+  "made": 42,
+  "landed": 29,
+  "amount": 31,
+  "best": 5,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "name": "Warnar"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 16,
+   "landed": 9,
+   "amount": 6
+  },
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  }
+ },
+ {
+  "key": "spell-incendie-iii-feu",
+  "act": {
+   "family": "spell",
+   "key": "incendie-iii-feu",
+   "label": "Incendie III"
+  },
+  "unit": "buildings",
+  "made": 39,
+  "landed": 37,
+  "amount": 183,
+  "best": 7,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 18,
+   "landed": 18,
+   "amount": 89
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-trouille-cyclope",
+  "act": {
+   "family": "spell",
+   "key": "trouille-cyclope",
+   "label": "Trouille"
+  },
+  "unit": null,
+  "made": 34,
+  "landed": 23,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2NHX7GZJFJB",
+    "name": "Terre Sauvage"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 14,
+   "landed": 14,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "spell-tornade-iii-air",
+  "act": {
+   "family": "spell",
+   "key": "tornade-iii-air",
+   "label": "Tornade III"
+  },
+  "unit": "buildings",
+  "made": 31,
+  "landed": 22,
+  "amount": 254,
+  "best": 38,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 20,
+   "landed": 17,
+   "amount": 107
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "spell-appropriation-genie",
+  "act": {
+   "family": "spell",
+   "key": "appropriation-genie",
+   "label": "Appropriation"
+  },
+  "unit": "acres",
+  "made": 17,
+  "landed": 13,
+  "amount": 55,
+  "best": 5,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 17,
+   "landed": 13,
+   "amount": 55
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "spell-effondrement-cyclope",
+  "act": {
+   "family": "spell",
+   "key": "effondrement-cyclope",
+   "label": "Effondrement"
+  },
+  "unit": null,
+  "made": 17,
+  "landed": 6,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T64TZGTNEKJ8",
+    "name": "Elcyclodindent"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 8,
+   "landed": 1,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "spell-envoutement-amazone",
+  "act": {
+   "family": "spell",
+   "key": "envoutement-amazone",
+   "label": "Envoûtement"
+  },
+  "unit": null,
+  "made": 15,
+  "landed": 9,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 4,
+   "landed": 2,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "spell-eruption-volcanique-feu",
+  "act": {
+   "family": "spell",
+   "key": "eruption-volcanique-feu",
+   "label": "Éruption volcanique"
+  },
+  "unit": "goods",
+  "made": 9,
+  "landed": 3,
+  "amount": 28348,
+  "best": 12047,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 6,
+   "landed": 0,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "spell-epidemie-noire",
+  "act": {
+   "family": "spell",
+   "key": "epidemie-noire",
+   "label": "Épidémie"
+  },
+  "unit": null,
+  "made": 9,
+  "landed": 1,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 7,
+   "landed": 1,
+   "amount": 0
+  },
+  "race": {
+   "id": 15,
+   "ref": "malea",
+   "name": "Maléa"
+  }
+ },
+ {
+  "key": "spell-aura-malefique-noire",
+  "act": {
+   "family": "spell",
+   "key": "aura-malefique-noire",
+   "label": "Aura maléfique"
+  },
+  "unit": null,
+  "made": 8,
+  "landed": 8,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 7,
+   "landed": 7,
+   "amount": 0
+  },
+  "race": {
+   "id": 15,
+   "ref": "malea",
+   "name": "Maléa"
+  }
+ },
+ {
+  "key": "spell-cage-magique-noire",
+  "act": {
+   "family": "spell",
+   "key": "cage-magique-noire",
+   "label": "Cage magique"
+  },
+  "unit": null,
+  "made": 8,
+  "landed": 7,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 5,
+   "landed": 4,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-carnivore-ii-noire",
+  "act": {
+   "family": "spell",
+   "key": "carnivore-ii-noire",
+   "label": "Carnivore II"
+  },
+  "unit": "units",
+  "made": 5,
+  "landed": 4,
+  "amount": 1624,
+  "best": 500,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 5,
+   "landed": 4,
+   "amount": 1624
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "spell-tempete-de-vent-air",
+  "act": {
+   "family": "spell",
+   "key": "tempete-de-vent-air",
+   "label": "Tempête de vent"
+  },
+  "unit": null,
+  "made": 5,
+  "landed": 4,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 4,
+   "landed": 3,
+   "amount": 0
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "spell-tsunami-ii-eau",
+  "act": {
+   "family": "spell",
+   "key": "tsunami-ii-eau",
+   "label": "Tsunami II"
+  },
+  "unit": "buildings",
+  "made": 1,
+  "landed": 1,
+  "amount": 3,
+  "best": 3,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 3
+  },
+  "race": {
+   "id": 9,
+   "ref": "humain",
+   "name": "Humain"
+  }
+ },
+ {
+  "key": "spell-pluie-de-meteores-i-feu",
+  "act": {
+   "family": "spell",
+   "key": "pluie-de-meteores-i-feu",
+   "label": "Pluie de météores I"
+  },
+  "unit": "buildings",
+  "made": 1,
+  "landed": 1,
+  "amount": 14,
+  "best": 14,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 14
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "theft-coffres",
+  "act": {
+   "family": "theft",
+   "key": "coffres",
+   "label": "Vol des coffres"
+  },
+  "unit": "or",
+  "made": 34009,
+  "landed": 21594,
+  "amount": 123584236,
+  "best": 333925,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3YGJBWEQGXCG4",
+    "name": "Couilles-sur-mer"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 1126,
+   "landed": 780,
+   "amount": 5277253
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-kidnapping",
+  "act": {
+   "family": "theft",
+   "key": "kidnapping",
+   "label": "Kidnapping"
+  },
+  "unit": "population",
+  "made": 17692,
+  "landed": 11229,
+  "amount": 411220,
+  "best": 510,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 614,
+   "landed": 382,
+   "amount": 14330
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-informationsMilitaires",
+  "act": {
+   "family": "theft",
+   "key": "informationsMilitaires",
+   "label": "Informations militaires"
+  },
+  "unit": null,
+  "made": 17215,
+  "landed": 9996,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 756,
+   "landed": 512,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-informationVille",
+  "act": {
+   "family": "theft",
+   "key": "informationVille",
+   "label": "Information ville"
+  },
+  "unit": null,
+  "made": 6988,
+  "landed": 3658,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 265,
+   "landed": 144,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-scierie",
+  "act": {
+   "family": "theft",
+   "key": "scierie",
+   "label": "Vol de la scierie"
+  },
+  "unit": "bois",
+  "made": 5897,
+  "landed": 3856,
+  "amount": 2664233,
+  "best": 13080,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 397,
+   "landed": 231,
+   "amount": 146178
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "theft-objetsMagiques",
+  "act": {
+   "family": "theft",
+   "key": "objetsMagiques",
+   "label": "Vol des objets magiques"
+  },
+  "unit": "experience",
+  "made": 3535,
+  "landed": 2453,
+  "amount": 98625,
+  "best": 250,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 246,
+   "landed": 180,
+   "amount": 7149
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-chevaux",
+  "act": {
+   "family": "theft",
+   "key": "chevaux",
+   "label": "Vol de chevaux"
+  },
+  "unit": "chevaux",
+  "made": 2985,
+  "landed": 1805,
+  "amount": 227665,
+  "best": 600,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9BNQ80RQPPX",
+    "name": "Eldenhall"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 183,
+   "landed": 97,
+   "amount": 31616
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-silos",
+  "act": {
+   "family": "theft",
+   "key": "silos",
+   "label": "Vol des silos"
+  },
+  "unit": "nourriture",
+  "made": 2696,
+  "landed": 1771,
+  "amount": 923415,
+  "best": 7980,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4SC8MEHMX45G6",
+    "name": "The Element"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 164,
+   "landed": 123,
+   "amount": 79579
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "theft-embuscade",
+  "act": {
+   "family": "theft",
+   "key": "embuscade",
+   "label": "Embuscade"
+  },
+  "unit": "acres",
+  "made": 2111,
+  "landed": 1402,
+  "amount": 0,
+  "best": 4,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 362,
+   "landed": 249,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "theft-sabotage",
+  "act": {
+   "family": "theft",
+   "key": "sabotage",
+   "label": "Sabotage"
+  },
+  "unit": "units",
+  "made": 1716,
+  "landed": 874,
+  "amount": 6783,
+  "best": 103,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 153,
+   "landed": 131,
+   "amount": 1461
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-informationMage",
+  "act": {
+   "family": "theft",
+   "key": "informationMage",
+   "label": "Information mage"
+  },
+  "unit": null,
+  "made": 1624,
+  "landed": 903,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "name": "Frakiland"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 99,
+   "landed": 56,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-informationConseillers",
+  "act": {
+   "family": "theft",
+   "key": "informationConseillers",
+   "label": "Information conseillers"
+  },
+  "unit": null,
+  "made": 1501,
+  "landed": 811,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 116,
+   "landed": 47,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-informationCommandement",
+  "act": {
+   "family": "theft",
+   "key": "informationCommandement",
+   "label": "Information commandement"
+  },
+  "unit": null,
+  "made": 1110,
+  "landed": 670,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 102,
+   "landed": 52,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-pyromane",
+  "act": {
+   "family": "theft",
+   "key": "pyromane",
+   "label": "Pyromane"
+  },
+  "unit": "buildings",
+  "made": 967,
+  "landed": 433,
+  "amount": 516,
+  "best": 16,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 158,
+   "landed": 78,
+   "amount": 119
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "theft-rumeurs",
+  "act": {
+   "family": "theft",
+   "key": "rumeurs",
+   "label": "Rumeurs"
+  },
+  "unit": null,
+  "made": 818,
+  "landed": 513,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 84,
+   "landed": 39,
+   "amount": 0
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "theft-trebuchets",
+  "act": {
+   "family": "theft",
+   "key": "trebuchets",
+   "label": "Vol de trébuchets"
+  },
+  "unit": "trebuchets",
+  "made": 664,
+  "landed": 380,
+  "amount": 5216,
+  "best": 148,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W7ZSQ4DHV542",
+    "name": "Pot8to Ruffles"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 172,
+   "landed": 105,
+   "amount": 1819
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "theft-onagres",
+  "act": {
+   "family": "theft",
+   "key": "onagres",
+   "label": "Vol des onagres"
+  },
+  "unit": "onagres",
+  "made": 648,
+  "landed": 399,
+  "amount": 6405,
+  "best": 123,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 190,
+   "landed": 127,
+   "amount": 1375
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "theft-rumeursDeGuerre",
+  "act": {
+   "family": "theft",
+   "key": "rumeursDeGuerre",
+   "label": "Rumeurs de guerre"
+  },
+  "unit": null,
+  "made": 572,
+  "landed": 198,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "name": "Eldoria"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 121,
+   "landed": 63,
+   "amount": 0
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "theft-attentat",
+  "act": {
+   "family": "theft",
+   "key": "attentat",
+   "label": "Attentat contre le mage"
+  },
+  "unit": "concentration",
+  "made": 371,
+  "landed": 203,
+  "amount": 343,
+  "best": 5,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "name": "Pulsar"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 55,
+   "landed": 38,
+   "amount": 53
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "theft-souillure",
+  "act": {
+   "family": "theft",
+   "key": "souillure",
+   "label": "Souillure"
+  },
+  "unit": "nourriture",
+  "made": 341,
+  "landed": 194,
+  "amount": 170446,
+  "best": 4446,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3X2HXT8TSTH7Y",
+    "name": "Domaine des dieux"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 51,
+   "landed": 12,
+   "amount": 7233
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "theft-volArmure",
+  "act": {
+   "family": "theft",
+   "key": "volArmure",
+   "label": "Vol d’armure"
+  },
+  "unit": "armures",
+  "made": 233,
+  "landed": 138,
+  "amount": 715,
+  "best": 15,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 144,
+   "landed": 90,
+   "amount": 588
+  },
+  "race": {
+   "id": 13,
+   "ref": "lycan",
+   "name": "Lycan"
+  }
+ },
+ {
+  "key": "own-pot-d-or-lumiere",
+  "act": {
+   "family": "own",
+   "key": "pot-d-or-lumiere",
+   "label": "Pot d’or"
+  },
+  "unit": "gold",
+  "made": 10550,
+  "landed": 9588,
+  "amount": 39773267,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "name": "Iranor"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1856,
+   "landed": 1752,
+   "amount": 7393544
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "own-etincelle-lumiere",
+  "act": {
+   "family": "own",
+   "key": "etincelle-lumiere",
+   "label": "Étincelle"
+  },
+  "unit": null,
+  "made": 7162,
+  "landed": 6694,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7H7SGMT8JJFPG",
+    "name": "Hellway"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1046,
+   "landed": 993,
+   "amount": 0
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "own-acte-noble",
+  "act": {
+   "family": "own",
+   "key": "acte-noble",
+   "label": "Acte noble"
+  },
+  "unit": null,
+  "made": 6353,
+  "landed": 6062,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 266,
+   "landed": 204,
+   "amount": 0
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "own-terres-fertiles-terre",
+  "act": {
+   "family": "own",
+   "key": "terres-fertiles-terre",
+   "label": "Terres fertiles"
+  },
+  "unit": null,
+  "made": 5035,
+  "landed": 4757,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4BJQB19EPTSH9",
+    "name": "Krayzee Town"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 338,
+   "landed": 313,
+   "amount": 0
+  },
+  "race": {
+   "id": 11,
+   "ref": "nain",
+   "name": "Nain"
+  }
+ },
+ {
+  "key": "own-irrigation-eau",
+  "act": {
+   "family": "own",
+   "key": "irrigation-eau",
+   "label": "Irrigation"
+  },
+  "unit": null,
+  "made": 2883,
+  "landed": 2799,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2NHX7GZJFJB",
+    "name": "Terre Sauvage"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 308,
+   "landed": 292,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-pepiniere-terre",
+  "act": {
+   "family": "own",
+   "key": "pepiniere-terre",
+   "label": "Pépinière"
+  },
+  "unit": null,
+  "made": 2745,
+  "landed": 2473,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3YGJBWEQGXCG4",
+    "name": "Couilles-sur-mer"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 200,
+   "landed": 177,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-jardin-d-eden-terre",
+  "act": {
+   "family": "own",
+   "key": "jardin-d-eden-terre",
+   "label": "Jardin d’Éden"
+  },
+  "unit": null,
+  "made": 2189,
+  "landed": 1995,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4BNMB8YWJV7VH",
+    "name": "Galzadar"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 138,
+   "landed": 114,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-elemental-d-air-air",
+  "act": {
+   "family": "own",
+   "key": "elemental-d-air-air",
+   "label": "Élémental d’air"
+  },
+  "unit": null,
+  "made": 2084,
+  "landed": 1984,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 242,
+   "landed": 221,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "own-ensoleillement-feu",
+  "act": {
+   "family": "own",
+   "key": "ensoleillement-feu",
+   "label": "Ensoleillement"
+  },
+  "unit": null,
+  "made": 1771,
+  "landed": 1746,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 278,
+   "landed": 278,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "own-ombrage-air",
+  "act": {
+   "family": "own",
+   "key": "ombrage-air",
+   "label": "Ombrage"
+  },
+  "unit": null,
+  "made": 1754,
+  "landed": 1614,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 257,
+   "landed": 234,
+   "amount": 0
+  },
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  }
+ },
+ {
+  "key": "own-mur-d-eau-eau",
+  "act": {
+   "family": "own",
+   "key": "mur-d-eau-eau",
+   "label": "Mur d’eau"
+  },
+  "unit": null,
+  "made": 1728,
+  "landed": 1515,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "name": "Warnar"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 204,
+   "landed": 187,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-marche-rapide-air",
+  "act": {
+   "family": "own",
+   "key": "marche-rapide-air",
+   "label": "Marche rapide"
+  },
+  "unit": null,
+  "made": 1539,
+  "landed": 1433,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 229,
+   "landed": 219,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "own-elemental-d-eau-eau",
+  "act": {
+   "family": "own",
+   "key": "elemental-d-eau-eau",
+   "label": "Élémental d’eau"
+  },
+  "unit": null,
+  "made": 1324,
+  "landed": 1198,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M49901MMRCBJXM",
+    "name": "L’uniyeux"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 174,
+   "landed": 152,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-trou-noir",
+  "act": {
+   "family": "own",
+   "key": "trou-noir",
+   "label": "Trou noir"
+  },
+  "unit": null,
+  "made": 1307,
+  "landed": 922,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 365,
+   "landed": 264,
+   "amount": 0
+  },
+  "race": {
+   "id": 12,
+   "ref": "orc",
+   "name": "Orc"
+  }
+ },
+ {
+  "key": "own-mur-de-pierre-terre",
+  "act": {
+   "family": "own",
+   "key": "mur-de-pierre-terre",
+   "label": "Mur de pierre"
+  },
+  "unit": null,
+  "made": 1296,
+  "landed": 1157,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4V24HWYFJX0W3",
+    "name": "Rydder"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 88,
+   "landed": 82,
+   "amount": 0
+  },
+  "race": {
+   "id": 11,
+   "ref": "nain",
+   "name": "Nain"
+  }
+ },
+ {
+  "key": "own-brume-eau",
+  "act": {
+   "family": "own",
+   "key": "brume-eau",
+   "label": "Brume"
+  },
+  "unit": null,
+  "made": 1133,
+  "landed": 1049,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 143,
+   "landed": 135,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-culture-instantanee-terre",
+  "act": {
+   "family": "own",
+   "key": "culture-instantanee-terre",
+   "label": "Culture instantanée"
+  },
+  "unit": "food",
+  "made": 1114,
+  "landed": 937,
+  "amount": 4143521,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WESQ15FRA248",
+    "name": "Alqualonde"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 154,
+   "landed": 139,
+   "amount": 647674
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-terres-fertiles-ii-terre",
+  "act": {
+   "family": "own",
+   "key": "terres-fertiles-ii-terre",
+   "label": "Terres fertiles II"
+  },
+  "unit": null,
+  "made": 829,
+  "landed": 724,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W1VMAV2S56DR",
+    "name": "Pot8to sad de chips"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 72,
+   "landed": 66,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-mur-des-tenebres-noire",
+  "act": {
+   "family": "own",
+   "key": "mur-des-tenebres-noire",
+   "label": "Mur des ténèbres"
+  },
+  "unit": null,
+  "made": 703,
+  "landed": 509,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 147,
+   "landed": 99,
+   "amount": 0
+  },
+  "race": {
+   "id": 12,
+   "ref": "orc",
+   "name": "Orc"
+  }
+ },
+ {
+  "key": "own-pluie-en-foret-eau",
+  "act": {
+   "family": "own",
+   "key": "pluie-en-foret-eau",
+   "label": "Pluie en forêt"
+  },
+  "unit": null,
+  "made": 673,
+  "landed": 613,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 91,
+   "landed": 83,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-mur-d-air-air",
+  "act": {
+   "family": "own",
+   "key": "mur-d-air-air",
+   "label": "Mur d’air"
+  },
+  "unit": null,
+  "made": 514,
+  "landed": 476,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 109,
+   "landed": 106,
+   "amount": 0
+  },
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  }
+ },
+ {
+  "key": "own-mur-de-glace-eau",
+  "act": {
+   "family": "own",
+   "key": "mur-de-glace-eau",
+   "label": "Mur de glace"
+  },
+  "unit": null,
+  "made": 503,
+  "landed": 417,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 61,
+   "landed": 49,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-economie-prolifique-malea",
+  "act": {
+   "family": "own",
+   "key": "economie-prolifique-malea",
+   "label": "Économie prolifique"
+  },
+  "unit": null,
+  "made": 461,
+  "landed": 397,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 157,
+   "landed": 122,
+   "amount": 0
+  },
+  "race": {
+   "id": 15,
+   "ref": "malea",
+   "name": "Maléa"
+  }
+ },
+ {
+  "key": "own-filon-d-or-terre",
+  "act": {
+   "family": "own",
+   "key": "filon-d-or-terre",
+   "label": "Filon d’or"
+  },
+  "unit": null,
+  "made": 439,
+  "landed": 385,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W1VMAV2S56DR",
+    "name": "Pot8to sad de chips"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 91,
+   "landed": 84,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-arc-en-ciel-eau",
+  "act": {
+   "family": "own",
+   "key": "arc-en-ciel-eau",
+   "label": "Arc-en-ciel"
+  },
+  "unit": null,
+  "made": 427,
+  "landed": 361,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 72,
+   "landed": 59,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-patrouille-elfe-des-bois",
+  "act": {
+   "family": "own",
+   "key": "patrouille-elfe-des-bois",
+   "label": "Patrouille"
+  },
+  "unit": null,
+  "made": 419,
+  "landed": 332,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 113,
+   "landed": 90,
+   "amount": 0
+  },
+  "race": {
+   "id": 14,
+   "ref": "elfe-des-bois",
+   "name": "Elfe des bois"
+  }
+ },
+ {
+  "key": "own-mur-de-granite-terre",
+  "act": {
+   "family": "own",
+   "key": "mur-de-granite-terre",
+   "label": "Mur de granite"
+  },
+  "unit": null,
+  "made": 416,
+  "landed": 370,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M44GFPT377N37P",
+    "name": "Le Gobelin"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 41,
+   "landed": 37,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-mur-electrique-air",
+  "act": {
+   "family": "own",
+   "key": "mur-electrique-air",
+   "label": "Mur électrique"
+  },
+  "unit": null,
+  "made": 402,
+  "landed": 339,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 86,
+   "landed": 69,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "own-etalon-de-lumiere-lumiere",
+  "act": {
+   "family": "own",
+   "key": "etalon-de-lumiere-lumiere",
+   "label": "Étalon de lumière"
+  },
+  "unit": null,
+  "made": 401,
+  "landed": 351,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "name": "Seth"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 53,
+   "landed": 44,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-bouclier-de-glace-eau",
+  "act": {
+   "family": "own",
+   "key": "bouclier-de-glace-eau",
+   "label": "Bouclier de glace"
+  },
+  "unit": null,
+  "made": 401,
+  "landed": 330,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "name": "Warnar"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 64,
+   "landed": 50,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-golem-de-pierre-terre",
+  "act": {
+   "family": "own",
+   "key": "golem-de-pierre-terre",
+   "label": "Golem de pierre"
+  },
+  "unit": null,
+  "made": 393,
+  "landed": 171,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 128,
+   "landed": 63,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-prosperite-centaure",
+  "act": {
+   "family": "own",
+   "key": "prosperite-centaure",
+   "label": "Prospérité"
+  },
+  "unit": "goods",
+  "made": 384,
+  "landed": 290,
+  "amount": 3835052,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 223,
+   "landed": 167,
+   "amount": 2455119
+  },
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  }
+ },
+ {
+  "key": "own-mur-de-feu-feu",
+  "act": {
+   "family": "own",
+   "key": "mur-de-feu-feu",
+   "label": "Mur de feu"
+  },
+  "unit": null,
+  "made": 365,
+  "landed": 344,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 79,
+   "landed": 73,
+   "amount": 0
+  },
+  "race": {
+   "id": 13,
+   "ref": "lycan",
+   "name": "Lycan"
+  }
+ },
+ {
+  "key": "own-invisibilite-air",
+  "act": {
+   "family": "own",
+   "key": "invisibilite-air",
+   "label": "Invisibilité"
+  },
+  "unit": null,
+  "made": 350,
+  "landed": 303,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 118,
+   "landed": 102,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "own-arc-divin-lumiere",
+  "act": {
+   "family": "own",
+   "key": "arc-divin-lumiere",
+   "label": "Arc divin"
+  },
+  "unit": null,
+  "made": 334,
+  "landed": 296,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VJPJTSMB73NC",
+    "name": "Nogard"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 43,
+   "landed": 40,
+   "amount": 0
+  },
+  "race": {
+   "id": 14,
+   "ref": "elfe-des-bois",
+   "name": "Elfe des bois"
+  }
+ },
+ {
+  "key": "own-souffle-de-l-etalon-air",
+  "act": {
+   "family": "own",
+   "key": "souffle-de-l-etalon-air",
+   "label": "Souffle de l’étalon"
+  },
+  "unit": null,
+  "made": 312,
+  "landed": 271,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "name": "Nil Tahak"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 69,
+   "landed": 55,
+   "amount": 0
+  },
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  }
+ },
+ {
+  "key": "own-coeur-de-feu-feu",
+  "act": {
+   "family": "own",
+   "key": "coeur-de-feu-feu",
+   "label": "Coeur de feu"
+  },
+  "unit": null,
+  "made": 305,
+  "landed": 276,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 89,
+   "landed": 81,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-oeil-du-faucon-air",
+  "act": {
+   "family": "own",
+   "key": "oeil-du-faucon-air",
+   "label": "Oeil du faucon"
+  },
+  "unit": null,
+  "made": 305,
+  "landed": 271,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 93,
+   "landed": 80,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "own-sphere-d-air-air",
+  "act": {
+   "family": "own",
+   "key": "sphere-d-air-air",
+   "label": "Sphère d’air"
+  },
+  "unit": null,
+  "made": 294,
+  "landed": 253,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 51,
+   "landed": 37,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "own-sphere-de-terre-terre",
+  "act": {
+   "family": "own",
+   "key": "sphere-de-terre-terre",
+   "label": "Sphère de terre"
+  },
+  "unit": null,
+  "made": 249,
+  "landed": 216,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M44GFPT377N37P",
+    "name": "Le Gobelin"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 59,
+   "landed": 55,
+   "amount": 0
+  },
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  }
+ },
+ {
+  "key": "own-etoile-brillante-lumiere",
+  "act": {
+   "family": "own",
+   "key": "etoile-brillante-lumiere",
+   "label": "Étoile brillante"
+  },
+  "unit": null,
+  "made": 235,
+  "landed": 109,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 51,
+   "landed": 22,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-elemental-d-air-ii-air",
+  "act": {
+   "family": "own",
+   "key": "elemental-d-air-ii-air",
+   "label": "Élémental d’air II"
+  },
+  "unit": null,
+  "made": 223,
+  "landed": 188,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 45,
+   "landed": 39,
+   "amount": 0
+  },
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  }
+ },
+ {
+  "key": "own-mobilisation-humain",
+  "act": {
+   "family": "own",
+   "key": "mobilisation-humain",
+   "label": "Mobilisation"
+  },
+  "unit": null,
+  "made": 213,
+  "landed": 168,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3YGJBWEQGXCG4",
+    "name": "Couilles-sur-mer"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 51,
+   "landed": 38,
+   "amount": 0
+  },
+  "race": {
+   "id": 9,
+   "ref": "humain",
+   "name": "Humain"
+  }
+ },
+ {
+  "key": "own-corne-d-abondance-terre",
+  "act": {
+   "family": "own",
+   "key": "corne-d-abondance-terre",
+   "label": "Corne d’abondance"
+  },
+  "unit": null,
+  "made": 210,
+  "landed": 183,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W7ZSQ4DHV542",
+    "name": "Pot8to Ruffles"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 66,
+   "landed": 60,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-corruption-elfe-noir",
+  "act": {
+   "family": "own",
+   "key": "corruption-elfe-noir",
+   "label": "Corruption"
+  },
+  "unit": null,
+  "made": 189,
+  "landed": 149,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 109,
+   "landed": 92,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-aurore-boreale-terre",
+  "act": {
+   "family": "own",
+   "key": "aurore-boreale-terre",
+   "label": "Aurore Boréale"
+  },
+  "unit": null,
+  "made": 182,
+  "landed": 154,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M44GFPT377N37P",
+    "name": "Le Gobelin"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 38,
+   "landed": 30,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-travaux-forces-orc",
+  "act": {
+   "family": "own",
+   "key": "travaux-forces-orc",
+   "label": "Travaux forcés"
+  },
+  "unit": null,
+  "made": 180,
+  "landed": 133,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T4RADDQV8T86",
+    "name": "Eternal Forest"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 91,
+   "landed": 67,
+   "amount": 0
+  },
+  "race": {
+   "id": 12,
+   "ref": "orc",
+   "name": "Orc"
+  }
+ },
+ {
+  "key": "own-pot-d-or-ii-lumiere",
+  "act": {
+   "family": "own",
+   "key": "pot-d-or-ii-lumiere",
+   "label": "Pot d’or II"
+  },
+  "unit": "gold",
+  "made": 179,
+  "landed": 110,
+  "amount": 1125098,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 64,
+   "landed": 42,
+   "amount": 352648
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "own-pepiniere-ii-terre",
+  "act": {
+   "family": "own",
+   "key": "pepiniere-ii-terre",
+   "label": "Pépinière II"
+  },
+  "unit": null,
+  "made": 177,
+  "landed": 157,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3WD4J2C9WMV4Q",
+    "name": "Pot8to Doubleb8ked"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 41,
+   "landed": 33,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-vide-noir",
+  "act": {
+   "family": "own",
+   "key": "vide-noir",
+   "label": "Vide noir"
+  },
+  "unit": null,
+  "made": 155,
+  "landed": 55,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 21,
+   "landed": 10,
+   "amount": 0
+  },
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  }
+ },
+ {
+  "key": "own-bouclier-d-assaut-genie",
+  "act": {
+   "family": "own",
+   "key": "bouclier-d-assaut-genie",
+   "label": "Bouclier d’assaut"
+  },
+  "unit": null,
+  "made": 145,
+  "landed": 116,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 39,
+   "landed": 30,
+   "amount": 0
+  },
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  }
+ },
+ {
+  "key": "own-souffle-de-l-etalon-ii-air",
+  "act": {
+   "family": "own",
+   "key": "souffle-de-l-etalon-ii-air",
+   "label": "Souffle de l’étalon II"
+  },
+  "unit": null,
+  "made": 138,
+  "landed": 112,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 127,
+   "landed": 103,
+   "amount": 0
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "own-sphere-de-feu-feu",
+  "act": {
+   "family": "own",
+   "key": "sphere-de-feu-feu",
+   "label": "Sphère de feu"
+  },
+  "unit": null,
+  "made": 118,
+  "landed": 98,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "made": 53,
+   "landed": 42,
+   "amount": 0
+  },
+  "race": {
+   "id": 13,
+   "ref": "lycan",
+   "name": "Lycan"
+  }
+ },
+ {
+  "key": "own-dome-de-roc-nain",
+  "act": {
+   "family": "own",
+   "key": "dome-de-roc-nain",
+   "label": "Dôme de roc"
+  },
+  "unit": null,
+  "made": 96,
+  "landed": 81,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4CMRPE7GT6X3Q",
+    "name": "LeBrun"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "made": 26,
+   "landed": 22,
+   "amount": 0
+  },
+  "race": {
+   "id": 11,
+   "ref": "nain",
+   "name": "Nain"
+  }
+ },
+ {
+  "key": "own-terres-fertiles-iii-terre",
+  "act": {
+   "family": "own",
+   "key": "terres-fertiles-iii-terre",
+   "label": "Terres fertiles III"
+  },
+  "unit": null,
+  "made": 94,
+  "landed": 79,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 43,
+   "landed": 38,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-soif-de-combat-hobbit",
+  "act": {
+   "family": "own",
+   "key": "soif-de-combat-hobbit",
+   "label": "Soif de combat"
+  },
+  "unit": null,
+  "made": 94,
+  "landed": 76,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 46,
+   "landed": 37,
+   "amount": 0
+  },
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  }
+ },
+ {
+  "key": "own-mur-de-magma-feu",
+  "act": {
+   "family": "own",
+   "key": "mur-de-magma-feu",
+   "label": "Mur de magma"
+  },
+  "unit": null,
+  "made": 93,
+  "landed": 81,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "made": 35,
+   "landed": 29,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-armure-instantannee-gobelin",
+  "act": {
+   "family": "own",
+   "key": "armure-instantannee-gobelin",
+   "label": "Armure instantannée"
+  },
+  "unit": null,
+  "made": 91,
+  "landed": 63,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 89,
+   "landed": 62,
+   "amount": 0
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "own-invisibilite-ii-air",
+  "act": {
+   "family": "own",
+   "key": "invisibilite-ii-air",
+   "label": "Invisibilité II"
+  },
+  "unit": null,
+  "made": 85,
+  "landed": 77,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "name": "Aarklash"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 26,
+   "landed": 24,
+   "amount": 0
+  },
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  }
+ },
+ {
+  "key": "own-aura-lumineuse-i-lumiere",
+  "act": {
+   "family": "own",
+   "key": "aura-lumineuse-i-lumiere",
+   "label": "Aura lumineuse I"
+  },
+  "unit": null,
+  "made": 70,
+  "landed": 63,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 20,
+   "landed": 18,
+   "amount": 0
+  },
+  "race": {
+   "id": 14,
+   "ref": "elfe-des-bois",
+   "name": "Elfe des bois"
+  }
+ },
+ {
+  "key": "own-filon-d-or-ii-terre",
+  "act": {
+   "family": "own",
+   "key": "filon-d-or-ii-terre",
+   "label": "Filon d’or II"
+  },
+  "unit": null,
+  "made": 62,
+  "landed": 54,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "name": "Pot8to Old Dutch"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 40,
+   "landed": 34,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-furie-en-siege-amazone",
+  "act": {
+   "family": "own",
+   "key": "furie-en-siege-amazone",
+   "label": "Furie en siège"
+  },
+  "unit": null,
+  "made": 53,
+  "landed": 50,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W7ZSQ4DHV542",
+    "name": "Pot8to Ruffles"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 12,
+   "landed": 12,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-mur-des-horreurs-noire",
+  "act": {
+   "family": "own",
+   "key": "mur-des-horreurs-noire",
+   "label": "Mur des horreurs"
+  },
+  "unit": null,
+  "made": 48,
+  "landed": 37,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "made": 39,
+   "landed": 31,
+   "amount": 0
+  },
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  }
+ },
+ {
+  "key": "own-revelation-lumiere",
+  "act": {
+   "family": "own",
+   "key": "revelation-lumiere",
+   "label": "Révélation"
+  },
+  "unit": null,
+  "made": 46,
+  "landed": 32,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "name": "Meridias"
+   },
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "made": 12,
+   "landed": 7,
+   "amount": 0
+  },
+  "race": {
+   "id": 14,
+   "ref": "elfe-des-bois",
+   "name": "Elfe des bois"
+  }
+ },
+ {
+  "key": "own-sphere-noire-noire",
+  "act": {
+   "family": "own",
+   "key": "sphere-noire-noire",
+   "label": "Sphère noire"
+  },
+  "unit": null,
+  "made": 45,
+  "landed": 42,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 12,
+   "landed": 11,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-camouflage-malea",
+  "act": {
+   "family": "own",
+   "key": "camouflage-malea",
+   "label": "Camouflage"
+  },
+  "unit": null,
+  "made": 39,
+  "landed": 32,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 22,
+   "landed": 18,
+   "amount": 0
+  },
+  "race": {
+   "id": 15,
+   "ref": "malea",
+   "name": "Maléa"
+  }
+ },
+ {
+  "key": "own-invisibilite-noire",
+  "act": {
+   "family": "own",
+   "key": "invisibilite-noire",
+   "label": "Invisibilité"
+  },
+  "unit": null,
+  "made": 38,
+  "landed": 31,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 15,
+   "landed": 10,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-chevaux-fantomes-noire",
+  "act": {
+   "family": "own",
+   "key": "chevaux-fantomes-noire",
+   "label": "Chevaux fantômes"
+  },
+  "unit": null,
+  "made": 34,
+  "landed": 30,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "made": 14,
+   "landed": 11,
+   "amount": 0
+  },
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  }
+ },
+ {
+  "key": "own-mort-aux-trousses-mort-vivant",
+  "act": {
+   "family": "own",
+   "key": "mort-aux-trousses-mort-vivant",
+   "label": "Mort aux trousses"
+  },
+  "unit": null,
+  "made": 27,
+  "landed": 24,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "name": "Warnar"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 15,
+   "landed": 12,
+   "amount": 0
+  },
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  }
+ },
+ {
+  "key": "own-riviere-magique-eau",
+  "act": {
+   "family": "own",
+   "key": "riviere-magique-eau",
+   "label": "Rivière magique"
+  },
+  "unit": "acres",
+  "made": 26,
+  "landed": 9,
+  "amount": 82,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 21,
+   "landed": 6,
+   "amount": 57
+  },
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  }
+ },
+ {
+  "key": "own-frenesie-totale-gargouille",
+  "act": {
+   "family": "own",
+   "key": "frenesie-totale-gargouille",
+   "label": "Frénésie totale"
+  },
+  "unit": null,
+  "made": 24,
+  "landed": 22,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TKG6G13JTAY1",
+    "name": "The Old Forest"
+   },
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "made": 24,
+   "landed": 22,
+   "amount": 0
+  },
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  }
+ },
+ {
+  "key": "own-benediction-lumiere",
+  "act": {
+   "family": "own",
+   "key": "benediction-lumiere",
+   "label": "Bénédiction"
+  },
+  "unit": "units",
+  "made": 23,
+  "landed": 15,
+  "amount": 264,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 16,
+   "landed": 12,
+   "amount": 262
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-dome-divin-lumiere",
+  "act": {
+   "family": "own",
+   "key": "dome-divin-lumiere",
+   "label": "Dôme divin"
+  },
+  "unit": null,
+  "made": 22,
+  "landed": 15,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W24H06ACYQQY",
+    "name": "Pot8to Tom8to"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 10,
+   "landed": 8,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-sphere-d-eau-eau",
+  "act": {
+   "family": "own",
+   "key": "sphere-d-eau-eau",
+   "label": "Sphère d’eau"
+  },
+  "unit": null,
+  "made": 13,
+  "landed": 7,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "name": "Myrkull"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "made": 7,
+   "landed": 3,
+   "amount": 0
+  },
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  }
+ },
+ {
+  "key": "own-archers-zombies-mort-vivant",
+  "act": {
+   "family": "own",
+   "key": "archers-zombies-mort-vivant",
+   "label": "Archers zombies"
+  },
+  "unit": null,
+  "made": 9,
+  "landed": 7,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VT85SBRQAX27",
+    "name": "Yama"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "made": 9,
+   "landed": 7,
+   "amount": 0
+  },
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  }
+ },
+ {
+  "key": "own-antimagie-lumiere",
+  "act": {
+   "family": "own",
+   "key": "antimagie-lumiere",
+   "label": "Antimagie"
+  },
+  "unit": null,
+  "made": 6,
+  "landed": 4,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T2REWVBGPY9S",
+    "name": "Cerberus"
+   },
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "made": 3,
+   "landed": 1,
+   "amount": 0
+  },
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  }
+ },
+ {
+  "key": "own-mur-de-cristal-eau",
+  "act": {
+   "family": "own",
+   "key": "mur-de-cristal-eau",
+   "label": "Mur de cristal"
+  },
+  "unit": null,
+  "made": 6,
+  "landed": 4,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 5,
+   "landed": 3,
+   "amount": 0
+  },
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  }
+ },
+ {
+  "key": "own-aura-lumineuse-ii-lumiere",
+  "act": {
+   "family": "own",
+   "key": "aura-lumineuse-ii-lumiere",
+   "label": "Aura lumineuse II"
+  },
+  "unit": null,
+  "made": 1,
+  "landed": 1,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 0
+  },
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  }
+ },
+ {
+  "key": "royal-verrou-de-reserve",
+  "act": {
+   "family": "royal",
+   "key": "verrou-de-reserve",
+   "label": "Verrou de réserve"
+  },
+  "unit": null,
+  "made": 21,
+  "landed": 21,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TJW3T2NENVYR",
+    "name": "Thornvale"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 0
+  },
+  "race": null
+ },
+ {
+  "key": "royal-ralentissement",
+  "act": {
+   "family": "royal",
+   "key": "ralentissement",
+   "label": "Ralentissement"
+  },
+  "unit": null,
+  "made": 14,
+  "landed": 14,
+  "amount": 0,
+  "best": null,
+  "user": {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 2,
+   "landed": 2,
+   "amount": 0
+  },
+  "race": null
+ }
+]

@@ -1,0 +1,77 @@
+{
+ "key": "own-economie-prolifique-malea",
+ "act": {
+  "family": "own",
+  "key": "economie-prolifique-malea",
+  "label": "Économie prolifique"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 461,
+ "landed": 397,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 157,
+   "landed": 122,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 155,
+   "landed": 143,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 149,
+   "landed": 132,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 461,
+   "landed": 397,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

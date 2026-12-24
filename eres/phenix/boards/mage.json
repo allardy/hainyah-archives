@@ -1,0 +1,1535 @@
+[
+ {
+  "board": "mage",
+  "titre": "Les meilleurs mages",
+  "colonnes": [
+   {
+    "cle": "lordship",
+    "entete": "Seigneurie"
+   },
+   {
+    "cle": "mageName",
+    "entete": "Nom du mage"
+   },
+   {
+    "cle": "experience",
+    "entete": "Expérience"
+   },
+   {
+    "cle": "acres",
+    "entete": "Acres"
+   },
+   {
+    "cle": "ratio",
+    "entete": "Ratio"
+   },
+   {
+    "cle": "race",
+    "entete": "Race"
+   }
+  ],
+  "tri": "ratio",
+  "lignes": [
+   {
+    "position": 1,
+    "id": "lord_01M4197Q5268RDDZ",
+    "valeurs": [
+     "PIPIvillage",
+     "Glandafl",
+     31938,
+     310,
+     103.03,
+     "Centaure"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4197Q5268RDDZ"
+    }
+   },
+   {
+    "position": 2,
+    "id": "lord_01M3SJ2Q03R0YAMV",
+    "valeurs": [
+     "Aarklash",
+     "Razheem",
+     119734,
+     1474,
+     81.23,
+     "Elfe Noble"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SJ2Q03R0YAMV"
+    }
+   },
+   {
+    "position": 3,
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "valeurs": [
+     "Casa Genius",
+     "Iketice",
+     95702,
+     1249,
+     76.62,
+     "Génie"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4VCBR5JEF5FA3"
+    }
+   },
+   {
+    "position": 4,
+    "id": "lord_01M3SSPECP29WA2Q",
+    "valeurs": [
+     "Itak",
+     "Izno",
+     79956,
+     1131,
+     70.69,
+     "Elfe Noir"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SSPECP29WA2Q"
+    }
+   },
+   {
+    "position": 5,
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "valeurs": [
+     "Disciple Of Death",
+     "Prudence Stallworth",
+     52451,
+     808,
+     64.91,
+     "Génie"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T0QC3VXEBT7C"
+    }
+   },
+   {
+    "position": 6,
+    "id": "lord_01M8J6VKR8Z079QK",
+    "valeurs": [
+     "Globco International",
+     "Ysolde",
+     12638,
+     205,
+     61.65,
+     "Lycan"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M8J6VKR8Z079QK"
+    }
+   },
+   {
+    "position": 6,
+    "id": "lord_01M3TK50ZN5A88YS",
+    "valeurs": [
+     "The End",
+     "Zorak",
+     129224,
+     2096,
+     61.65,
+     "Maléa"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3TK50ZN5A88YS"
+    }
+   },
+   {
+    "position": 8,
+    "id": "lord_01M3W13MK0RD6ZPQ",
+    "valeurs": [
+     "Pot8to Old Dutch",
+     "Gandalf",
+     205632,
+     3508,
+     58.62,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3W13MK0RD6ZPQ"
+    }
+   },
+   {
+    "position": 9,
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "valeurs": [
+     "La cité des Dragons",
+     "Roger",
+     99445,
+     1793,
+     55.46,
+     "Maléa"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3TTR3MNH1RMAB"
+    }
+   },
+   {
+    "position": 10,
+    "id": "lord_01M3T2NHX7GZJFJB",
+    "valeurs": [
+     "Terre Sauvage",
+     "L’Osti de fou",
+     54407,
+     1029,
+     52.87,
+     "Cyclope"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T2NHX7GZJFJB"
+    }
+   },
+   {
+    "position": 11,
+    "id": "lord_01M3SK2WQYMZ60GN",
+    "valeurs": [
+     "Pulsar",
+     "Ormax",
+     75051,
+     1474,
+     50.92,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SK2WQYMZ60GN"
+    }
+   },
+   {
+    "position": 12,
+    "id": "lord_01M44GFPT377N37P",
+    "valeurs": [
+     "Le Gobelin",
+     "Retardé",
+     91120,
+     1799,
+     50.65,
+     "Centaure"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M44GFPT377N37P"
+    }
+   },
+   {
+    "position": 13,
+    "id": "lord_01M3WD4J2C9WMV4Q",
+    "valeurs": [
+     "Pot8to Doubleb8ked",
+     "Mme Pot8to",
+     143444,
+     2978,
+     48.17,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3WD4J2C9WMV4Q"
+    }
+   },
+   {
+    "position": 14,
+    "id": "lord_01M3SK8ZAAYNXS5K",
+    "valeurs": [
+     "Frakiland",
+     "Frakastro",
+     82704,
+     1751,
+     47.23,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SK8ZAAYNXS5K"
+    }
+   },
+   {
+    "position": 15,
+    "id": "lord_01M3VJPJTSMB73NC",
+    "valeurs": [
+     "Nogard",
+     "Silas Le Briseur de SceauX",
+     59586,
+     1297,
+     45.94,
+     "Elfe des bois"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3VJPJTSMB73NC"
+    }
+   },
+   {
+    "position": 16,
+    "id": "lord_01M3Z32269DCWY9A",
+    "valeurs": [
+     "Dragon Lair",
+     "Merlin",
+     53872,
+     1182,
+     45.58,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3Z32269DCWY9A"
+    }
+   },
+   {
+    "position": 17,
+    "id": "lord_01M3W24H06ACYQQY",
+    "valeurs": [
+     "Pot8to Tom8to",
+     "Grae",
+     157902,
+     3473,
+     45.47,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3W24H06ACYQQY"
+    }
+   },
+   {
+    "position": 18,
+    "id": "lord_01M3TJW3T2NENVYR",
+    "valeurs": [
+     "Thornvale",
+     "Phtefen",
+     83589,
+     1861,
+     44.92,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3TJW3T2NENVYR"
+    }
+   },
+   {
+    "position": 19,
+    "id": "lord_01M3SVG55NP41H5B",
+    "valeurs": [
+     "Borthuria",
+     "Pas Arthur",
+     92288,
+     2065,
+     44.69,
+     "Génie"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SVG55NP41H5B"
+    }
+   },
+   {
+    "position": 20,
+    "id": "lord_01M40S5EKR0YJANF",
+    "valeurs": [
+     "Pocheton-sur-mer",
+     "Mike-Rack",
+     55887,
+     1256,
+     44.5,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M40S5EKR0YJANF"
+    }
+   },
+   {
+    "position": 21,
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "valeurs": [
+     "Le CiMeTièRe D’EléPhAnTs",
+     "SiMBaD",
+     58173,
+     1396,
+     41.67,
+     "Gobelin"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3TA5BPSRSFNX8"
+    }
+   },
+   {
+    "position": 22,
+    "id": "lord_01M3TDFRQ7MT9EXP",
+    "valeurs": [
+     "Eldoria",
+     "Karadoc",
+     82704,
+     2055,
+     40.25,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3TDFRQ7MT9EXP"
+    }
+   },
+   {
+    "position": 23,
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "valeurs": [
+     "Dark Phoenix",
+     "Grey",
+     48496,
+     1213,
+     39.98,
+     "Elfe Noir"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SQFZW3NXVJ8A"
+    }
+   },
+   {
+    "position": 24,
+    "id": "lord_01M3W7ZSQ4DHV542",
+    "valeurs": [
+     "Pot8to Ruffles",
+     "Magic Chips",
+     123371,
+     3116,
+     39.59,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3W7ZSQ4DHV542"
+    }
+   },
+   {
+    "position": 25,
+    "id": "lord_01M3T8MWKAB6JS66",
+    "valeurs": [
+     "Kirkland",
+     "Abrakadabra",
+     43917,
+     1116,
+     39.35,
+     "Hobbit"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T8MWKAB6JS66"
+    }
+   },
+   {
+    "position": 26,
+    "id": "lord_01M3WM1SA75SWM2V",
+    "valeurs": [
+     "Land H",
+     "Erudis",
+     59543,
+     1526,
+     39.02,
+     "Génie"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3WM1SA75SWM2V"
+    }
+   },
+   {
+    "position": 27,
+    "id": "lord_01M5324RKTAM3DHB",
+    "valeurs": [
+     "Mysteri Land",
+     "Harry Potter",
+     40505,
+     1041,
+     38.91,
+     "Lycan"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M5324RKTAM3DHB"
+    }
+   },
+   {
+    "position": 28,
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "valeurs": [
+     "Les terres de Bourgogne",
+     "Fulbert",
+     31207,
+     810,
+     38.53,
+     "Génie"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7MS2KGB8BZ85S"
+    }
+   },
+   {
+    "position": 29,
+    "id": "lord_01M3SJJ35GWXJFY3",
+    "valeurs": [
+     "Iranor",
+     "Arcanor",
+     48830,
+     1272,
+     38.39,
+     "Elfe Noble"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SJJ35GWXJFY3"
+    }
+   },
+   {
+    "position": 30,
+    "id": "lord_01M5MA1MNEJHQRK7",
+    "valeurs": [
+     "Nezthsa",
+     "ElMoMage",
+     48139,
+     1262,
+     38.15,
+     "Elfe des bois"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M5MA1MNEJHQRK7"
+    }
+   },
+   {
+    "position": 31,
+    "id": "lord_01M49901MMRCBJXM",
+    "valeurs": [
+     "L’uniyeux",
+     "Sorcilière",
+     54524,
+     1461,
+     37.32,
+     "Cyclope"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M49901MMRCBJXM"
+    }
+   },
+   {
+    "position": 32,
+    "id": "lord_01M3W245D4MFWJ46",
+    "valeurs": [
+     "Osiris",
+     "Rock",
+     73410,
+     1999,
+     36.72,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3W245D4MFWJ46"
+    }
+   },
+   {
+    "position": 33,
+    "id": "lord_01M3WESQ15FRA248",
+    "valeurs": [
+     "Alqualonde",
+     "Magnus",
+     68267,
+     1891,
+     36.1,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3WESQ15FRA248"
+    }
+   },
+   {
+    "position": 34,
+    "id": "lord_01M3SGSAFDD0DD1Z",
+    "valeurs": [
+     "Myrkull",
+     "Xendos",
+     70491,
+     1953,
+     36.09,
+     "Cyclope"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SGSAFDD0DD1Z"
+    }
+   },
+   {
+    "position": 35,
+    "id": "lord_01M3SMXGECX3ZEEY",
+    "valeurs": [
+     "Enma-o",
+     "Reiko",
+     69859,
+     2004,
+     34.86,
+     "Gobelin"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SMXGECX3ZEEY"
+    }
+   },
+   {
+    "position": 36,
+    "id": "lord_01M3T2REWVBGPY9S",
+    "valeurs": [
+     "Cerberus",
+     "NineONine",
+     65599,
+     1890,
+     34.71,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T2REWVBGPY9S"
+    }
+   },
+   {
+    "position": 37,
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "valeurs": [
+     "Black Citadel",
+     "Mylek",
+     56577,
+     1655,
+     34.19,
+     "Maléa"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4MC9AXFQCPC3K"
+    }
+   },
+   {
+    "position": 38,
+    "id": "lord_01M8Z9S17DPTKJ0B",
+    "valeurs": [
+     "AUX FEUX LES POMPIERS",
+     "CHARBON",
+     9888,
+     293,
+     33.75,
+     "Génie"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M8Z9S17DPTKJ0B"
+    }
+   },
+   {
+    "position": 39,
+    "id": "lord_01M3TJ6DTDHHAD4E",
+    "valeurs": [
+     "Meridias",
+     "Almadio",
+     67011,
+     2024,
+     33.11,
+     "Elfe des bois"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3TJ6DTDHHAD4E"
+    }
+   },
+   {
+    "position": 40,
+    "id": "lord_01M4SC8MEHMX45G6",
+    "valeurs": [
+     "The Element",
+     "Sphire",
+     42616,
+     1324,
+     32.19,
+     "Cyclope"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4SC8MEHMX45G6"
+    }
+   },
+   {
+    "position": 41,
+    "id": "lord_01M3T9MXMGT4TCNR",
+    "valeurs": [
+     "Warnar",
+     "Gandalf",
+     39047,
+     1261,
+     30.97,
+     "Mort-vivant"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T9MXMGT4TCNR"
+    }
+   },
+   {
+    "position": 42,
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "valeurs": [
+     "Erebor",
+     "Mordak",
+     34889,
+     1171,
+     29.79,
+     "Lycan"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3VXDR7SAYJFS1"
+    }
+   },
+   {
+    "position": 43,
+    "id": "lord_01M7FW3KE09CF7DW",
+    "valeurs": [
+     "Testeur",
+     "Isaure",
+     20058,
+     677,
+     29.63,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7FW3KE09CF7DW"
+    }
+   },
+   {
+    "position": 44,
+    "id": "lord_01M3W1VMAV2S56DR",
+    "valeurs": [
+     "Pot8to sad de chips",
+     "Tilouez",
+     123282,
+     4176,
+     29.52,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3W1VMAV2S56DR"
+    }
+   },
+   {
+    "position": 45,
+    "id": "lord_01M3W1X9Z3HMKQ11",
+    "valeurs": [
+     "Seth",
+     "Akalili",
+     64706,
+     2252,
+     28.73,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3W1X9Z3HMKQ11"
+    }
+   },
+   {
+    "position": 46,
+    "id": "lord_01M3WTPWY3V6GYJB",
+    "valeurs": [
+     "Sable de mer",
+     "Léoric",
+     45567,
+     1596,
+     28.55,
+     "Elfe des bois"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3WTPWY3V6GYJB"
+    }
+   },
+   {
+    "position": 47,
+    "id": "lord_01M3W2KJ425HXVKX",
+    "valeurs": [
+     "McFly",
+     "McFire",
+     69982,
+     2463,
+     28.41,
+     "Centaure"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3W2KJ425HXVKX"
+    }
+   },
+   {
+    "position": 48,
+    "id": "lord_01M3SK4TANRSHXZF",
+    "valeurs": [
+     "Jetdail-sur-colline",
+     "Iggwilv",
+     33329,
+     1223,
+     27.25,
+     "Hobbit"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SK4TANRSHXZF"
+    }
+   },
+   {
+    "position": 49,
+    "id": "lord_01M3VT85SBRQAX27",
+    "valeurs": [
+     "Yama",
+     "Danda",
+     40891,
+     1520,
+     26.9,
+     "Mort-vivant"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3VT85SBRQAX27"
+    }
+   },
+   {
+    "position": 50,
+    "id": "lord_01M678ZR98YGVYJB",
+    "valeurs": [
+     "EckmulKingdom",
+     "Gandalf",
+     35338,
+     1339,
+     26.39,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M678ZR98YGVYJB"
+    }
+   },
+   {
+    "position": 51,
+    "id": "lord_01M3VS41N7ZEBMT8",
+    "valeurs": [
+     "Nil Tahak",
+     "Coco l’asticot",
+     27849,
+     1077,
+     25.86,
+     "Centaure"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3VS41N7ZEBMT8"
+    }
+   },
+   {
+    "position": 52,
+    "id": "lord_01M3YGJBWEQGXCG4",
+    "valeurs": [
+     "Couilles-sur-mer",
+     "Archiballs",
+     44543,
+     1746,
+     25.51,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3YGJBWEQGXCG4"
+    }
+   },
+   {
+    "position": 53,
+    "id": "lord_01M3THZYA3ESCMR9",
+    "valeurs": [
+     "Légendaire",
+     "Mousline",
+     31341,
+     1234,
+     25.4,
+     "Elfe Noble"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3THZYA3ESCMR9"
+    }
+   },
+   {
+    "position": 54,
+    "id": "lord_01M3TKG6G13JTAY1",
+    "valeurs": [
+     "The Old Forest",
+     "Tom Bombadil",
+     66285,
+     2659,
+     24.93,
+     "Gargouille"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3TKG6G13JTAY1"
+    }
+   },
+   {
+    "position": 55,
+    "id": "lord_01M4BJQB19EPTSH9",
+    "valeurs": [
+     "Krayzee Town",
+     "Boombastic",
+     44530,
+     1809,
+     24.62,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4BJQB19EPTSH9"
+    }
+   },
+   {
+    "position": 56,
+    "id": "lord_01M4CMRPE7GT6X3Q",
+    "valeurs": [
+     "LeBrun",
+     "Nobru",
+     44067,
+     2010,
+     21.92,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4CMRPE7GT6X3Q"
+    }
+   },
+   {
+    "position": 57,
+    "id": "lord_01M7RGXTMRD5KNJN",
+    "valeurs": [
+     "DARKSIDE",
+     "CRAZY DIAMOND",
+     12822,
+     594,
+     21.59,
+     "Elfe Noble"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7RGXTMRD5KNJN"
+    }
+   },
+   {
+    "position": 58,
+    "id": "lord_01M3X2HXT8TSTH7Y",
+    "valeurs": [
+     "Domaine des dieux",
+     "Djiin",
+     41420,
+     1926,
+     21.51,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3X2HXT8TSTH7Y"
+    }
+   },
+   {
+    "position": 59,
+    "id": "lord_01M3T64TZGTNEKJ8",
+    "valeurs": [
+     "Elcyclodindent",
+     "LordMarc",
+     33956,
+     1731,
+     19.62,
+     "Cyclope"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T64TZGTNEKJ8"
+    }
+   },
+   {
+    "position": 60,
+    "id": "lord_01M7M59YT3JHHQET",
+    "valeurs": [
+     "ZzcaribouzZ",
+     "Eulalie",
+     9091,
+     467,
+     19.47,
+     "Elfe Noble"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7M59YT3JHHQET"
+    }
+   },
+   {
+    "position": 61,
+    "id": "lord_01M7H7SGMT8JJFPG",
+    "valeurs": [
+     "Hellway",
+     "Rigolo Wiz",
+     18202,
+     972,
+     18.73,
+     "Elfe Noble"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7H7SGMT8JJFPG"
+    }
+   },
+   {
+    "position": 62,
+    "id": "lord_01M7G52SZQX5S6N1",
+    "valeurs": [
+     "Mithrandir",
+     "Galadriel",
+     23097,
+     1279,
+     18.06,
+     "Génie"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7G52SZQX5S6N1"
+    }
+   },
+   {
+    "position": 63,
+    "id": "lord_01M4YK1S1512W2B7",
+    "valeurs": [
+     "Monsieur",
+     "Nostra",
+     25895,
+     1465,
+     17.68,
+     "Elfe des bois"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4YK1S1512W2B7"
+    }
+   },
+   {
+    "position": 64,
+    "id": "lord_01M7KZ2KJ2QTVRGJ",
+    "valeurs": [
+     "Clos-des-Girolles",
+     "Aélis",
+     11987,
+     688,
+     17.42,
+     "Hobbit"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7KZ2KJ2QTVRGJ"
+    }
+   },
+   {
+    "position": 65,
+    "id": "lord_01M7Q19DJQ269DSC",
+    "valeurs": [
+     "Daddygroot",
+     "Strange",
+     14117,
+     831,
+     16.99,
+     "Elfe Noble"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7Q19DJQ269DSC"
+    }
+   },
+   {
+    "position": 66,
+    "id": "lord_01M7EREA5ZSWFB6M",
+    "valeurs": [
+     "Angriff",
+     "Amaury",
+     11587,
+     686,
+     16.89,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7EREA5ZSWFB6M"
+    }
+   },
+   {
+    "position": 67,
+    "id": "lord_01M7JS6KFQ60ZE3R",
+    "valeurs": [
+     "Mulf",
+     "Cyprien",
+     6865,
+     408,
+     16.83,
+     "Mort-vivant"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7JS6KFQ60ZE3R"
+    }
+   },
+   {
+    "position": 68,
+    "id": "lord_01M3SRAYP133X7GZ",
+    "valeurs": [
+     "Baldo-au-gré-du-vent",
+     "Willau",
+     13533,
+     813,
+     16.65,
+     "Orc"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SRAYP133X7GZ"
+    }
+   },
+   {
+    "position": 69,
+    "id": "lord_01M4V24HWYFJX0W3",
+    "valeurs": [
+     "Rydder",
+     "Gandalf",
+     24907,
+     1522,
+     16.36,
+     "Centaure"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4V24HWYFJX0W3"
+    }
+   },
+   {
+    "position": 70,
+    "id": "lord_01M3SN0QK7V80F7A",
+    "valeurs": [
+     "Terres du Dragon",
+     "Gul’Dan",
+     24220,
+     1495,
+     16.2,
+     "Orc"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SN0QK7V80F7A"
+    }
+   },
+   {
+    "position": 71,
+    "id": "lord_01M3T4RADDQV8T86",
+    "valeurs": [
+     "Eternal Forest",
+     "Jimmy",
+     31769,
+     1965,
+     16.17,
+     "Orc"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T4RADDQV8T86"
+    }
+   },
+   {
+    "position": 72,
+    "id": "lord_01M7FC9487J3J6VH",
+    "valeurs": [
+     "Les Terres de Breizh",
+     "El’hitio",
+     11149,
+     691,
+     16.13,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7FC9487J3J6VH"
+    }
+   },
+   {
+    "position": 73,
+    "id": "lord_01M4B0TY5YRXM5WR",
+    "valeurs": [
+     "Pano",
+     "Emmanuel Macron",
+     31973,
+     2044,
+     15.64,
+     "Gobelin"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4B0TY5YRXM5WR"
+    }
+   },
+   {
+    "position": 74,
+    "id": "lord_01M3SHT0822ZEA24",
+    "valeurs": [
+     "R4zor",
+     "Mère",
+     18021,
+     1176,
+     15.32,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3SHT0822ZEA24"
+    }
+   },
+   {
+    "position": 75,
+    "id": "lord_01M7FN70AGAHSRWY",
+    "valeurs": [
+     "Moork",
+     "Merlin",
+     7512,
+     511,
+     14.7,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7FN70AGAHSRWY"
+    }
+   },
+   {
+    "position": 76,
+    "id": "lord_01M42BMG1KHQYKJC",
+    "valeurs": [
+     "Seigneurie de Lafontaine",
+     "Mezmer",
+     20394,
+     1412,
+     14.44,
+     "Orc"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M42BMG1KHQYKJC"
+    }
+   },
+   {
+    "position": 77,
+    "id": "lord_01M7E866Z29M64SP",
+    "valeurs": [
+     "Oakenshield",
+     "Yyy",
+     8969,
+     657,
+     13.65,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7E866Z29M64SP"
+    }
+   },
+   {
+    "position": 78,
+    "id": "lord_01M7MYM74QSMA98B",
+    "valeurs": [
+     "BonSwag",
+     "Arkhan",
+     14467,
+     1256,
+     11.52,
+     "Gargouille"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7MYM74QSMA98B"
+    }
+   },
+   {
+    "position": 79,
+    "id": "lord_01M7EAYEFV7WJRSC",
+    "valeurs": [
+     "Saint-Goerge",
+     "Viviane",
+     6093,
+     532,
+     11.45,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7EAYEFV7WJRSC"
+    }
+   },
+   {
+    "position": 80,
+    "id": "lord_01M7HCCCR4CXA7DP",
+    "valeurs": [
+     "Armorika",
+     "Warren",
+     9805,
+     891,
+     11,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7HCCCR4CXA7DP"
+    }
+   },
+   {
+    "position": 81,
+    "id": "lord_01M789MXECX2BS98",
+    "valeurs": [
+     "Le Potvin",
+     "Hurtubise le Sage",
+     2271,
+     210,
+     10.81,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M789MXECX2BS98"
+    }
+   },
+   {
+    "position": 82,
+    "id": "lord_01M7REF8VDMTYEQ5",
+    "valeurs": [
+     "The reBirth LegIon",
+     "BoZo",
+     10173,
+     945,
+     10.77,
+     "Mort-vivant"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7REF8VDMTYEQ5"
+    }
+   },
+   {
+    "position": 83,
+    "id": "lord_01M7ENVM2Z24XZSH",
+    "valeurs": [
+     "New Almekia",
+     "Taro",
+     7799,
+     725,
+     10.76,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7ENVM2Z24XZSH"
+    }
+   },
+   {
+    "position": 84,
+    "id": "lord_01M7EYP46MSTYYZ3",
+    "valeurs": [
+     "Bito",
+     "PsYch3",
+     10147,
+     956,
+     10.61,
+     "Orc"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7EYP46MSTYYZ3"
+    }
+   },
+   {
+    "position": 85,
+    "id": "lord_01M7KE21TK979TD0",
+    "valeurs": [
+     "TerreurCom",
+     "Ondine",
+     9626,
+     964,
+     9.99,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7KE21TK979TD0"
+    }
+   },
+   {
+    "position": 86,
+    "id": "lord_01M7E758FY1BDGEY",
+    "valeurs": [
+     "Azzylamina",
+     "Théodric",
+     6019,
+     616,
+     9.77,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7E758FY1BDGEY"
+    }
+   },
+   {
+    "position": 87,
+    "id": "lord_01M4KFB5V9B1CA5F",
+    "valeurs": [
+     "Targaryen",
+     "Merlin",
+     11808,
+     1217,
+     9.7,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M4KFB5V9B1CA5F"
+    }
+   },
+   {
+    "position": 88,
+    "id": "lord_01M7KF0MHXJB2YCG",
+    "valeurs": [
+     "Fm4sse",
+     "Germaine la germaine",
+     6330,
+     673,
+     9.41,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7KF0MHXJB2YCG"
+    }
+   },
+   {
+    "position": 89,
+    "id": "lord_01M7FRBJPA6B4W1A",
+    "valeurs": [
+     "petitpoisvert22",
+     "Bérangère",
+     5426,
+     605,
+     8.97,
+     "Orc"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7FRBJPA6B4W1A"
+    }
+   },
+   {
+    "position": 90,
+    "id": "lord_01M3T9BNQ80RQPPX",
+    "valeurs": [
+     "Eldenhall",
+     "Bronzebeard",
+     4436,
+     496,
+     8.94,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M3T9BNQ80RQPPX"
+    }
+   },
+   {
+    "position": 91,
+    "id": "lord_01M8PXD2HTM3BJ07",
+    "valeurs": [
+     "Farador",
+     "Mordak",
+     4872,
+     577,
+     8.44,
+     "Amazone"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M8PXD2HTM3BJ07"
+    }
+   },
+   {
+    "position": 92,
+    "id": "lord_01M7FWWX1MDZQGXT",
+    "valeurs": [
+     "Orc-Hestral",
+     "Aélis",
+     4985,
+     615,
+     8.11,
+     "Orc"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7FWWX1MDZQGXT"
+    }
+   },
+   {
+    "position": 93,
+    "id": "lord_01M7GRN9HV4HFQRT",
+    "valeurs": [
+     "Ageris",
+     "Céleste",
+     5962,
+     742,
+     8.04,
+     "Centaure"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7GRN9HV4HFQRT"
+    }
+   },
+   {
+    "position": 94,
+    "id": "lord_01M7MXTK0CW7KQ1K",
+    "valeurs": [
+     "SmexyTrio",
+     "Isaure",
+     4786,
+     596,
+     8.03,
+     "Humain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7MXTK0CW7KQ1K"
+    }
+   },
+   {
+    "position": 95,
+    "id": "lord_01M8MS9SRWG2PKMQ",
+    "valeurs": [
+     "NudistLand",
+     "Prosper",
+     3957,
+     517,
+     7.65,
+     "Elfe des bois"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M8MS9SRWG2PKMQ"
+    }
+   },
+   {
+    "position": 96,
+    "id": "lord_01M9PCQP5SJ4J996",
+    "valeurs": [
+     "Achnebede",
+     "Zéphyrin",
+     2955,
+     388,
+     7.62,
+     "Maléa"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M9PCQP5SJ4J996"
+    }
+   },
+   {
+    "position": 97,
+    "id": "lord_01M7H0Q9KFDW12NH",
+    "valeurs": [
+     "Ambaria",
+     "Eulalie",
+     5420,
+     716,
+     7.57,
+     "Hobbit"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7H0Q9KFDW12NH"
+    }
+   },
+   {
+    "position": 98,
+    "id": "lord_01M9C2MYYD6W7DGH",
+    "valeurs": [
+     "Arkanoide",
+     "Mélisande",
+     3659,
+     497,
+     7.36,
+     "Nain"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M9C2MYYD6W7DGH"
+    }
+   },
+   {
+    "position": 99,
+    "id": "lord_01M86KFKKTKWVZK9",
+    "valeurs": [
+     "Azul",
+     "Fernant",
+     5572,
+     782,
+     7.13,
+     "Elfe des bois"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M86KFKKTKWVZK9"
+    }
+   },
+   {
+    "position": 100,
+    "id": "lord_01M7K31CHY1BC5BJ",
+    "valeurs": [
+     "Rider94",
+     "Morgane",
+     4608,
+     724,
+     6.36,
+     "Gargouille"
+    ],
+    "lordshipIds": {
+     "0": "lord_01M7K31CHY1BC5BJ"
+    }
+   }
+  ]
+ }
+]

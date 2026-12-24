@@ -1,0 +1,1629 @@
+{
+ "stats": {
+  "attacksMade": {
+   "nom": "Attaques menées",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "attacksWon": {
+   "nom": "Attaques gagnées",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "winRate": {
+   "nom": "Part d’attaques gagnées",
+   "unite": "fraction de 0 à 1",
+   "famille": "combat",
+   "calcul": "Les attaques gagnées divisées par les attaques menées."
+  },
+  "winStreak": {
+   "nom": "Plus longue série de victoires",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Batailles gagnées d’affilée, en attaquant ou en défendant. Une seule défaite, même en défendant, remet le compte à zéro."
+  },
+  "lossStreak": {
+   "nom": "Plus longue série de défaites",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Batailles perdues d’affilée, en attaquant ou en défendant. Une seule victoire remet le compte à zéro."
+  },
+  "offenseStreak": {
+   "nom": "Plus longue série en attaque",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Attaques menées et gagnées d’affilée. Une défense perdue ne coupe pas la série."
+  },
+  "attacksSuffered": {
+   "nom": "Attaques subies",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "attacksRepelled": {
+   "nom": "Attaques repoussées",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Les attaques subies que sa défense a fait échouer."
+  },
+  "repelRate": {
+   "nom": "Part d’attaques repoussées",
+   "unite": "fraction de 0 à 1",
+   "famille": "combat",
+   "calcul": "Les attaques repoussées divisées par les attaques subies."
+  },
+  "suicideAttacks": {
+   "nom": "Attaques suicides",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Attaques lancées avec une armée si faible que la défense n’a perdu personne."
+  },
+  "trackAttacks": {
+   "nom": "Chasses aux voleurs",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Attaques traditionnelles lancées avec l’ordre de traquer les voleurs ennemis."
+  },
+  "peaceAttacks": {
+   "nom": "Attaques hors guerre",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Attaques lancées contre un royaume avec qui le sien n’était pas en guerre."
+  },
+  "acresTaken": {
+   "nom": "Acres pris",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Acres pris aux autres royaumes en attaquant. Les attaques contre son propre royaume ont une page à part."
+  },
+  "acresLost": {
+   "nom": "Acres perdus",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Acres perdus en se défendant contre les autres royaumes."
+  },
+  "acresNet": {
+   "nom": "Gain net d’acres",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Les acres pris en attaquant, moins les acres perdus en défendant."
+  },
+  "raidGold": {
+   "nom": "Or pillé en raid",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "raidConcentration": {
+   "nom": "Concentration brûlée en raid",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Points de concentration que ses raids ont fait perdre aux mages ennemis."
+  },
+  "raidGoldLost": {
+   "nom": "Or perdu lors de raids",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "acresRazed": {
+   "nom": "Acres dévastés",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Acres détruits par ses attaques mage-voleur, que personne ne gagne."
+  },
+  "warBonusAcres": {
+   "nom": "Acres donnés par les dieux en guerre",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Acres supplémentaires que les dieux ajoutent à ses attaques gagnées en guerre."
+  },
+  "powderKills": {
+   "nom": "Soldats tués par ses barils",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Soldats ennemis tués par ses barils de poudre avant l’assaut."
+  },
+  "savedByGods": {
+   "nom": "Attaques repoussées grâce aux dieux",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Les attaques que sa défense a fait échouer avec l’aide des archanges."
+  },
+  "mageDuels": {
+   "nom": "Duels de mages",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Batailles mage-voleur où son mage a affronté un mage ennemi."
+  },
+  "combatMutations": {
+   "nom": "Soldats mutés au combat",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Guerriers et ennemis changés en élites par les Lycans pendant les batailles."
+  },
+  "dishonourableAttacks": {
+   "nom": "Attaques sous le seuil d’honneur",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Attaques gagnées contre une cible de moins de 80% de sa taille. Le général n’y gagne aucune expérience."
+  },
+  "offenseExp": {
+   "nom": "Expérience du général offensif",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "L’expérience de son général offensif au dernier jour compté."
+  },
+  "defenseExp": {
+   "nom": "Expérience du général défensif",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "L’expérience de son général défensif au dernier jour compté."
+  },
+  "unitsKilled": {
+   "nom": "Soldats tués",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Sentinelles, guerriers, archers et élites, en attaque comme en défense. Les chevaux et les voleurs ont un décompte à part."
+  },
+  "sentinellesKilled": {
+   "nom": "Sentinelles tuées",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "guerriersKilled": {
+   "nom": "Guerriers tués",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "archersKilled": {
+   "nom": "Archers tués",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "elitesKilled": {
+   "nom": "Élites tués",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "horsesKilled": {
+   "nom": "Chevaux tués",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "thievesKilled": {
+   "nom": "Voleurs tués",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "unitsLost": {
+   "nom": "Soldats perdus",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Sentinelles, guerriers, archers et élites, en attaque comme en défense. Les chevaux et les voleurs ont un décompte à part."
+  },
+  "sentinellesLost": {
+   "nom": "Sentinelles perdues",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "guerriersLost": {
+   "nom": "Guerriers perdus",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "archersLost": {
+   "nom": "Archers perdus",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "elitesLost": {
+   "nom": "Élites perdus",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "horsesLost": {
+   "nom": "Chevaux perdus",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "thievesLost": {
+   "nom": "Voleurs perdus au combat",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "killRatio": {
+   "nom": "Soldats tués par soldat perdu",
+   "unite": "moyenne",
+   "famille": "combat",
+   "calcul": "Les soldats tués divisés par les soldats perdus, en attaque comme en défense."
+  },
+  "biggestAttack": {
+   "nom": "Plus grosse prise",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Le plus d’acres pris en une seule attaque."
+  },
+  "deadliestBattle": {
+   "nom": "Bataille la plus meurtrière",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Les soldats tués des deux côtés, dans une seule bataille où la seigneurie a combattu."
+  },
+  "targetSize": {
+   "nom": "Taille moyenne des cibles",
+   "unite": "fraction de 0 à 1",
+   "famille": "combat",
+   "calcul": "La taille de la cible comparée à celle de l’attaquant, en moyenne sur toutes ses attaques. À 100%, les cibles étaient aussi grandes que lui."
+  },
+  "traditionalWon": {
+   "nom": "Attaques traditionnelles gagnées",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "siegesWon": {
+   "nom": "Sièges gagnés",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "mageThiefWon": {
+   "nom": "Attaques mage-voleur gagnées",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "raidsWon": {
+   "nom": "Raids gagnés",
+   "unite": "nombre",
+   "famille": "combat"
+  },
+  "favouriteAttack": {
+   "nom": "Attaque préférée",
+   "unite": "nombre",
+   "famille": "combat",
+   "calcul": "Le type d’attaque utilisé le plus souvent."
+  },
+  "warsWon": {
+   "nom": "Guerres gagnées",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les guerres gagnées par son royaume auxquelles la seigneurie a participé. Un avantage à la fin du délai n’est pas une victoire."
+  },
+  "warsLost": {
+   "nom": "Guerres perdues",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les guerres perdues par son royaume auxquelles la seigneurie a participé."
+  },
+  "warsDeclared": {
+   "nom": "Guerres déclarées",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les guerres que son royaume a déclarées et auxquelles elle a participé."
+  },
+  "warsReceived": {
+   "nom": "Guerres subies",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les guerres déclarées contre son royaume auxquelles elle a participé."
+  },
+  "warAttacks": {
+   "nom": "Attaques en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Seulement entre les deux royaumes en guerre, du début des combats jusqu’à la fin. La préparation ne compte pas."
+  },
+  "warAcresTaken": {
+   "nom": "Acres pris en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Seulement entre les deux royaumes en guerre, du début des combats jusqu’à la fin. La préparation ne compte pas."
+  },
+  "warAcresLost": {
+   "nom": "Acres perdus en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Seulement entre les deux royaumes en guerre, du début des combats jusqu’à la fin. La préparation ne compte pas."
+  },
+  "warUnitsKilled": {
+   "nom": "Soldats tués en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Seulement entre les deux royaumes en guerre, du début des combats jusqu’à la fin. La préparation ne compte pas."
+  },
+  "warUnitsLost": {
+   "nom": "Soldats perdus en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Seulement entre les deux royaumes en guerre, du début des combats jusqu’à la fin. La préparation ne compte pas."
+  },
+  "warSpellsLanded": {
+   "nom": "Sorts réussis en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Sorts réussis contre le royaume ennemi pendant les combats de guerre."
+  },
+  "warTheftsSucceeded": {
+   "nom": "Opérations réussies en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Opérations de voleurs réussies contre le royaume ennemi pendant les combats de guerre."
+  },
+  "wallsDestroyed": {
+   "nom": "Fortifications détruites",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Fortifications ennemies détruites lors de ses sièges."
+  },
+  "wallsLost": {
+   "nom": "Fortifications perdues",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Fortifications détruites par les armes de siège ennemies."
+  },
+  "enginesDestroyed": {
+   "nom": "Armes de siège détruites",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Armes de siège que ses ennemis ont perdues en l’assiégeant."
+  },
+  "enginesLost": {
+   "nom": "Armes de siège perdues",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Ses propres armes de siège détruites lors de ses bombardements."
+  },
+  "objectivesFed": {
+   "nom": "Sa part des objectifs de guerre",
+   "unite": "fraction de 0 à 1",
+   "famille": "war",
+   "calcul": "La part des objectifs de son camp que la seigneurie a accomplie, en moyenne sur ses guerres terminées. À 20%, elle en a rempli le cinquième."
+  },
+  "warTops": {
+   "nom": "Meilleure de son camp",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les guerres terminées où aucune seigneurie de son camp n’a rempli une plus grosse part des objectifs."
+  },
+  "warCarried": {
+   "nom": "Bras armé de son camp",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les guerres terminées où la seigneurie a mené au moins la moitié des attaques de son camp."
+  },
+  "warBulwark": {
+   "nom": "Bouclier de son camp",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les guerres terminées où la seigneurie a encaissé au moins les trois cinquièmes des acres perdus par son camp, pour que les autres attaquent en paix."
+  },
+  "warIntel": {
+   "nom": "Espionnages réussis en guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les espionnages réussis chez l’ennemi qui ont compté pour son camp dans les guerres terminées."
+  },
+  "warAcresWon": {
+   "nom": "Acres reçus en gains de guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "Les acres qu’elle reçoit à la fin d’une guerre gagnée. Ceux qu’elle prend en attaquant ne comptent pas."
+  },
+  "warGoldWon": {
+   "nom": "Or reçu en gains de guerre",
+   "unite": "nombre",
+   "famille": "war",
+   "calcul": "L’or qu’elle reçoit à la fin des guerres, pour la victoire et pour les objectifs atteints."
+  },
+  "favouriteVictim": {
+   "nom": "Victime préférée",
+   "unite": "nombre",
+   "famille": "rivalry",
+   "calcul": "La seigneurie qui a reçu le plus de ses attaques, de ses sorts réussis et de ses vols réussis. L’espionnage ne compte pas."
+  },
+  "worstEnemy": {
+   "nom": "Pire ennemi",
+   "unite": "nombre",
+   "famille": "rivalry",
+   "calcul": "La seigneurie qui a lancé contre elle le plus d’attaques, de sorts réussis et de vols réussis. L’espionnage ne compte pas."
+  },
+  "fiercestDuel": {
+   "nom": "Duel le plus disputé",
+   "unite": "nombre",
+   "famille": "rivalry",
+   "calcul": "La seigneurie avec qui elle a échangé le plus d’attaques, dans les deux sens."
+  },
+  "comeback": {
+   "nom": "Plus belle remontée",
+   "unite": "nombre",
+   "famille": "rivalry",
+   "calcul": "Le plus d’acres repris après en avoir perdu. Ceux qu’elle gagne au-delà de sa taille d’avant ne comptent pas."
+  },
+  "intraMade": {
+   "nom": "Attaques intra-royaume",
+   "unite": "nombre",
+   "famille": "rivalry"
+  },
+  "intraAcresDestroyed": {
+   "nom": "Acres détruits en intra-royaume",
+   "unite": "nombre",
+   "famille": "rivalry",
+   "calcul": "Une attaque intra-royaume détruit les acres de la cible: personne ne les gagne."
+  },
+  "intraAcresLost": {
+   "nom": "Acres perdus en intra-royaume",
+   "unite": "nombre",
+   "famille": "rivalry"
+  },
+  "intraFavourite": {
+   "nom": "Voisin le plus attaqué en intra-royaume",
+   "unite": "nombre",
+   "famille": "rivalry"
+  },
+  "spellsCast": {
+   "nom": "Sorts lancés sur les autres",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Tous les sorts lancés sur une autre seigneurie, même ceux qui espionnent."
+  },
+  "spellsLanded": {
+   "nom": "Sorts réussis",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les sorts qui ont marché, même ceux qui espionnent. Un sort renvoyé ne compte pas."
+  },
+  "spellRate": {
+   "nom": "Part de sorts réussis",
+   "unite": "fraction de 0 à 1",
+   "famille": "magic",
+   "calcul": "Les sorts réussis divisés par les sorts lancés sur les autres."
+  },
+  "spellsReceived": {
+   "nom": "Sorts reçus",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Tous les sorts lancés sur elle, réussis ou non, même ceux qui espionnent."
+  },
+  "spellsReflected": {
+   "nom": "Sorts renvoyés",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les sorts reçus qu’elle a renvoyés contre leur mage."
+  },
+  "spellsResisted": {
+   "nom": "Sorts repoussés",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les sorts lancés sur elle qui ont échoué, par sa défense magique ou par la maladresse du mage. Un sort renvoyé ne compte pas."
+  },
+  "spellDefenceRate": {
+   "nom": "Part de sorts repoussés",
+   "unite": "fraction de 0 à 1",
+   "famille": "magic",
+   "calcul": "Les sorts repoussés divisés par les sorts reçus."
+  },
+  "favouriteSpell": {
+   "nom": "Sort préféré",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Le sort lancé le plus souvent sur les autres. L’espionnage ne compte pas."
+  },
+  "spellAcres": {
+   "nom": "Acres pris par magie",
+   "unite": "nombre",
+   "famille": "magic"
+  },
+  "spellBuildings": {
+   "nom": "Bâtiments détruits par magie",
+   "unite": "nombre",
+   "famille": "magic"
+  },
+  "spellBuildingsLost": {
+   "nom": "Bâtiments perdus par magie",
+   "unite": "nombre",
+   "famille": "magic"
+  },
+  "spellUnits": {
+   "nom": "Soldats frappés par magie",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Soldats ennemis que ses sorts ont tués, transformés ou déplacés."
+  },
+  "spellUnitsLost": {
+   "nom": "Soldats perdus par magie",
+   "unite": "nombre",
+   "famille": "magic"
+  },
+  "spellPeasants": {
+   "nom": "Paysans attirés par magie",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Paysans que ses sorts ont fait venir chez elle, comme Illumination."
+  },
+  "spellPeasantsKilled": {
+   "nom": "Paysans tués par magie",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Paysans ennemis tués ou chassés par ses sorts, comme Boule de feu."
+  },
+  "cursesPeak": {
+   "nom": "Plus de sorts ennemis actifs à la fois",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Le plus grand nombre de sorts ennemis subis en même temps à la fin d’un jour hainyen."
+  },
+  "mageExperience": {
+   "nom": "Expérience du mage",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "L’expérience de son mage au dernier jour compté."
+  },
+  "ownSpellsCast": {
+   "nom": "Sorts lancés sur soi",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les sorts qu’elle lance sur sa propre seigneurie, réussis ou non."
+  },
+  "ownSpellsLanded": {
+   "nom": "Sorts réussis sur soi",
+   "unite": "nombre",
+   "famille": "magic"
+  },
+  "ownSpellRate": {
+   "nom": "Part de sorts réussis sur soi",
+   "unite": "fraction de 0 à 1",
+   "famille": "magic",
+   "calcul": "Les sorts qu’elle réussit sur sa propre seigneurie, divisés par ceux qu’elle y lance."
+  },
+  "favouriteOwnSpell": {
+   "nom": "Sort préféré sur soi",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Le sort qu’elle lance le plus souvent sur sa propre seigneurie."
+  },
+  "goldConjured": {
+   "nom": "Or obtenu par magie",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "L’or que ses propres sorts lui ont donné, comme « Pot d’or »."
+  },
+  "woodConjured": {
+   "nom": "Bois obtenu par magie",
+   "unite": "nombre",
+   "famille": "magic"
+  },
+  "foodConjured": {
+   "nom": "Nourriture obtenue par magie",
+   "unite": "nombre",
+   "famille": "magic"
+  },
+  "acresConjured": {
+   "nom": "Acres obtenus par magie",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les acres que ses propres sorts lui ont donnés, comme « Corne d’abondance »."
+  },
+  "ringRecharged": {
+   "nom": "Recharges de l’anneau",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Chaque fois que son mage a rechargé son anneau."
+  },
+  "ringCharged": {
+   "nom": "Charges d’anneau gagnées",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les charges que ses recharges ont données à l’anneau, selon l’expérience du mage et la race."
+  },
+  "ringUsed": {
+   "nom": "Charges d’anneau utilisées",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Une charge par sort lancé. Les Elfes nobles n’en utilisent aucune."
+  },
+  "ringPeak": {
+   "nom": "Plus de charges dans l’anneau",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Le plus grand nombre de charges dans l’anneau à la fin d’un jour hainyen."
+  },
+  "concentrationUsed": {
+   "nom": "Concentration dépensée",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les points que ses sorts et ses recharges de l’anneau ont coûtés à son mage."
+  },
+  "concentrationWasted": {
+   "nom": "Concentration perdue",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les points que son mage n’a pas récupérés parce que sa concentration était déjà au maximum."
+  },
+  "concentrationFullDays": {
+   "nom": "Jours au maximum de concentration",
+   "unite": "nombre",
+   "famille": "magic",
+   "calcul": "Les jours hainyens que son mage a terminés avec toute sa concentration."
+  },
+  "spyingMade": {
+   "nom": "Espionnages tentés",
+   "unite": "nombre",
+   "famille": "intel",
+   "calcul": "Les boules de cristal, les clairvoyances, les rumeurs et les voleurs qu’elle envoie chercher des informations."
+  },
+  "spyingLanded": {
+   "nom": "Espionnages réussis",
+   "unite": "nombre",
+   "famille": "intel"
+  },
+  "spyingRate": {
+   "nom": "Part d’espionnages réussis",
+   "unite": "fraction de 0 à 1",
+   "famille": "intel",
+   "calcul": "Les espionnages qu’elle a réussis, divisés par ceux qu’elle a tentés."
+  },
+  "spiedOn": {
+   "nom": "Fois espionnée",
+   "unite": "nombre",
+   "famille": "intel",
+   "calcul": "Tous les espionnages que d’autres seigneuries ont tentés contre elle, réussis ou non."
+  },
+  "thefts": {
+   "nom": "Opérations de voleurs",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Toutes les opérations envoyées, même l’espionnage."
+  },
+  "theftsSucceeded": {
+   "nom": "Opérations réussies",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Les opérations qui ont marché, même l’espionnage."
+  },
+  "theftRate": {
+   "nom": "Part d’opérations réussies",
+   "unite": "fraction de 0 à 1",
+   "famille": "theft",
+   "calcul": "Les opérations réussies divisées par toutes les opérations envoyées."
+  },
+  "theftsSuffered": {
+   "nom": "Opérations subies",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Toutes les opérations de voleurs lancées contre elle, même l’espionnage."
+  },
+  "theftsFoiled": {
+   "nom": "Opérations déjouées",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Les opérations de voleurs lancées contre elle qui ont échoué."
+  },
+  "theftDefenceRate": {
+   "nom": "Part d’opérations déjouées",
+   "unite": "fraction de 0 à 1",
+   "famille": "theft",
+   "calcul": "Les opérations déjouées divisées par les opérations subies."
+  },
+  "theftsIntercepted": {
+   "nom": "Opérations interceptées",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Opérations de ses voleurs arrêtées en route par les gardes ennemis."
+  },
+  "theftsUnmasked": {
+   "nom": "Opérations démasquées",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Opérations où les informateurs de la cible ont reconnu ses voleurs."
+  },
+  "thievesKilledDefending": {
+   "nom": "Voleurs ennemis tués en défense",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Voleurs ennemis morts lors d’opérations lancées contre elle."
+  },
+  "thievesCorrupted": {
+   "nom": "Voleurs ennemis recrutés",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Voleurs ennemis capturés et engagés dans sa propre guilde."
+  },
+  "goldStolen": {
+   "nom": "Or volé",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "woodStolen": {
+   "nom": "Bois volé",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "foodStolen": {
+   "nom": "Nourriture volée",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "peasantsKidnapped": {
+   "nom": "Paysans enlevés",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "horsesStolen": {
+   "nom": "Chevaux volés",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "enginesStolen": {
+   "nom": "Engins de siège volés",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "armourStolen": {
+   "nom": "Armures volées",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "ambushAcres": {
+   "nom": "Acres pris en embuscade",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "ambushGold": {
+   "nom": "Or pris en embuscade",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "expStolen": {
+   "nom": "Expérience de mage volée",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Points d’expérience retirés aux mages ennemis par ses voleurs."
+  },
+  "magicDrained": {
+   "nom": "Concentration volée",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Points de concentration retirés aux mages ennemis par ses voleurs."
+  },
+  "goldRobbed": {
+   "nom": "Or pris par les voleurs",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "woodRobbed": {
+   "nom": "Bois pris par les voleurs",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "foodRobbed": {
+   "nom": "Nourriture prise par les voleurs",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "peasantsLostToThieves": {
+   "nom": "Paysans enlevés par les voleurs",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "horsesLostToThieves": {
+   "nom": "Chevaux perdus aux voleurs",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "enginesLostToThieves": {
+   "nom": "Engins perdus aux voleurs",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "biggestHaul": {
+   "nom": "Plus gros vol",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Le plus d’or, de bois ou de nourriture rapporté par une seule opération."
+  },
+  "buildingsBurned": {
+   "nom": "Bâtiments incendiés",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "buildingsBurnedLost": {
+   "nom": "Bâtiments perdus par incendie",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "unitsSabotaged": {
+   "nom": "Soldats sabotés",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Soldats ennemis éliminés par ses opérations de sabotage."
+  },
+  "unitsSabotagedLost": {
+   "nom": "Soldats perdus par sabotage",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "foodPoisoned": {
+   "nom": "Nourriture empoisonnée",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Rations de nourriture détruites chez ses ennemis par ses voleurs."
+  },
+  "thievesLostStealing": {
+   "nom": "Voleurs perdus en opération",
+   "unite": "nombre",
+   "famille": "theft"
+  },
+  "favouriteTheft": {
+   "nom": "Opération préférée",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "L’opération envoyée le plus souvent. L’espionnage ne compte pas."
+  },
+  "efficiencyUsed": {
+   "nom": "Efficacité dépensée",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Les points d’efficacité que ses opérations de voleurs ont coûtés, réussies ou non."
+  },
+  "efficiencyWasted": {
+   "nom": "Efficacité perdue",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Les points que sa guilde n’a pas récupérés parce que son efficacité était déjà au maximum."
+  },
+  "efficiencyFullDays": {
+   "nom": "Jours au maximum d’efficacité",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "Les jours hainyens que sa guilde a terminés avec toute son efficacité."
+  },
+  "reputationHigh": {
+   "nom": "Plus haute réputation",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "La meilleure réputation de ses voleurs à la fin d’un jour hainyen."
+  },
+  "reputationLow": {
+   "nom": "Plus basse réputation",
+   "unite": "nombre",
+   "famille": "theft",
+   "calcul": "La pire réputation de ses voleurs à la fin d’un jour hainyen. Le premier rang va à la plus basse, sous zéro."
+  },
+  "trained": {
+   "nom": "Soldats entraînés",
+   "unite": "nombre",
+   "famille": "army"
+  },
+  "armyPeak": {
+   "nom": "Plus grosse armée",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Le plus de soldats et de voleurs à la fin d’un jour hainyen, même partis au combat ou à l’entraînement."
+  },
+  "elitesPeak": {
+   "nom": "Plus d’élites à la fois",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Le plus d’élites en garnison à la fin d’un jour hainyen."
+  },
+  "thievesPeak": {
+   "nom": "Plus de voleurs à la fois",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Le plus de voleurs à l’antre à la fin d’un jour hainyen."
+  },
+  "unitsDisbanded": {
+   "nom": "Unités libérées",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Soldats et voleurs renvoyés parmi les mendiants."
+  },
+  "foaled": {
+   "nom": "Chevaux élevés",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Les chevaux nés dans ses écuries."
+  },
+  "horsesPeak": {
+   "nom": "Plus gros troupeau",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Le plus de chevaux à la fin d’un jour hainyen."
+  },
+  "armourForged": {
+   "nom": "Armures forgées",
+   "unite": "nombre",
+   "famille": "army"
+  },
+  "armourPeak": {
+   "nom": "Plus d’armures à la fois",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Le plus d’armures en stock à la fin d’un jour hainyen."
+  },
+  "enginesForged": {
+   "nom": "Engins de siège construits",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Les onagres et les trébuchets sortis de ses ateliers."
+  },
+  "enginesPeak": {
+   "nom": "Plus d’engins de siège à la fois",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Le plus d’onagres et de trébuchets en stock à la fin d’un jour hainyen."
+  },
+  "barrelsForged": {
+   "nom": "Barils préparés",
+   "unite": "nombre",
+   "famille": "army"
+  },
+  "troopsAwayPeak": {
+   "nom": "Plus grosse armée en marche",
+   "unite": "nombre",
+   "famille": "army",
+   "calcul": "Le plus de soldats partis au combat en même temps à la fin d’un jour hainyen."
+  },
+  "goldProduced": {
+   "nom": "Or produit",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Tout l’or rentré chaque jour hainyen, avant de payer l’armée."
+  },
+  "foodProduced": {
+   "nom": "Nourriture produite",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "foodPeak": {
+   "nom": "Plus gros greniers",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Le plus de nourriture en stock à la fin d’un jour hainyen."
+  },
+  "woodProduced": {
+   "nom": "Bois produit",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "goldPeak": {
+   "nom": "Plus gros trésor",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Le plus d’or en caisse à la fin d’un jour hainyen."
+  },
+  "foodSpoiled": {
+   "nom": "Nourriture pourrie",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "built": {
+   "nom": "Bâtiments construits",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "demolished": {
+   "nom": "Bâtiments démolis",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "acresExplored": {
+   "nom": "Acres explorés",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "adviserExpeditions": {
+   "nom": "Expéditions de conseillers",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "sciencesTotal": {
+   "nom": "Niveaux de sciences",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "La somme de ses dix sciences au dernier jour compté."
+  },
+  "populationPeak": {
+   "nom": "Plus grand nombre d’habitants",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Le plus d’habitants à la fin d’un jour hainyen."
+  },
+  "contaminated": {
+   "nom": "Morts d’épidémie",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "acresPeak": {
+   "nom": "Plus grande taille",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Le plus d’acres à la fin d’un jour hainyen."
+  },
+  "monumentsPeak": {
+   "nom": "Plus de monuments à la fois",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Le plus de monuments debout à la fin d’un jour hainyen."
+  },
+  "fortificationsPeak": {
+   "nom": "Plus de fortifications à la fois",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Le plus de fortifications debout à la fin d’un jour hainyen."
+  },
+  "castlesBuilt": {
+   "nom": "Châteaux construits",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "marketTrades": {
+   "nom": "Échanges au marché",
+   "unite": "nombre",
+   "famille": "economy",
+   "calcul": "Chaque achat et chaque vente au marché."
+  },
+  "marketSpent": {
+   "nom": "Or dépensé au marché",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "marketEarned": {
+   "nom": "Or gagné au marché",
+   "unite": "nombre",
+   "famille": "economy"
+  },
+  "advisersFound": {
+   "nom": "Conseillers découverts",
+   "unite": "nombre",
+   "famille": "council",
+   "calcul": "Les conseillers trouvés par ses explorateurs, engagés ou non."
+  },
+  "advisersHired": {
+   "nom": "Conseillers engagés",
+   "unite": "nombre",
+   "famille": "council"
+  },
+  "advisersDismissed": {
+   "nom": "Conseillers congédiés",
+   "unite": "nombre",
+   "famille": "council",
+   "calcul": "Les conseillers engagés puis renvoyés. Ceux qu’elle a renvoyés sans les engager ne comptent pas."
+  },
+  "advisersLost": {
+   "nom": "Conseillers expirés",
+   "unite": "nombre",
+   "famille": "council",
+   "calcul": "Les conseillers découverts dont le délai a expiré avant qu’elle les engage."
+  },
+  "divineAdvisers": {
+   "nom": "Conseillers divins découverts",
+   "unite": "nombre",
+   "famille": "council"
+  },
+  "longestService": {
+   "nom": "Plus long service d’un conseiller",
+   "unite": "nombre",
+   "famille": "council",
+   "calcul": "Le plus de jours hainyens qu’un même conseiller est resté à son service. Un jour hainyen dure une heure."
+  },
+  "goldGiven": {
+   "nom": "Or donné à la réserve",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "woodGiven": {
+   "nom": "Bois donné à la réserve",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "foodGiven": {
+   "nom": "Nourriture donnée à la réserve",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "aidSent": {
+   "nom": "Aides envoyées",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Le nombre d’aides envoyées, peu importe la quantité."
+  },
+  "aidReceived": {
+   "nom": "Aides reçues",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Le nombre d’aides reçues, peu importe la quantité."
+  },
+  "aidGoldSent": {
+   "nom": "Or envoyé en aide",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "L’or arrivé chez ses voisins grâce à ses envois d’aide."
+  },
+  "aidWoodSent": {
+   "nom": "Bois envoyé en aide",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "aidFoodSent": {
+   "nom": "Nourriture envoyée en aide",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "aidGoldReceived": {
+   "nom": "Or reçu en aide",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "aidWoodReceived": {
+   "nom": "Bois reçu en aide",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "aidFoodReceived": {
+   "nom": "Nourriture reçue en aide",
+   "unite": "nombre",
+   "famille": "kingdom"
+  },
+  "intelShared": {
+   "nom": "Renseignements partagés",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Rapports d’espionnage et de magie partagés sur le tableau de guerre du royaume."
+  },
+  "distributions": {
+   "nom": "Distributions de la réserve",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Chaque fois qu’un roi ou un duc a distribué la réserve du royaume."
+  },
+  "reserveGoldDistributed": {
+   "nom": "Or distribué de la réserve",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "L’or versé aux membres. Les distributions programmées comptent pour le royaume, pas pour son roi."
+  },
+  "acresShare": {
+   "nom": "Sa part des acres pris par son royaume",
+   "unite": "fraction de 0 à 1",
+   "famille": "kingdom",
+   "calcul": "Sur tous les acres pris par son royaume pendant l’ère, la part prise par cette seigneurie. À 40%, elle en a pris 40 sur 100. Seul le temps passé dans ce royaume compte."
+  },
+  "killsShare": {
+   "nom": "Sa part des soldats tués par son royaume",
+   "unite": "fraction de 0 à 1",
+   "famille": "kingdom",
+   "calcul": "Sur tous les soldats tués par son royaume pendant l’ère, la part tuée par cette seigneurie. À 40%, elle en a tué 40 sur 100. Seul le temps passé dans ce royaume compte."
+  },
+  "giftsShare": {
+   "nom": "Sa part de l’or donné à son royaume",
+   "unite": "fraction de 0 à 1",
+   "famille": "kingdom",
+   "calcul": "Sur tout l’or donné à la réserve de son royaume pendant l’ère, la part donnée par cette seigneurie. À 40%, elle a donné 40 pièces sur 100. Seul le temps passé dans ce royaume compte."
+  },
+  "daysCrowned": {
+   "nom": "Jours à la tête du royaume",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Jours hainyens passés à diriger son royaume. Un jour hainyen dure une heure."
+  },
+  "daysDuke": {
+   "nom": "Jours comme duc",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Jours hainyens passés comme duc de son royaume. Un jour hainyen dure une heure."
+  },
+  "homeDays": {
+   "nom": "Jours dans son royaume principal",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Les jours hainyens qu’elle a passés dans le royaume où elle est restée le plus longtemps. Un jour hainyen dure une heure."
+  },
+  "homeShare": {
+   "nom": "Fidélité à son royaume",
+   "unite": "fraction de 0 à 1",
+   "famille": "kingdom",
+   "calcul": "La part de ses jours qu’elle a passée dans son royaume principal. À 100%, elle n’a jamais changé de royaume."
+  },
+  "kingdomMoves": {
+   "nom": "Changements de royaume",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Chaque fois qu’elle est passée d’un royaume à un autre. Le royaume temporaire ne compte pas."
+  },
+  "exodesMade": {
+   "nom": "Exodes volontaires",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Chaque fois qu’elle a choisi de changer de royaume par exode."
+  },
+  "daysMinding": {
+   "nom": "Jours à gérer un voisin",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Jours hainyens passés à garder la seigneurie d’un voisin en partage. Un jour hainyen dure une heure."
+  },
+  "everMembers": {
+   "nom": "Seigneuries passées par le royaume",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Toutes les seigneuries qui ont vécu dans ce royaume pendant l’ère, même une seule journée."
+  },
+  "sphereGiven": {
+   "nom": "Points donnés à la sphère noble",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Les points que ses sorts ont ajoutés à la sphère noble du royaume."
+  },
+  "spherePeak": {
+   "nom": "Sphère noble la plus chargée",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Le plus de points dans la sphère noble à la fin d’un jour hainyen."
+  },
+  "royalCast": {
+   "nom": "Sorts de royaume lancés",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Les sorts que le roi lance avec la sphère noble."
+  },
+  "royalReceived": {
+   "nom": "Sorts de royaume reçus",
+   "unite": "nombre",
+   "famille": "crown"
+  },
+  "tributesWon": {
+   "nom": "Or reçu en tributs",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "L’or que d’autres royaumes ont payé pour mettre fin à une guerre."
+  },
+  "tributesPaid": {
+   "nom": "Or payé en tributs",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "L’or que le royaume a payé à d’autres pour mettre fin à une guerre."
+  },
+  "reservePeak": {
+   "nom": "Plus grosse réserve d’or",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Le plus d’or dans la réserve à la fin d’un jour hainyen."
+  },
+  "reserveWoodPeak": {
+   "nom": "Plus grosse réserve de bois",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Le plus de bois dans la réserve à la fin d’un jour hainyen."
+  },
+  "reserveFoodPeak": {
+   "nom": "Plus grosse réserve de nourriture",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Le plus de nourriture dans la réserve à la fin d’un jour hainyen."
+  },
+  "crownings": {
+   "nom": "Couronnements",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Chaque fois que la couronne a changé de tête."
+  },
+  "campaignGold": {
+   "nom": "Or investi en politique",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "L’or donné pour appuyer une candidature au trône."
+  },
+  "imprisoned": {
+   "nom": "Séjours au cachot",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Chaque fois qu’un roi a envoyé une seigneurie au cachot."
+  },
+  "banished": {
+   "nom": "Bannissements",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Chaque fois qu’un roi a chassé une seigneurie de son royaume."
+  },
+  "kingdomBanners": {
+   "nom": "Bannières hissées",
+   "unite": "nombre",
+   "famille": "kingdom",
+   "calcul": "Chaque fois qu’un roi a changé la bannière de son royaume."
+  },
+  "daysVerrou": {
+   "nom": "Jours sous verrou de réserve",
+   "unite": "nombre",
+   "famille": "crown",
+   "calcul": "Jours hainyens pendant lesquels la réserve du royaume était verrouillée. Un jour hainyen dure une heure."
+  },
+  "starved": {
+   "nom": "Paysans morts de faim",
+   "unite": "nombre",
+   "famille": "oddity"
+  },
+  "peasantsFled": {
+   "nom": "Paysans en fuite",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Paysans qui ont quitté la seigneurie faute de logements."
+  },
+  "desertions": {
+   "nom": "Désertions",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Le nombre de fois où des soldats ou des voleurs l’ont quittée."
+  },
+  "beggarsPeak": {
+   "nom": "Plus grande foule de mendiants",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Le plus de mendiants à la fin d’un jour hainyen."
+  },
+  "vigilantDays": {
+   "nom": "Jours de grande vigilance",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Jours hainyens où elle avait subi assez de vols pour que ses gardes soient plus difficiles à déjouer. Un jour hainyen dure une heure."
+  },
+  "anonymousActs": {
+   "nom": "Coups anonymes réussis",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Attaques, sorts réussis et vols réussis lancés sans que la cible sache qui c’était."
+  },
+  "orders": {
+   "nom": "Ordres envoyés",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Tout ce que la seigneurie a ordonné: attaquer, bâtir, entraîner, lancer un sort."
+  },
+  "refusals": {
+   "nom": "Ordres refusés",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Les ordres impossibles à exécuter, par exemple faute d’or."
+  },
+  "nightOrders": {
+   "nom": "Part d’ordres de nuit",
+   "unite": "fraction de 0 à 1",
+   "famille": "oddity",
+   "calcul": "La part de ses ordres envoyés entre minuit et six heures, heure de l’Est."
+  },
+  "tavernBets": {
+   "nom": "Paris à la taverne",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Les paris sur des guerres déjà réglées."
+  },
+  "tavernNet": {
+   "nom": "Jetons gagnés à la taverne",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Les jetons reçus de ses paris, moins ceux qu’elle a misés. Sous zéro, elle en a perdu plus qu’elle n’en a gagné."
+  },
+  "tavernWinRate": {
+   "nom": "Part de paris gagnés",
+   "unite": "fraction de 0 à 1",
+   "famille": "oddity",
+   "calcul": "Les paris réglés qui ont rapporté plus que la mise, divisés par tous ses paris réglés."
+  },
+  "divineGifts": {
+   "nom": "Cadeaux des dieux",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Tout ce que les dieux, les monuments et l’oracle lui ont donné."
+  },
+  "longestPeace": {
+   "nom": "Plus longue période sans attaquer",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Le plus de jours hainyens d’affilée sans lancer une seule attaque. Un jour hainyen dure une heure."
+  },
+  "cotePeak": {
+   "nom": "Meilleure cote atteinte",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "La plus haute cote de la seigneurie à la fin d’un jour hainyen."
+  },
+  "daysFirst": {
+   "nom": "Jours en tête de l’ère",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Jours hainyens passés avec la meilleure cote de toute l’ère. Un jour hainyen dure une heure."
+  },
+  "daysTopThree": {
+   "nom": "Jours sur le podium",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Jours hainyens passés parmi les trois meilleures cotes de l’ère. Un jour hainyen dure une heure."
+  },
+  "daysTopTen": {
+   "nom": "Jours dans le top 10",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Jours hainyens passés parmi les dix meilleures cotes de l’ère. Un jour hainyen dure une heure."
+  },
+  "daysFirstKingdom": {
+   "nom": "Jours en tête de son royaume",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Jours hainyens passés avec la meilleure cote de son royaume. Un jour hainyen dure une heure."
+  },
+  "maxDayClimb": {
+   "nom": "Plus forte hausse en un jour",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Le plus d’acres gagnés d’un jour hainyen au suivant."
+  },
+  "maxDayDrop": {
+   "nom": "Plus lourde chute en un jour",
+   "unite": "nombre",
+   "famille": "oddity",
+   "calcul": "Le plus d’acres perdus d’un jour hainyen au suivant."
+  }
+ },
+ "records": {
+  "acresTaken": {
+   "nom": "Plus grosse prise",
+   "calcul": "Le plus d’acres pris en une seule attaque."
+  },
+  "deadliest": {
+   "nom": "Bataille la plus meurtrière",
+   "calcul": "Les soldats tués des deux côtés dans une seule bataille."
+  },
+  "closestWin": {
+   "nom": "Victoire la plus serrée",
+   "calcul": "L’écart entre la puissance de l’attaque et celle de la défense. Plus il est petit, plus c’était serré."
+  },
+  "closestDefeat": {
+   "nom": "Défaite la plus serrée",
+   "calcul": "Ce qui manquait à la puissance de l’attaque pour battre la défense."
+  },
+  "strongestArmy": {
+   "nom": "Plus puissante armée envoyée",
+   "calcul": "La puissance totale d’une attaque, avec les bonus, qu’elle ait gagné ou perdu."
+  },
+  "strongestDefence": {
+   "nom": "Plus puissante défense",
+   "calcul": "La puissance totale d’une défense lors d’une bataille, avec les bonus."
+  },
+  "powderBlast": {
+   "nom": "Plus meurtrier tir de barils",
+   "calcul": "Le plus de soldats ennemis tués par des barils de poudre en une seule bataille."
+  },
+  "raidHaul": {
+   "nom": "Plus gros pillage de raid",
+   "calcul": "Le plus d’or, de bois et de nourriture pillés en un seul raid."
+  },
+  "spellBuildings": {
+   "nom": "Plus de bâtiments détruits par un sort"
+  },
+  "spellUnits": {
+   "nom": "Plus de soldats frappés par un sort",
+   "calcul": "Soldats tués, transformés ou déplacés par un seul sort."
+  },
+  "spellPeasants": {
+   "nom": "Plus de paysans attirés par un sort",
+   "calcul": "Paysans arrivés chez le mage grâce à un seul sort."
+  },
+  "spellPeasantsKilled": {
+   "nom": "Plus de paysans tués par un sort",
+   "calcul": "Le plus de paysans tués ou chassés par un seul sort."
+  },
+  "spellAcres": {
+   "nom": "Plus grosse appropriation",
+   "calcul": "Le plus d’acres pris par un seul sort."
+  },
+  "goldHaul": {
+   "nom": "Plus gros vol d’or"
+  },
+  "woodHaul": {
+   "nom": "Plus gros vol de bois"
+  },
+  "foodHaul": {
+   "nom": "Plus gros vol de nourriture"
+  },
+  "peasantsHaul": {
+   "nom": "Plus gros enlèvement"
+  },
+  "horsesHaul": {
+   "nom": "Plus gros vol de chevaux"
+  },
+  "enginesHaul": {
+   "nom": "Plus gros vol d’engins de siège"
+  },
+  "arsonHaul": {
+   "nom": "Plus gros incendie",
+   "calcul": "Le plus de bâtiments incendiés en une seule opération."
+  },
+  "sabotageHaul": {
+   "nom": "Plus meurtrier sabotage",
+   "calcul": "Le plus de soldats éliminés en une seule opération."
+  },
+  "bestReputation": {
+   "nom": "Meilleure réputation",
+   "calcul": "La plus haute réputation de voleurs à la fin d’un jour hainyen."
+  },
+  "worstReputation": {
+   "nom": "Pire réputation",
+   "calcul": "La plus basse réputation de voleurs à la fin d’un jour hainyen."
+  },
+  "largestLordship": {
+   "nom": "Plus grande seigneurie",
+   "calcul": "Le plus d’acres qu’une seigneurie a eus à la fois."
+  },
+  "largestPopulation": {
+   "nom": "Plus grande population",
+   "calcul": "Le plus d’habitants à la fin d’un jour hainyen."
+  },
+  "richestTreasury": {
+   "nom": "Plus gros trésor",
+   "calcul": "Le plus d’or en caisse à la fin d’un jour hainyen."
+  },
+  "largestFood": {
+   "nom": "Plus gros greniers",
+   "calcul": "Le plus de nourriture en stock à la fin d’un jour hainyen."
+  },
+  "largestArmy": {
+   "nom": "Plus grosse armée",
+   "calcul": "Le plus de soldats et de voleurs à la fin d’un jour hainyen."
+  },
+  "largestElites": {
+   "nom": "Plus grosse troupe d’élites",
+   "calcul": "Le plus d’élites en garnison à la fin d’un jour hainyen."
+  },
+  "largestThieves": {
+   "nom": "Plus grande guilde de voleurs",
+   "calcul": "Le plus de voleurs à l’antre à la fin d’un jour hainyen."
+  },
+  "largestHerd": {
+   "nom": "Plus gros troupeau",
+   "calcul": "Le plus de chevaux à la fin d’un jour hainyen."
+  },
+  "largestFortifications": {
+   "nom": "Plus grande forteresse",
+   "calcul": "Le plus de fortifications debout à la fin d’un jour hainyen."
+  },
+  "largestArmour": {
+   "nom": "Plus grand stock d’armures",
+   "calcul": "Le plus d’armures en stock à la fin d’un jour hainyen."
+  },
+  "highestCote": {
+   "nom": "Meilleure cote",
+   "calcul": "La plus haute cote d’une seigneurie à la fin d’un jour hainyen."
+  },
+  "highestMage": {
+   "nom": "Mage le plus expérimenté",
+   "calcul": "La plus haute expérience d’un mage à la fin d’un jour hainyen."
+  },
+  "mostOrdersDay": {
+   "nom": "Journée la plus chargée",
+   "calcul": "Le plus d’ordres envoyés en un seul jour hainyen."
+  },
+  "biggestClimb": {
+   "nom": "Plus forte hausse en un jour",
+   "calcul": "Le plus d’acres gagnés d’un jour hainyen au suivant."
+  },
+  "biggestDrop": {
+   "nom": "Plus lourde chute en un jour",
+   "calcul": "Le plus d’acres perdus d’un jour hainyen au suivant."
+  },
+  "biggestTavernWin": {
+   "nom": "Plus gros gain à la taverne",
+   "calcul": "Le plus de jetons gagnés sur un seul pari réglé."
+  }
+ },
+ "gainsDeGuerre": {
+  "AR": "Armures",
+  "BO": "Bois",
+  "EL": "Élites",
+  "GA": "Acres",
+  "GD": "Expérience du général défensif",
+  "GO": "Expérience du général offensif",
+  "MA": "Expérience de mage",
+  "MM": "Expérience de mage",
+  "NO": "Nourriture",
+  "NQ": "Nourriture",
+  "OQ": "Or",
+  "OR": "Or",
+  "SC": "Sciences gratuites"
+ }
+}

@@ -1,0 +1,10272 @@
+[
+ {
+  "key": "building-maison",
+  "group": "building",
+  "kind": "maison",
+  "name": "Maisons",
+  "lords": 231,
+  "standing": 131,
+  "amount": 81150300,
+  "share": 0.555268935663002,
+  "acres": 1152.8854961832062,
+  "won": 2745,
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 5,
+    "amount": 2090750,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 4856090,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 13,
+    "lords": 13,
+    "amount": 2779380,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 17,
+    "lords": 17,
+    "amount": 5302467,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1440.6,
+    "among": 6,
+    "lords": 6,
+    "amount": 3902442,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 1917085,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 118,
+    "acres": 1039.75,
+    "among": 17,
+    "lords": 17,
+    "amount": 4174475,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 25,
+    "lords": 25,
+    "amount": 9160759,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 263,
+    "acres": 1005.5714285714286,
+    "among": 36,
+    "lords": 36,
+    "amount": 12068566,
+    "standing": 21,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 12,
+    "amount": 1875931,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 14,
+    "amount": 5474115,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 10,
+    "amount": 5587366,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 985.8571428571429,
+    "among": 17,
+    "lords": 17,
+    "amount": 3943619,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 5,
+    "amount": 1892956,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 817,
+    "among": 22,
+    "lords": 22,
+    "amount": 4340183,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 1988.2142857142858,
+    "among": 20,
+    "lords": 20,
+    "amount": 11784116,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-mine",
+  "group": "building",
+  "kind": "mine",
+  "name": "Mines",
+  "lords": 231,
+  "standing": 131,
+  "amount": 13570719,
+  "share": 0.0928573116219124,
+  "acres": 1152.8854961832062,
+  "won": 2745,
+  "race": {
+   "id": 11,
+   "ref": "nain",
+   "name": "Nain"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 21208274,
+    "won": 263,
+    "acres": 1005.5714285714286,
+    "among": 36,
+    "lords": 36,
+    "amount": 2788345,
+    "standing": 21,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 10,
+    "amount": 1297440,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 817,
+    "among": 22,
+    "lords": 22,
+    "amount": 834294,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 1988.2142857142858,
+    "among": 20,
+    "lords": 20,
+    "amount": 2446614,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1440.6,
+    "among": 6,
+    "lords": 6,
+    "amount": 668693,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 14,
+    "amount": 881070,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 17,
+    "lords": 17,
+    "amount": 815442,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 25,
+    "lords": 25,
+    "amount": 1399596,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 594165,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 5,
+    "amount": 250165,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 118,
+    "acres": 1039.75,
+    "among": 17,
+    "lords": 17,
+    "amount": 452608,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 13,
+    "lords": 13,
+    "amount": 293821,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 5,
+    "amount": 196659,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 985.8571428571429,
+    "among": 17,
+    "lords": 17,
+    "amount": 385669,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 12,
+    "amount": 146221,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 119917,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-ferme",
+  "group": "building",
+  "kind": "ferme",
+  "name": "Fermes",
+  "lords": 225,
+  "standing": 129,
+  "amount": 9210956,
+  "share": 0.06302574031838135,
+  "acres": 1159.9767441860465,
+  "won": 2702,
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 264765,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 14,
+    "amount": 754469,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 817,
+    "among": 22,
+    "lords": 22,
+    "amount": 598844,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 5,
+    "amount": 252673,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 17,
+    "lords": 17,
+    "amount": 668298,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 118,
+    "acres": 1039.75,
+    "among": 17,
+    "lords": 17,
+    "amount": 524243,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 25,
+    "lords": 25,
+    "amount": 1123513,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 559705,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 10,
+    "amount": 663073,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 263,
+    "acres": 1005.5714285714286,
+    "among": 36,
+    "lords": 36,
+    "amount": 1368047,
+    "standing": 21,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 5,
+    "amount": 229731,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1440.6,
+    "among": 6,
+    "lords": 6,
+    "amount": 420343,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 1988.2142857142858,
+    "among": 20,
+    "lords": 20,
+    "amount": 1271920,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 985.8571428571429,
+    "among": 17,
+    "lords": 17,
+    "amount": 372555,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 12,
+    "amount": 101613,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 175,
+    "acres": 863.25,
+    "among": 13,
+    "lords": 7,
+    "amount": 37164,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-forge",
+  "group": "building",
+  "kind": "forge",
+  "name": "Forges",
+  "lords": 158,
+  "standing": 123,
+  "amount": 6405297,
+  "share": 0.04382808748452463,
+  "acres": 1163.5691056910568,
+  "won": 2628,
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 4782309,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 13,
+    "lords": 8,
+    "amount": 541556,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 379723,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 118,
+    "acres": 1147.142857142857,
+    "among": 17,
+    "lords": 10,
+    "amount": 697782,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 7,
+    "amount": 302819,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 12,
+    "amount": 840347,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 17,
+    "lords": 12,
+    "amount": 666573,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 481080,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 185979,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 817,
+    "among": 22,
+    "lords": 17,
+    "amount": 408882,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 162216,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 25,
+    "lords": 17,
+    "amount": 614209,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 7,
+    "amount": 281431,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 244,
+    "acres": 1030.157894736842,
+    "among": 36,
+    "lords": 23,
+    "amount": 461180,
+    "standing": 19,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 309,
+    "acres": 2182.909090909091,
+    "among": 20,
+    "lords": 12,
+    "amount": 266192,
+    "standing": 11,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 65,
+    "acres": 1649.6666666666667,
+    "among": 6,
+    "lords": 3,
+    "amount": 57068,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 985.8571428571429,
+    "among": 17,
+    "lords": 11,
+    "amount": 58260,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-campement",
+  "group": "building",
+  "kind": "campement",
+  "name": "Campements",
+  "lords": 142,
+  "standing": 119,
+  "amount": 6134741,
+  "share": 0.04197681469616477,
+  "acres": 1232.9831932773109,
+  "won": 2729,
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 2120.923076923077,
+    "among": 20,
+    "lords": 16,
+    "amount": 3200761,
+    "standing": 13,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 5,
+    "amount": 290190,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 1250.4,
+    "among": 17,
+    "lords": 9,
+    "amount": 522530,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 207,
+    "acres": 879.6,
+    "among": 13,
+    "lords": 7,
+    "amount": 186667,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1277.5714285714287,
+    "among": 17,
+    "lords": 8,
+    "amount": 287078,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 217,
+    "acres": 1278.7142857142858,
+    "among": 8,
+    "lords": 7,
+    "amount": 247289,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 7,
+    "amount": 225913,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 17,
+    "lords": 7,
+    "amount": 133916,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 817,
+    "among": 22,
+    "lords": 13,
+    "amount": 137046,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 261,
+    "acres": 1070.3684210526317,
+    "among": 36,
+    "lords": 21,
+    "amount": 356986,
+    "standing": 19,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 4,
+    "amount": 111376,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 25,
+    "lords": 16,
+    "amount": 230342,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 12,
+    "amount": 135348,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 48502,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 4,
+    "lords": 3,
+    "amount": 14567,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 6230,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-scierie",
+  "group": "building",
+  "kind": "scierie",
+  "name": "Scieries",
+  "lords": 231,
+  "standing": 131,
+  "amount": 5882264,
+  "share": 0.04024924702149952,
+  "acres": 1152.8854961832062,
+  "won": 2745,
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 5,
+    "amount": 266296,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 5,
+    "amount": 187960,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 817,
+    "among": 22,
+    "lords": 22,
+    "amount": 425342,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 985.8571428571429,
+    "among": 17,
+    "lords": 17,
+    "amount": 362140,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 14,
+    "amount": 471215,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 13,
+    "lords": 13,
+    "amount": 230610,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 376017,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1440.6,
+    "among": 6,
+    "lords": 6,
+    "amount": 284603,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 25,
+    "lords": 25,
+    "amount": 661993,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 118,
+    "acres": 1039.75,
+    "among": 17,
+    "lords": 17,
+    "amount": 301084,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 138041,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 10,
+    "amount": 341751,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 263,
+    "acres": 1005.5714285714286,
+    "among": 36,
+    "lords": 36,
+    "amount": 717223,
+    "standing": 21,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 12,
+    "amount": 106123,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 1988.2142857142858,
+    "among": 20,
+    "lords": 20,
+    "amount": 765531,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 17,
+    "lords": 17,
+    "amount": 246335,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-temple",
+  "group": "building",
+  "kind": "temple",
+  "name": "Temples",
+  "lords": 202,
+  "standing": 125,
+  "amount": 4951125,
+  "share": 0.03387795127170793,
+  "acres": 1192.32,
+  "won": 2719,
+  "race": {
+   "id": 15,
+   "ref": "malea",
+   "name": "Maléa"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 985.8571428571429,
+    "among": 17,
+    "lords": 15,
+    "amount": 359744,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 174527,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 118,
+    "acres": 1039.75,
+    "among": 17,
+    "lords": 16,
+    "amount": 350165,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 2120.923076923077,
+    "among": 20,
+    "lords": 19,
+    "amount": 1065598,
+    "standing": 13,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 111,
+    "acres": 805.6666666666666,
+    "among": 12,
+    "lords": 10,
+    "amount": 142133,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 17,
+    "lords": 16,
+    "amount": 326232,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 275627,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 887.875,
+    "among": 22,
+    "lords": 20,
+    "amount": 260008,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 263,
+    "acres": 1005.5714285714286,
+    "among": 36,
+    "lords": 29,
+    "amount": 665263,
+    "standing": 21,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 9,
+    "amount": 306086,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 13,
+    "lords": 12,
+    "amount": 141893,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1161.9285714285713,
+    "among": 25,
+    "lords": 21,
+    "amount": 455186,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 5,
+    "amount": 192558,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 88401,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 79837,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 241,
+    "acres": 1075.6666666666667,
+    "among": 14,
+    "lords": 11,
+    "amount": 67867,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-placeforte",
+  "group": "building",
+  "kind": "placeforte",
+  "name": "Places fortes",
+  "lords": 134,
+  "standing": 115,
+  "amount": 3256288,
+  "share": 0.022281070704263634,
+  "acres": 1269.3217391304347,
+  "won": 2740,
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 4782309,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 13,
+    "lords": 6,
+    "amount": 214055,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 1483,
+    "among": 17,
+    "lords": 7,
+    "amount": 283029,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 12,
+    "lords": 4,
+    "amount": 113594,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 260657,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 108020,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 7,
+    "amount": 288910,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 11,
+    "amount": 280910,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 4,
+    "amount": 169113,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 82312,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1161.9285714285713,
+    "among": 25,
+    "lords": 16,
+    "amount": 380390,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 263,
+    "acres": 1085.2105263157894,
+    "among": 36,
+    "lords": 20,
+    "amount": 465604,
+    "standing": 19,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 17,
+    "lords": 8,
+    "amount": 121972,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 977.7142857142857,
+    "among": 22,
+    "lords": 11,
+    "amount": 129222,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 4,
+    "lords": 3,
+    "amount": 38751,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 370,
+    "acres": 2249.5833333333335,
+    "among": 20,
+    "lords": 14,
+    "amount": 248290,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1277.5714285714287,
+    "among": 17,
+    "lords": 8,
+    "amount": 71459,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-ecurie",
+  "group": "building",
+  "kind": "ecurie",
+  "name": "Écuries",
+  "lords": 116,
+  "standing": 93,
+  "amount": 2917235,
+  "share": 0.019961108874876093,
+  "acres": 1234.247311827957,
+  "won": 2262,
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 1988.2142857142858,
+    "among": 20,
+    "lords": 16,
+    "amount": 1078732,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 25,
+    "lords": 16,
+    "amount": 625292,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 1483,
+    "among": 17,
+    "lords": 8,
+    "amount": 196645,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 13,
+    "lords": 9,
+    "amount": 98827,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 14,
+    "lords": 12,
+    "amount": 194148,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 68166,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 148369,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 17,
+    "lords": 11,
+    "amount": 152382,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 52018,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 17,
+    "lords": 7,
+    "amount": 97413,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 4,
+    "amount": 38951,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 887.875,
+    "among": 22,
+    "lords": 14,
+    "amount": 91302,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 4,
+    "amount": 74990,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-tourdeguet",
+  "group": "building",
+  "kind": "tourdeguet",
+  "name": "Tours de guet",
+  "lords": 114,
+  "standing": 98,
+  "amount": 2052974,
+  "share": 0.01404742419835559,
+  "acres": 1341.0102040816328,
+  "won": 2384,
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 4,
+    "lords": 3,
+    "amount": 173986,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 232,
+    "acres": 1113.4705882352941,
+    "among": 36,
+    "lords": 19,
+    "amount": 521960,
+    "standing": 17,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 4,
+    "amount": 157969,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 63552,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 91,
+    "acres": 1009,
+    "among": 5,
+    "lords": 3,
+    "amount": 52000,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 6,
+    "amount": 142371,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 17,
+    "lords": 6,
+    "amount": 100223,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 200,
+    "acres": 1264.142857142857,
+    "among": 8,
+    "lords": 7,
+    "amount": 113544,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 192,
+    "acres": 1176.857142857143,
+    "among": 14,
+    "lords": 9,
+    "amount": 131949,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 272,
+    "acres": 1220.9166666666667,
+    "among": 25,
+    "lords": 15,
+    "amount": 211942,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 1483,
+    "among": 17,
+    "lords": 7,
+    "amount": 60897,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 75,
+    "acres": 840.5,
+    "among": 12,
+    "lords": 3,
+    "amount": 26396,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 325,
+    "acres": 2221.818181818182,
+    "among": 20,
+    "lords": 11,
+    "amount": 176175,
+    "standing": 11,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 127,
+    "acres": 1528.8,
+    "among": 17,
+    "lords": 5,
+    "amount": 52347,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 107,
+    "acres": 730.6666666666666,
+    "among": 13,
+    "lords": 3,
+    "amount": 25276,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 151,
+    "acres": 1041.6666666666667,
+    "among": 22,
+    "lords": 10,
+    "amount": 42387,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-fortification",
+  "group": "building",
+  "kind": "fortification",
+  "name": "Fortifications",
+  "lords": 124,
+  "standing": 108,
+  "amount": 1925174,
+  "share": 0.013172955835604848,
+  "acres": 1277.4351851851852,
+  "won": 2495,
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 97413,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 263,
+    "acres": 1041.45,
+    "among": 36,
+    "lords": 21,
+    "amount": 592456,
+    "standing": 20,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 90142,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 4,
+    "lords": 3,
+    "amount": 61073,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 887.875,
+    "among": 22,
+    "lords": 11,
+    "amount": 136316,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1277.5714285714287,
+    "among": 17,
+    "lords": 9,
+    "amount": 130711,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 271,
+    "acres": 1224.9166666666667,
+    "among": 25,
+    "lords": 13,
+    "amount": 223013,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 204,
+    "acres": 1337,
+    "among": 8,
+    "lords": 6,
+    "amount": 108005,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 6,
+    "amount": 119075,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 4,
+    "amount": 78599,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 116,
+    "acres": 1266.2,
+    "among": 17,
+    "lords": 9,
+    "amount": 74854,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 199,
+    "acres": 1110.5,
+    "among": 14,
+    "lords": 9,
+    "amount": 84010,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 17,
+    "lords": 7,
+    "amount": 62206,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 186,
+    "acres": 779.8,
+    "among": 13,
+    "lords": 6,
+    "amount": 10848,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 20,
+    "acres": 510,
+    "among": 12,
+    "lords": 2,
+    "amount": 7007,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 343,
+    "acres": 2310.3636363636365,
+    "among": 20,
+    "lords": 11,
+    "amount": 49446,
+    "standing": 11,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-monument",
+  "group": "building",
+  "kind": "monument",
+  "name": "Monuments",
+  "lords": 100,
+  "standing": 89,
+  "amount": 1854599,
+  "share": 0.012690048130588152,
+  "acres": 1391.1011235955057,
+  "won": 2385,
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 24076710,
+    "won": 356,
+    "acres": 2366.4545454545455,
+    "among": 20,
+    "lords": 14,
+    "amount": 883936,
+    "standing": 11,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 84,
+    "acres": 1814.6666666666667,
+    "among": 6,
+    "lords": 3,
+    "amount": 191385,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 37,
+    "acres": 2659,
+    "among": 4,
+    "lords": 1,
+    "amount": 87671,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 138,
+    "acres": 1434.2,
+    "among": 10,
+    "lords": 6,
+    "amount": 141804,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 242,
+    "acres": 1423.7777777777778,
+    "among": 25,
+    "lords": 10,
+    "amount": 196743,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 106,
+    "acres": 1291.6,
+    "among": 17,
+    "lords": 5,
+    "amount": 81959,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 17,
+    "lords": 6,
+    "amount": 74171,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 198,
+    "acres": 1404.5,
+    "among": 8,
+    "lords": 6,
+    "amount": 43057,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 241,
+    "acres": 1075.6666666666667,
+    "among": 14,
+    "lords": 9,
+    "amount": 35408,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 176,
+    "acres": 1194.6666666666667,
+    "among": 36,
+    "lords": 12,
+    "amount": 72731,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 115,
+    "acres": 1448.5,
+    "among": 17,
+    "lords": 5,
+    "amount": 24242,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 887.875,
+    "among": 22,
+    "lords": 12,
+    "amount": 16387,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 207,
+    "acres": 879.6,
+    "among": 13,
+    "lords": 5,
+    "amount": 2827,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 1363,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 12,
+    "lords": 3,
+    "amount": 915,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "unit-guerriers",
+  "group": "unit",
+  "kind": "guerriers",
+  "name": "Guerriers",
+  "lords": 119,
+  "standing": 103,
+  "amount": 1050182,
+  "share": 0.25078494022800757,
+  "acres": 1310.7961165048544,
+  "won": 2531,
+  "race": {
+   "id": 13,
+   "ref": "lycan",
+   "name": "Lycan"
+  },
+  "marched": {
+   "of": 8931164,
+   "among": 3047,
+   "amount": 2955530,
+   "attacks": 1795
+  },
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 120323,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 6,
+    "lords": 5,
+    "amount": 103211,
+    "standing": 3,
+    "marched": {
+     "of": 362165,
+     "among": 136,
+     "amount": 361489,
+     "attacks": 136
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195856,
+    "won": 118,
+    "acres": 1147.142857142857,
+    "among": 11,
+    "lords": 9,
+    "amount": 80546,
+    "standing": 7,
+    "marched": {
+     "of": 343372,
+     "among": 141,
+     "amount": 307033,
+     "attacks": 139
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 973144,
+    "won": 371,
+    "acres": 2248.9166666666665,
+    "among": 16,
+    "lords": 13,
+    "amount": 374712,
+    "standing": 12,
+    "marched": {
+     "of": 1805067,
+     "among": 403,
+     "amount": 1071607,
+     "attacks": 337
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 250137,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 84647,
+    "standing": 8,
+    "marched": {
+     "of": 568439,
+     "among": 230,
+     "amount": 266694,
+     "attacks": 201
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 341770,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 12,
+    "lords": 12,
+    "amount": 114428,
+    "standing": 10,
+    "marched": {
+     "of": 730889,
+     "among": 281,
+     "amount": 318359,
+     "attacks": 221
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 257851,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 7,
+    "lords": 7,
+    "amount": 74396,
+    "standing": 6,
+    "marched": {
+     "of": 631291,
+     "among": 166,
+     "amount": 223267,
+     "attacks": 139
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 262299,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 4,
+    "lords": 4,
+    "amount": 56185,
+    "standing": 4,
+    "marched": {
+     "of": 280897,
+     "among": 106,
+     "amount": 32988,
+     "attacks": 87
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 205642,
+    "won": 116,
+    "acres": 1250.4,
+    "among": 10,
+    "lords": 9,
+    "amount": 31951,
+    "standing": 5,
+    "marched": {
+     "of": 535245,
+     "among": 127,
+     "amount": 66634,
+     "attacks": 48
+    },
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 128990,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 19639,
+    "standing": 4,
+    "marched": {
+     "of": 390555,
+     "among": 77,
+     "amount": 50800,
+     "attacks": 41
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 470735,
+    "won": 241,
+    "acres": 1125.5882352941176,
+    "among": 25,
+    "lords": 18,
+    "amount": 55996,
+    "standing": 17,
+    "marched": {
+     "of": 743755,
+     "among": 290,
+     "amount": 96718,
+     "attacks": 109
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 421113,
+    "won": 269,
+    "acres": 1251.8333333333333,
+    "among": 17,
+    "lords": 13,
+    "amount": 41275,
+    "standing": 12,
+    "marched": {
+     "of": 848730,
+     "among": 322,
+     "amount": 114778,
+     "attacks": 149
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 59704,
+    "won": 62,
+    "acres": 1172,
+    "among": 3,
+    "lords": 2,
+    "amount": 3245,
+    "standing": 2,
+    "marched": {
+     "of": 172729,
+     "among": 79,
+     "amount": 2991,
+     "attacks": 8
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 78509,
+    "won": 175,
+    "acres": 1063,
+    "among": 7,
+    "lords": 4,
+    "amount": 3700,
+    "standing": 3,
+    "marched": {
+     "of": 535865,
+     "among": 239,
+     "amount": 30403,
+     "attacks": 119
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 81591,
+    "won": 83,
+    "acres": 1169.5,
+    "among": 4,
+    "lords": 2,
+    "amount": 3408,
+    "standing": 2,
+    "marched": {
+     "of": 278291,
+     "among": 107,
+     "amount": 6635,
+     "attacks": 23
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 144180,
+    "won": 100,
+    "acres": 980.6,
+    "among": 14,
+    "lords": 6,
+    "amount": 2151,
+    "standing": 5,
+    "marched": {
+     "of": 269237,
+     "among": 180,
+     "amount": 2768,
+     "attacks": 30
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195736,
+    "won": 82,
+    "acres": 1527.6666666666667,
+    "among": 12,
+    "lords": 3,
+    "amount": 692,
+    "standing": 3,
+    "marched": {
+     "of": 434637,
+     "among": 163,
+     "amount": 2366,
+     "attacks": 8
+    },
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "unit-elites",
+  "group": "unit",
+  "kind": "elites",
+  "name": "Élites",
+  "lords": 146,
+  "standing": 120,
+  "amount": 1033492,
+  "share": 0.24679934472893653,
+  "acres": 1217.4083333333333,
+  "won": 2612,
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  },
+  "marched": {
+   "of": 8931164,
+   "among": 3047,
+   "amount": 4608308,
+   "attacks": 2430
+  },
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 128990,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 76300,
+    "standing": 4,
+    "marched": {
+     "of": 390555,
+     "among": 77,
+     "amount": 314270,
+     "attacks": 75
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 81591,
+    "won": 101,
+    "acres": 935.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 44784,
+    "standing": 4,
+    "marched": {
+     "of": 278291,
+     "among": 107,
+     "amount": 212276,
+     "attacks": 107
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 421113,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 17,
+    "lords": 16,
+    "amount": 166613,
+    "standing": 15,
+    "marched": {
+     "of": 848730,
+     "among": 322,
+     "amount": 673557,
+     "attacks": 316
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 59704,
+    "won": 62,
+    "acres": 1172,
+    "among": 3,
+    "lords": 3,
+    "amount": 21596,
+    "standing": 2,
+    "marched": {
+     "of": 172729,
+     "among": 79,
+     "amount": 150644,
+     "attacks": 78
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 470735,
+    "won": 263,
+    "acres": 1041.45,
+    "among": 25,
+    "lords": 22,
+    "amount": 169940,
+    "standing": 20,
+    "marched": {
+     "of": 743755,
+     "among": 290,
+     "amount": 638850,
+     "attacks": 285
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 78509,
+    "won": 218,
+    "acres": 916,
+    "among": 7,
+    "lords": 7,
+    "amount": 23933,
+    "standing": 5,
+    "marched": {
+     "of": 535865,
+     "among": 239,
+     "amount": 501933,
+     "attacks": 237
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 257851,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 7,
+    "lords": 7,
+    "amount": 72758,
+    "standing": 6,
+    "marched": {
+     "of": 631291,
+     "among": 166,
+     "amount": 394458,
+     "attacks": 166
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195736,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 12,
+    "lords": 12,
+    "amount": 47677,
+    "standing": 8,
+    "marched": {
+     "of": 434637,
+     "among": 163,
+     "amount": 19390,
+     "attacks": 16
+    },
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195856,
+    "won": 118,
+    "acres": 1147.142857142857,
+    "among": 11,
+    "lords": 10,
+    "amount": 42631,
+    "standing": 7,
+    "marched": {
+     "of": 343372,
+     "among": 141,
+     "amount": 16966,
+     "attacks": 32
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 262299,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 4,
+    "lords": 4,
+    "amount": 55222,
+    "standing": 4,
+    "marched": {
+     "of": 280897,
+     "among": 106,
+     "amount": 240296,
+     "attacks": 106
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 341770,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 12,
+    "lords": 12,
+    "amount": 68914,
+    "standing": 10,
+    "marched": {
+     "of": 730889,
+     "among": 281,
+     "amount": 388494,
+     "attacks": 246
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 973144,
+    "won": 374,
+    "acres": 1988.2142857142858,
+    "among": 16,
+    "lords": 15,
+    "amount": 181004,
+    "standing": 14,
+    "marched": {
+     "of": 1805067,
+     "among": 403,
+     "amount": 618215,
+     "attacks": 314
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 250137,
+    "won": 217,
+    "acres": 1278.7142857142858,
+    "among": 8,
+    "lords": 7,
+    "amount": 44556,
+    "standing": 7,
+    "marched": {
+     "of": 568439,
+     "among": 230,
+     "amount": 285547,
+     "attacks": 202
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 144180,
+    "won": 153,
+    "acres": 887.875,
+    "among": 14,
+    "lords": 13,
+    "amount": 7923,
+    "standing": 8,
+    "marched": {
+     "of": 269237,
+     "among": 180,
+     "amount": 89480,
+     "attacks": 171
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 205642,
+    "won": 116,
+    "acres": 1108.5,
+    "among": 10,
+    "lords": 10,
+    "amount": 9641,
+    "standing": 6,
+    "marched": {
+     "of": 535245,
+     "among": 127,
+     "amount": 63932,
+     "attacks": 79
+    },
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-atelier",
+  "group": "building",
+  "kind": "atelier",
+  "name": "Ateliers",
+  "lords": 90,
+  "standing": 84,
+  "amount": 1015476,
+  "share": 0.006948369601977103,
+  "acres": 1361.095238095238,
+  "won": 2088,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 4,
+    "amount": 221920,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 51788,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 12,
+    "lords": 5,
+    "amount": 39497,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 255,
+    "acres": 1194.9375,
+    "among": 36,
+    "lords": 16,
+    "amount": 227847,
+    "standing": 16,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 269,
+    "acres": 1251.8333333333333,
+    "among": 25,
+    "lords": 12,
+    "amount": 167984,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 17,
+    "lords": 6,
+    "amount": 70340,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 6,
+    "amount": 71011,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 24662,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 241,
+    "acres": 1075.6666666666667,
+    "among": 14,
+    "lords": 10,
+    "amount": 45137,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 4,
+    "lords": 3,
+    "amount": 11802,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 24076710,
+    "won": 357,
+    "acres": 2198.1666666666665,
+    "among": 20,
+    "lords": 12,
+    "amount": 70910,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 136,
+    "acres": 978.6666666666666,
+    "among": 22,
+    "lords": 8,
+    "amount": 9685,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 80,
+    "acres": 1520,
+    "among": 13,
+    "lords": 1,
+    "amount": 2893,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "unit-sentinelles",
+  "group": "unit",
+  "kind": "sentinelles",
+  "name": "Sentinelles",
+  "lords": 149,
+  "standing": 120,
+  "amount": 933926,
+  "share": 0.22302284374268672,
+  "acres": 1210.7083333333333,
+  "won": 2647,
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  },
+  "marched": {
+   "of": 8931164,
+   "among": 3047,
+   "amount": 62627,
+   "attacks": 212
+  },
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 78509,
+    "won": 218,
+    "acres": 916,
+    "among": 7,
+    "lords": 7,
+    "amount": 43948,
+    "standing": 5,
+    "marched": {
+     "of": 535865,
+     "among": 239,
+     "amount": 1847,
+     "attacks": 10
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 144180,
+    "won": 153,
+    "acres": 887.875,
+    "among": 14,
+    "lords": 14,
+    "amount": 53782,
+    "standing": 8,
+    "marched": {
+     "of": 269237,
+     "among": 180,
+     "amount": 1385,
+     "attacks": 22
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 205642,
+    "won": 116,
+    "acres": 1108.5,
+    "among": 10,
+    "lords": 10,
+    "amount": 63240,
+    "standing": 6,
+    "marched": {
+     "of": 535245,
+     "among": 127,
+     "amount": 8596,
+     "attacks": 7
+    },
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 341770,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 12,
+    "lords": 12,
+    "amount": 99211,
+    "standing": 10,
+    "marched": {
+     "of": 730889,
+     "among": 281,
+     "amount": 15752,
+     "attacks": 53
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 250137,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 70931,
+    "standing": 8,
+    "marched": {
+     "of": 568439,
+     "among": 230,
+     "amount": 5886,
+     "attacks": 30
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 470735,
+    "won": 263,
+    "acres": 1041.45,
+    "among": 25,
+    "lords": 24,
+    "amount": 130801,
+    "standing": 20,
+    "marched": {
+     "of": 743755,
+     "among": 290,
+     "amount": 1665,
+     "attacks": 10
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 257851,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 7,
+    "lords": 6,
+    "amount": 61950,
+    "standing": 6,
+    "marched": {
+     "of": 631291,
+     "among": 166,
+     "amount": 5565,
+     "attacks": 4
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195856,
+    "won": 118,
+    "acres": 1147.142857142857,
+    "among": 11,
+    "lords": 11,
+    "amount": 46170,
+    "standing": 7,
+    "marched": {
+     "of": 343372,
+     "among": 141,
+     "amount": 6424,
+     "attacks": 6
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 262299,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 4,
+    "lords": 4,
+    "amount": 55773,
+    "standing": 4,
+    "marched": {
+     "of": 280897,
+     "among": 106,
+     "amount": 2963,
+     "attacks": 4
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 81591,
+    "won": 101,
+    "acres": 935.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 15796,
+    "standing": 4,
+    "marched": {
+     "of": 278291,
+     "among": 107,
+     "amount": 1100,
+     "attacks": 2
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 973144,
+    "won": 374,
+    "acres": 1988.2142857142858,
+    "among": 16,
+    "lords": 15,
+    "amount": 180929,
+    "standing": 14,
+    "marched": {
+     "of": 1805067,
+     "among": 403,
+     "amount": 8708,
+     "attacks": 56
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 128990,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 22251,
+    "standing": 4,
+    "marched": {
+     "of": 390555,
+     "among": 77,
+     "amount": 439,
+     "attacks": 1
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 421113,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 17,
+    "lords": 17,
+    "amount": 69584,
+    "standing": 15,
+    "marched": {
+     "of": 848730,
+     "among": 322,
+     "amount": 1797,
+     "attacks": 6
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195736,
+    "won": 127,
+    "acres": 1338.6666666666667,
+    "among": 12,
+    "lords": 9,
+    "amount": 13423,
+    "standing": 6,
+    "marched": {
+     "of": 434637,
+     "among": 163,
+     "amount": 0,
+     "attacks": 0
+    },
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 120323,
+    "won": 111,
+    "acres": 805.6666666666666,
+    "among": 6,
+    "lords": 4,
+    "amount": 6137,
+    "standing": 3,
+    "marched": {
+     "of": 362165,
+     "among": 136,
+     "amount": 500,
+     "attacks": 1
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "unit-voleurs",
+  "group": "unit",
+  "kind": "voleurs",
+  "name": "Voleurs",
+  "lords": 150,
+  "standing": 124,
+  "amount": 784741,
+  "share": 0.18739725569421958,
+  "acres": 1203.024193548387,
+  "won": 2745,
+  "race": {
+   "id": 9,
+   "ref": "humain",
+   "name": "Humain"
+  },
+  "marched": {
+   "of": 8931164,
+   "among": 3047,
+   "amount": 254353,
+   "attacks": 390
+  },
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 421113,
+    "won": 283,
+    "acres": 1103.9333333333334,
+    "among": 17,
+    "lords": 16,
+    "amount": 108255,
+    "standing": 15,
+    "marched": {
+     "of": 848730,
+     "among": 322,
+     "amount": 19935,
+     "attacks": 25
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 59704,
+    "won": 62,
+    "acres": 1172,
+    "among": 3,
+    "lords": 3,
+    "amount": 14556,
+    "standing": 2,
+    "marched": {
+     "of": 172729,
+     "among": 79,
+     "amount": 6763,
+     "attacks": 27
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195736,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 12,
+    "lords": 11,
+    "amount": 42473,
+    "standing": 8,
+    "marched": {
+     "of": 434637,
+     "among": 163,
+     "amount": 5344,
+     "attacks": 8
+    },
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 973144,
+    "won": 374,
+    "acres": 2120.923076923077,
+    "among": 16,
+    "lords": 15,
+    "amount": 208008,
+    "standing": 13,
+    "marched": {
+     "of": 1805067,
+     "among": 403,
+     "amount": 76271,
+     "attacks": 73
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 81591,
+    "won": 101,
+    "acres": 935.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 17003,
+    "standing": 4,
+    "marched": {
+     "of": 278291,
+     "among": 107,
+     "amount": 58280,
+     "attacks": 92
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 470735,
+    "won": 263,
+    "acres": 1041.45,
+    "among": 25,
+    "lords": 21,
+    "amount": 97130,
+    "standing": 20,
+    "marched": {
+     "of": 743755,
+     "among": 290,
+     "amount": 4972,
+     "attacks": 11
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 144180,
+    "won": 153,
+    "acres": 887.875,
+    "among": 14,
+    "lords": 13,
+    "amount": 28807,
+    "standing": 8,
+    "marched": {
+     "of": 269237,
+     "among": 180,
+     "amount": 7592,
+     "attacks": 27
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 250137,
+    "won": 219,
+    "acres": 1171.625,
+    "among": 8,
+    "lords": 8,
+    "amount": 49072,
+    "standing": 8,
+    "marched": {
+     "of": 568439,
+     "among": 230,
+     "amount": 10243,
+     "attacks": 15
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 257851,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 7,
+    "lords": 7,
+    "amount": 47112,
+    "standing": 6,
+    "marched": {
+     "of": 631291,
+     "among": 166,
+     "amount": 7787,
+     "attacks": 11
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 341770,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 12,
+    "lords": 12,
+    "amount": 57001,
+    "standing": 10,
+    "marched": {
+     "of": 730889,
+     "among": 281,
+     "amount": 7557,
+     "attacks": 12
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 205642,
+    "won": 116,
+    "acres": 1108.5,
+    "among": 10,
+    "lords": 10,
+    "amount": 31328,
+    "standing": 6,
+    "marched": {
+     "of": 535245,
+     "among": 127,
+     "amount": 10080,
+     "attacks": 14
+    },
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 262299,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 4,
+    "lords": 4,
+    "amount": 39189,
+    "standing": 4,
+    "marched": {
+     "of": 280897,
+     "among": 106,
+     "amount": 1915,
+     "attacks": 3
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195856,
+    "won": 118,
+    "acres": 1147.142857142857,
+    "among": 11,
+    "lords": 10,
+    "amount": 23553,
+    "standing": 7,
+    "marched": {
+     "of": 343372,
+     "among": 141,
+     "amount": 12361,
+     "attacks": 51
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 120323,
+    "won": 131,
+    "acres": 731.75,
+    "among": 6,
+    "lords": 5,
+    "amount": 10964,
+    "standing": 4,
+    "marched": {
+     "of": 362165,
+     "among": 136,
+     "amount": 176,
+     "attacks": 1
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 128990,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 8619,
+    "standing": 4,
+    "marched": {
+     "of": 390555,
+     "among": 77,
+     "amount": 25046,
+     "attacks": 19
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 78509,
+    "won": 218,
+    "acres": 916,
+    "among": 7,
+    "lords": 7,
+    "amount": 1671,
+    "standing": 5,
+    "marched": {
+     "of": 535865,
+     "among": 239,
+     "amount": 31,
+     "attacks": 1
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "unit-archers",
+  "group": "unit",
+  "kind": "archers",
+  "name": "Archers",
+  "lords": 102,
+  "standing": 86,
+  "amount": 385239,
+  "share": 0.09199561560614962,
+  "acres": 1357.3720930232557,
+  "won": 2089,
+  "race": {
+   "id": 14,
+   "ref": "elfe-des-bois",
+   "name": "Elfe des bois"
+  },
+  "marched": {
+   "of": 8931164,
+   "among": 3047,
+   "amount": 1050346,
+   "attacks": 614
+  },
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 195736,
+    "won": 143,
+    "acres": 1166.375,
+    "among": 12,
+    "lords": 12,
+    "amount": 91471,
+    "standing": 8,
+    "marched": {
+     "of": 434637,
+     "among": 163,
+     "amount": 407537,
+     "attacks": 163
+    },
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 144180,
+    "won": 153,
+    "acres": 887.875,
+    "among": 14,
+    "lords": 12,
+    "amount": 51517,
+    "standing": 8,
+    "marched": {
+     "of": 269237,
+     "among": 180,
+     "amount": 168012,
+     "attacks": 174
+    },
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 59704,
+    "won": 62,
+    "acres": 1172,
+    "among": 3,
+    "lords": 3,
+    "amount": 20307,
+    "standing": 2,
+    "marched": {
+     "of": 172729,
+     "among": 79,
+     "amount": 12331,
+     "attacks": 19
+    },
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 205642,
+    "won": 116,
+    "acres": 1250.4,
+    "among": 10,
+    "lords": 9,
+    "amount": 69482,
+    "standing": 5,
+    "marched": {
+     "of": 535245,
+     "among": 127,
+     "amount": 386003,
+     "attacks": 81
+    },
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 262299,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 4,
+    "lords": 4,
+    "amount": 55930,
+    "standing": 4,
+    "marched": {
+     "of": 280897,
+     "among": 106,
+     "amount": 2735,
+     "attacks": 11
+    },
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 421113,
+    "won": 243,
+    "acres": 1276.4,
+    "among": 17,
+    "lords": 11,
+    "amount": 35386,
+    "standing": 10,
+    "marched": {
+     "of": 848730,
+     "among": 322,
+     "amount": 38663,
+     "attacks": 41
+    },
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 78509,
+    "won": 91,
+    "acres": 983,
+    "among": 7,
+    "lords": 3,
+    "amount": 5257,
+    "standing": 2,
+    "marched": {
+     "of": 535865,
+     "among": 239,
+     "amount": 1651,
+     "attacks": 5
+    },
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 470735,
+    "won": 163,
+    "acres": 1174.1818181818182,
+    "among": 25,
+    "lords": 11,
+    "amount": 16868,
+    "standing": 11,
+    "marched": {
+     "of": 743755,
+     "among": 290,
+     "amount": 1550,
+     "attacks": 5
+    },
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 973144,
+    "won": 367,
+    "acres": 2400.909090909091,
+    "among": 16,
+    "lords": 11,
+    "amount": 28491,
+    "standing": 11,
+    "marched": {
+     "of": 1805067,
+     "among": 403,
+     "amount": 30266,
+     "attacks": 70
+    },
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 128990,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 4,
+    "lords": 3,
+    "amount": 2181,
+    "standing": 3,
+    "marched": {
+     "of": 390555,
+     "among": 77,
+     "amount": 0,
+     "attacks": 0
+    },
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 195856,
+    "won": 118,
+    "acres": 1147.142857142857,
+    "among": 11,
+    "lords": 7,
+    "amount": 2956,
+    "standing": 7,
+    "marched": {
+     "of": 343372,
+     "among": 141,
+     "amount": 588,
+     "attacks": 4
+    },
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 81591,
+    "won": 46,
+    "acres": 1223,
+    "among": 4,
+    "lords": 1,
+    "amount": 600,
+    "standing": 1,
+    "marched": {
+     "of": 278291,
+     "among": 107,
+     "amount": 0,
+     "attacks": 0
+    },
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 341770,
+    "won": 215,
+    "acres": 1134.5,
+    "among": 12,
+    "lords": 9,
+    "amount": 2216,
+    "standing": 8,
+    "marched": {
+     "of": 730889,
+     "among": 281,
+     "amount": 727,
+     "attacks": 17
+    },
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 257851,
+    "won": 79,
+    "acres": 1210.3333333333333,
+    "among": 7,
+    "lords": 3,
+    "amount": 1635,
+    "standing": 3,
+    "marched": {
+     "of": 631291,
+     "among": 166,
+     "amount": 214,
+     "attacks": 3
+    },
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 250137,
+    "won": 73,
+    "acres": 1527.5,
+    "among": 8,
+    "lords": 2,
+    "amount": 931,
+    "standing": 2,
+    "marched": {
+     "of": 568439,
+     "among": 230,
+     "amount": 69,
+     "attacks": 21
+    },
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 120323,
+    "won": 56,
+    "acres": 1041,
+    "among": 6,
+    "lords": 1,
+    "amount": 11,
+    "standing": 1,
+    "marched": {
+     "of": 362165,
+     "among": 136,
+     "amount": 0,
+     "attacks": 0
+    },
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "building-chateau",
+  "group": "building",
+  "kind": "chateau",
+  "name": "Châteaux",
+  "lords": 114,
+  "standing": 108,
+  "amount": 185748,
+  "share": 0.0012709761302365028,
+  "acres": 1326.0092592592594,
+  "won": 2675,
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 24076710,
+    "won": 374,
+    "acres": 2120.923076923077,
+    "among": 20,
+    "lords": 14,
+    "amount": 37563,
+    "standing": 13,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3355736,
+    "won": 66,
+    "acres": 1290.75,
+    "among": 4,
+    "lords": 4,
+    "amount": 4829,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6806357,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 6,
+    "lords": 4,
+    "amount": 9572,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3578898,
+    "won": 101,
+    "acres": 935.75,
+    "among": 5,
+    "lords": 4,
+    "amount": 4704,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3460461,
+    "won": 62,
+    "acres": 1172,
+    "among": 5,
+    "lords": 3,
+    "amount": 4518,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9911112,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 10,
+    "lords": 6,
+    "amount": 12848,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16049337,
+    "won": 283,
+    "acres": 1161.9285714285713,
+    "among": 25,
+    "lords": 14,
+    "amount": 20264,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8330728,
+    "won": 198,
+    "acres": 1404.5,
+    "among": 8,
+    "lords": 6,
+    "amount": 10357,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7097347,
+    "won": 115,
+    "acres": 1848,
+    "among": 17,
+    "lords": 4,
+    "amount": 8725,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9683404,
+    "won": 241,
+    "acres": 1075.6666666666667,
+    "among": 14,
+    "lords": 10,
+    "amount": 11820,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 21208274,
+    "won": 260,
+    "acres": 1154.7058823529412,
+    "among": 36,
+    "lords": 17,
+    "amount": 25659,
+    "standing": 17,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 9162942,
+    "won": 143,
+    "acres": 1277.5714285714287,
+    "among": 17,
+    "lords": 7,
+    "amount": 10894,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7313160,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 17,
+    "lords": 6,
+    "amount": 8136,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 4782309,
+    "won": 180,
+    "acres": 1242,
+    "among": 13,
+    "lords": 3,
+    "amount": 4819,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 3305631,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 12,
+    "lords": 3,
+    "amount": 3316,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8023533,
+    "won": 153,
+    "acres": 977.7142857142857,
+    "among": 22,
+    "lords": 9,
+    "amount": 7724,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-tactique",
+  "group": "science",
+  "kind": "tactique",
+  "name": "Tactique",
+  "lords": 105,
+  "standing": 101,
+  "amount": 956,
+  "share": 3.354385964912281,
+  "acres": 1377.2277227722773,
+  "won": 2617,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 56,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 23,
+    "won": 371,
+    "acres": 2248.9166666666665,
+    "among": 23,
+    "lords": 13,
+    "amount": 181,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 11,
+    "lords": 6,
+    "amount": 68,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 198,
+    "acres": 1404.5,
+    "among": 10,
+    "lords": 6,
+    "amount": 52,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 264,
+    "acres": 1258.5833333333333,
+    "among": 31,
+    "lords": 12,
+    "amount": 130,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 101,
+    "acres": 935.75,
+    "among": 6,
+    "lords": 4,
+    "amount": 25,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 7,
+    "lords": 3,
+    "amount": 28,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 255,
+    "acres": 1194.9375,
+    "among": 38,
+    "lords": 16,
+    "amount": 137,
+    "standing": 16,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 4,
+    "amount": 43,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 22,
+    "lords": 6,
+    "amount": 49,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 153,
+    "acres": 977.7142857142857,
+    "among": 28,
+    "lords": 8,
+    "amount": 55,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 62,
+    "acres": 1172,
+    "among": 8,
+    "lords": 2,
+    "amount": 15,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 241,
+    "acres": 1075.6666666666667,
+    "among": 22,
+    "lords": 10,
+    "amount": 41,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 90,
+    "acres": 1385.8,
+    "among": 20,
+    "lords": 5,
+    "amount": 32,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 16,
+    "lords": 3,
+    "amount": 23,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 17,
+    "won": 180,
+    "acres": 1242,
+    "among": 17,
+    "lords": 3,
+    "amount": 21,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-commerce",
+  "group": "science",
+  "kind": "commerce",
+  "name": "Commerce",
+  "lords": 105,
+  "standing": 102,
+  "amount": 882,
+  "share": 3.094736842105263,
+  "acres": 1369.3823529411766,
+  "won": 2602,
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 23,
+    "won": 374,
+    "acres": 2120.923076923077,
+    "among": 23,
+    "lords": 14,
+    "amount": 184,
+    "standing": 13,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 50,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 198,
+    "acres": 1404.5,
+    "among": 10,
+    "lords": 6,
+    "amount": 58,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 11,
+    "lords": 6,
+    "amount": 61,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 277,
+    "acres": 1207.6153846153845,
+    "among": 31,
+    "lords": 13,
+    "amount": 113,
+    "standing": 13,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 101,
+    "acres": 935.75,
+    "among": 6,
+    "lords": 4,
+    "amount": 21,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 255,
+    "acres": 1194.9375,
+    "among": 38,
+    "lords": 16,
+    "amount": 130,
+    "standing": 16,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 7,
+    "lords": 3,
+    "amount": 21,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 3,
+    "amount": 44,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 22,
+    "lords": 6,
+    "amount": 46,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 62,
+    "acres": 1172,
+    "among": 8,
+    "lords": 2,
+    "amount": 14,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 20,
+    "lords": 6,
+    "amount": 35,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 241,
+    "acres": 1075.6666666666667,
+    "among": 22,
+    "lords": 10,
+    "amount": 36,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 16,
+    "lords": 3,
+    "amount": 23,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 127,
+    "acres": 1062.8333333333333,
+    "among": 28,
+    "lords": 7,
+    "amount": 36,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 17,
+    "won": 148,
+    "acres": 1390.5,
+    "among": 17,
+    "lords": 2,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-logistique",
+  "group": "science",
+  "kind": "logistique",
+  "name": "Logistique",
+  "lords": 99,
+  "standing": 98,
+  "amount": 793,
+  "share": 2.7824561403508774,
+  "acres": 1396.8979591836735,
+  "won": 2585,
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 23,
+    "won": 371,
+    "acres": 2248.9166666666665,
+    "among": 23,
+    "lords": 12,
+    "amount": 173,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 51,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 11,
+    "lords": 6,
+    "amount": 47,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 254,
+    "acres": 1308.909090909091,
+    "among": 31,
+    "lords": 11,
+    "amount": 119,
+    "standing": 11,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 198,
+    "acres": 1404.5,
+    "among": 10,
+    "lords": 6,
+    "amount": 34,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 255,
+    "acres": 1194.9375,
+    "among": 38,
+    "lords": 16,
+    "amount": 126,
+    "standing": 16,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 91,
+    "acres": 1009,
+    "among": 6,
+    "lords": 3,
+    "amount": 16,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 7,
+    "lords": 3,
+    "amount": 15,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 22,
+    "lords": 6,
+    "amount": 45,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 153,
+    "acres": 977.7142857142857,
+    "among": 28,
+    "lords": 7,
+    "amount": 46,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 234,
+    "acres": 1129.375,
+    "among": 22,
+    "lords": 9,
+    "amount": 30,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 20,
+    "lords": 6,
+    "amount": 27,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 3,
+    "amount": 24,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 62,
+    "acres": 1172,
+    "among": 8,
+    "lords": 2,
+    "amount": 9,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 16,
+    "lords": 3,
+    "amount": 18,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 17,
+    "won": 148,
+    "acres": 1390.5,
+    "among": 17,
+    "lords": 2,
+    "amount": 13,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-agriculture",
+  "group": "science",
+  "kind": "agriculture",
+  "name": "Agriculture",
+  "lords": 93,
+  "standing": 91,
+  "amount": 574,
+  "share": 2.0140350877192983,
+  "acres": 1430.098901098901,
+  "won": 2304,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 45,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 23,
+    "won": 360,
+    "acres": 2217.3333333333335,
+    "among": 23,
+    "lords": 13,
+    "amount": 105,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 11,
+    "lords": 6,
+    "amount": 40,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 256,
+    "acres": 1311.4545454545455,
+    "among": 31,
+    "lords": 11,
+    "amount": 96,
+    "standing": 11,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 198,
+    "acres": 1404.5,
+    "among": 10,
+    "lords": 6,
+    "amount": 30,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 101,
+    "acres": 935.75,
+    "among": 6,
+    "lords": 4,
+    "amount": 18,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 245,
+    "acres": 1227.7333333333333,
+    "among": 38,
+    "lords": 15,
+    "amount": 89,
+    "standing": 15,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 22,
+    "lords": 6,
+    "amount": 41,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 66,
+    "acres": 1546.3333333333333,
+    "among": 7,
+    "lords": 3,
+    "amount": 13,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 127,
+    "acres": 1062.8333333333333,
+    "among": 28,
+    "lords": 7,
+    "amount": 28,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 3,
+    "amount": 19,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 20,
+    "lords": 6,
+    "amount": 19,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 181,
+    "acres": 1250.8333333333333,
+    "among": 22,
+    "lords": 6,
+    "amount": 16,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 37,
+    "acres": 1213,
+    "among": 8,
+    "lords": 1,
+    "amount": 5,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 111,
+    "acres": 1106,
+    "among": 16,
+    "lords": 2,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-demographie",
+  "group": "science",
+  "kind": "demographie",
+  "name": "Démographie",
+  "lords": 96,
+  "standing": 93,
+  "amount": 505,
+  "share": 1.7719298245614035,
+  "acres": 1422.0537634408602,
+  "won": 2464,
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 23,
+    "won": 353,
+    "acres": 2544.6,
+    "among": 23,
+    "lords": 11,
+    "amount": 120,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 34,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 101,
+    "acres": 935.75,
+    "among": 6,
+    "lords": 4,
+    "amount": 17,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 117,
+    "acres": 1278.2,
+    "among": 11,
+    "lords": 5,
+    "amount": 28,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 264,
+    "acres": 1258.5833333333333,
+    "among": 31,
+    "lords": 12,
+    "amount": 73,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 198,
+    "acres": 1404.5,
+    "among": 10,
+    "lords": 6,
+    "amount": 23,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 50,
+    "acres": 1957.5,
+    "among": 7,
+    "lords": 2,
+    "amount": 13,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 255,
+    "acres": 1194.9375,
+    "among": 38,
+    "lords": 16,
+    "amount": 65,
+    "standing": 16,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 3,
+    "amount": 22,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 20,
+    "lords": 6,
+    "amount": 22,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 22,
+    "lords": 6,
+    "amount": 24,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 153,
+    "acres": 977.7142857142857,
+    "among": 28,
+    "lords": 8,
+    "amount": 27,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 111,
+    "acres": 1106,
+    "among": 16,
+    "lords": 2,
+    "amount": 14,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 62,
+    "acres": 1172,
+    "among": 8,
+    "lords": 2,
+    "amount": 5,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 183,
+    "acres": 1211,
+    "among": 22,
+    "lords": 7,
+    "amount": 11,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 17,
+    "won": 148,
+    "acres": 1390.5,
+    "among": 17,
+    "lords": 2,
+    "amount": 7,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-mysticisme",
+  "group": "science",
+  "kind": "mysticisme",
+  "name": "Mysticisme",
+  "lords": 65,
+  "standing": 64,
+  "amount": 496,
+  "share": 1.7403508771929825,
+  "acres": 1586.21875,
+  "won": 1809,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 40,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 23,
+    "won": 305,
+    "acres": 2517.8888888888887,
+    "among": 23,
+    "lords": 9,
+    "amount": 101,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 205,
+    "acres": 1370.111111111111,
+    "among": 31,
+    "lords": 9,
+    "amount": 104,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 102,
+    "acres": 1412.25,
+    "among": 11,
+    "lords": 4,
+    "amount": 30,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 91,
+    "acres": 1009,
+    "among": 6,
+    "lords": 3,
+    "amount": 15,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 50,
+    "acres": 1957.5,
+    "among": 7,
+    "lords": 2,
+    "amount": 17,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 146,
+    "acres": 1441.75,
+    "among": 10,
+    "lords": 4,
+    "amount": 19,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 62,
+    "acres": 1172,
+    "among": 8,
+    "lords": 2,
+    "amount": 14,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 166,
+    "acres": 1522.111111111111,
+    "among": 38,
+    "lords": 9,
+    "amount": 66,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 3,
+    "amount": 22,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 139,
+    "acres": 1404.3333333333333,
+    "among": 22,
+    "lords": 6,
+    "amount": 22,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 110,
+    "acres": 1081,
+    "among": 28,
+    "lords": 6,
+    "amount": 26,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 111,
+    "acres": 1106,
+    "among": 16,
+    "lords": 2,
+    "amount": 11,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 17,
+    "won": 80,
+    "acres": 1520,
+    "among": 17,
+    "lords": 1,
+    "amount": 7,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 29,
+    "acres": 2065,
+    "among": 20,
+    "lords": 1,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-ebenisterie",
+  "group": "science",
+  "kind": "ebenisterie",
+  "name": "Ébénisterie",
+  "lords": 79,
+  "standing": 77,
+  "amount": 421,
+  "share": 1.4771929824561403,
+  "acres": 1546.8701298701299,
+  "won": 2124,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 40,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 23,
+    "won": 360,
+    "acres": 2217.3333333333335,
+    "among": 23,
+    "lords": 13,
+    "amount": 80,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 153,
+    "acres": 1318.8333333333333,
+    "among": 11,
+    "lords": 6,
+    "amount": 33,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 101,
+    "acres": 935.75,
+    "among": 6,
+    "lords": 4,
+    "amount": 17,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 185,
+    "acres": 1499.6,
+    "among": 10,
+    "lords": 5,
+    "amount": 22,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 202,
+    "acres": 1331.75,
+    "among": 38,
+    "lords": 12,
+    "amount": 67,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 50,
+    "acres": 1957.5,
+    "among": 7,
+    "lords": 2,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 178,
+    "acres": 1745.6666666666667,
+    "among": 31,
+    "lords": 6,
+    "amount": 43,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 92,
+    "acres": 1586.75,
+    "among": 22,
+    "lords": 4,
+    "amount": 27,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 110,
+    "acres": 1081,
+    "among": 28,
+    "lords": 6,
+    "amount": 21,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 117,
+    "acres": 1289.5,
+    "among": 20,
+    "lords": 6,
+    "amount": 15,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 3,
+    "amount": 13,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 37,
+    "acres": 1213,
+    "among": 8,
+    "lords": 1,
+    "amount": 5,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 111,
+    "acres": 1106,
+    "among": 16,
+    "lords": 2,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 135,
+    "acres": 1511.5,
+    "among": 22,
+    "lords": 4,
+    "amount": 13,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 17,
+    "won": 80,
+    "acres": 1520,
+    "among": 17,
+    "lords": 1,
+    "amount": 5,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-furtivite",
+  "group": "science",
+  "kind": "furtivite",
+  "name": "Furtivité",
+  "lords": 69,
+  "standing": 68,
+  "amount": 390,
+  "share": 1.368421052631579,
+  "acres": 1580.2794117647059,
+  "won": 1878,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 39,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 23,
+    "won": 305,
+    "acres": 2517.8888888888887,
+    "among": 23,
+    "lords": 9,
+    "amount": 59,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 91,
+    "acres": 1009,
+    "among": 6,
+    "lords": 3,
+    "amount": 15,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 117,
+    "acres": 1278.2,
+    "among": 11,
+    "lords": 5,
+    "amount": 25,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 146,
+    "acres": 1441.75,
+    "among": 10,
+    "lords": 4,
+    "amount": 22,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 178,
+    "acres": 1745.6666666666667,
+    "among": 31,
+    "lords": 6,
+    "amount": 55,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 219,
+    "acres": 1337.5384615384614,
+    "among": 38,
+    "lords": 13,
+    "amount": 60,
+    "standing": 13,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 50,
+    "acres": 1957.5,
+    "among": 7,
+    "lords": 2,
+    "amount": 9,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 62,
+    "acres": 1172,
+    "among": 8,
+    "lords": 2,
+    "amount": 9,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 19,
+    "won": 115,
+    "acres": 1848,
+    "among": 19,
+    "lords": 3,
+    "amount": 21,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 104,
+    "acres": 1595.5,
+    "among": 22,
+    "lords": 4,
+    "amount": 21,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 110,
+    "acres": 1081,
+    "among": 28,
+    "lords": 6,
+    "amount": 24,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 111,
+    "acres": 1106,
+    "among": 16,
+    "lords": 2,
+    "amount": 11,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 20,
+    "won": 66,
+    "acres": 1374.6666666666667,
+    "among": 20,
+    "lords": 3,
+    "amount": 11,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 106,
+    "acres": 1624,
+    "among": 22,
+    "lords": 3,
+    "amount": 9,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-ingenierie",
+  "group": "science",
+  "kind": "ingenierie",
+  "name": "Ingénierie",
+  "lords": 49,
+  "standing": 49,
+  "amount": 269,
+  "share": 0.9438596491228071,
+  "acres": 1538.8979591836735,
+  "won": 1173,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 41,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 117,
+    "acres": 1278.2,
+    "among": 11,
+    "lords": 5,
+    "amount": 29,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 23,
+    "won": 182,
+    "acres": 2645.5714285714284,
+    "among": 23,
+    "lords": 7,
+    "amount": 52,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 246,
+    "acres": 1372.1,
+    "among": 31,
+    "lords": 10,
+    "amount": 66,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 6,
+    "won": 54,
+    "acres": 955.5,
+    "among": 6,
+    "lords": 2,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 181,
+    "acres": 1342,
+    "among": 38,
+    "lords": 11,
+    "amount": 37,
+    "standing": 11,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 50,
+    "acres": 1957.5,
+    "among": 7,
+    "lords": 2,
+    "amount": 6,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 111,
+    "acres": 1106,
+    "among": 16,
+    "lords": 2,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 56,
+    "acres": 1467.3333333333333,
+    "among": 22,
+    "lords": 3,
+    "amount": 11,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 37,
+    "acres": 1213,
+    "among": 8,
+    "lords": 1,
+    "amount": 3,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 39,
+    "acres": 813,
+    "among": 22,
+    "lords": 1,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 2,
+    "acres": 594,
+    "among": 28,
+    "lords": 1,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "science-balistique",
+  "group": "science",
+  "kind": "balistique",
+  "name": "Balistique",
+  "lords": 47,
+  "standing": 47,
+  "amount": 255,
+  "share": 0.8947368421052632,
+  "acres": 1652.0851063829787,
+  "won": 1350,
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "marched": null,
+  "amongStanding": 0,
+  "races": [
+   {
+    "of": 7,
+    "won": 98,
+    "acres": 1738.25,
+    "among": 7,
+    "lords": 4,
+    "amount": 39,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 23,
+    "won": 201,
+    "acres": 2856.5714285714284,
+    "among": 23,
+    "lords": 7,
+    "amount": 53,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 31,
+    "won": 235,
+    "acres": 1513.125,
+    "among": 31,
+    "lords": 8,
+    "amount": 64,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 11,
+    "won": 117,
+    "acres": 1278.2,
+    "among": 11,
+    "lords": 5,
+    "amount": 19,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 38,
+    "won": 158,
+    "acres": 1376.2222222222222,
+    "among": 38,
+    "lords": 9,
+    "amount": 37,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 7,
+    "won": 37,
+    "acres": 2659,
+    "among": 7,
+    "lords": 1,
+    "amount": 5,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 10,
+    "won": 112,
+    "acres": 1481,
+    "among": 10,
+    "lords": 3,
+    "amount": 7,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 16,
+    "won": 111,
+    "acres": 1106,
+    "among": 16,
+    "lords": 2,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 28,
+    "won": 81,
+    "acres": 1112.3333333333333,
+    "among": 28,
+    "lords": 3,
+    "amount": 9,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 44,
+    "acres": 1810,
+    "among": 22,
+    "lords": 2,
+    "amount": 7,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 8,
+    "won": 37,
+    "acres": 1213,
+    "among": 8,
+    "lords": 1,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 22,
+    "won": 39,
+    "acres": 813,
+    "among": 22,
+    "lords": 1,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 0
+   },
+   {
+    "of": 17,
+    "won": 80,
+    "acres": 1520,
+    "among": 17,
+    "lords": 1,
+    "amount": 1,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 0
+   }
+  ]
+ },
+ {
+  "key": "guild-espionnage",
+  "group": "guild",
+  "kind": "espionnage",
+  "name": "Espionnage",
+  "lords": 131,
+  "standing": 73,
+  "amount": 131,
+  "share": 0.5481171548117155,
+  "acres": 1111.7945205479452,
+  "won": 1573,
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  },
+  "marched": null,
+  "amongStanding": 128,
+  "races": [
+   {
+    "of": 20,
+    "won": 118,
+    "acres": 1039.75,
+    "among": 20,
+    "lords": 20,
+    "amount": 20,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": true,
+    "amongStanding": 8
+   },
+   {
+    "of": 6,
+    "won": 101,
+    "acres": 935.75,
+    "among": 6,
+    "lords": 6,
+    "amount": 6,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": true,
+    "amongStanding": 4
+   },
+   {
+    "of": 14,
+    "won": 218,
+    "acres": 807.3333333333334,
+    "among": 14,
+    "lords": 13,
+    "amount": 13,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 24,
+    "won": 242,
+    "acres": 1130.6666666666667,
+    "among": 24,
+    "lords": 17,
+    "amount": 17,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 15
+   },
+   {
+    "of": 12,
+    "won": 131,
+    "acres": 731.75,
+    "among": 12,
+    "lords": 7,
+    "amount": 7,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 36,
+    "won": 176,
+    "acres": 1133.5833333333333,
+    "among": 36,
+    "lords": 20,
+    "amount": 20,
+    "standing": 12,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 21
+   },
+   {
+    "of": 6,
+    "won": 13,
+    "acres": 890,
+    "among": 6,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 14,
+    "won": 43,
+    "acres": 1208,
+    "among": 14,
+    "lords": 7,
+    "amount": 7,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 7,
+    "won": 37,
+    "acres": 1213,
+    "among": 7,
+    "lords": 3,
+    "amount": 3,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 2
+   },
+   {
+    "of": 17,
+    "won": 108,
+    "acres": 1274.3333333333333,
+    "among": 17,
+    "lords": 7,
+    "amount": 7,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 7
+   },
+   {
+    "of": 25,
+    "won": 40,
+    "acres": 1122,
+    "among": 25,
+    "lords": 10,
+    "amount": 10,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 9
+   },
+   {
+    "of": 5,
+    "won": 20,
+    "acres": 1396,
+    "among": 5,
+    "lords": 2,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 8,
+    "won": 72,
+    "acres": 1204.6666666666667,
+    "among": 8,
+    "lords": 3,
+    "amount": 3,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 20,
+    "won": 117,
+    "acres": 1117.8,
+    "among": 20,
+    "lords": 6,
+    "amount": 6,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 14
+   },
+   {
+    "of": 10,
+    "won": 88,
+    "acres": 1779.6666666666667,
+    "among": 10,
+    "lords": 3,
+    "amount": 3,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 15,
+    "won": 49,
+    "acres": 1460.5,
+    "among": 15,
+    "lords": 4,
+    "amount": 4,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 10
+   }
+  ]
+ },
+ {
+  "key": "guild-vol",
+  "group": "guild",
+  "kind": "vol",
+  "name": "Voleur",
+  "lords": 114,
+  "standing": 59,
+  "amount": 114,
+  "share": 0.4769874476987448,
+  "acres": 1230.050847457627,
+  "won": 1273,
+  "race": {
+   "id": 12,
+   "ref": "orc",
+   "name": "Orc"
+  },
+  "marched": null,
+  "amongStanding": 128,
+  "races": [
+   {
+    "of": 6,
+    "won": 101,
+    "acres": 935.75,
+    "among": 6,
+    "lords": 6,
+    "amount": 6,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": true,
+    "amongStanding": 4
+   },
+   {
+    "of": 15,
+    "won": 198,
+    "acres": 897.875,
+    "among": 15,
+    "lords": 11,
+    "amount": 11,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": false,
+    "amongStanding": 10
+   },
+   {
+    "of": 20,
+    "won": 257,
+    "acres": 2471.777777777778,
+    "among": 20,
+    "lords": 14,
+    "amount": 14,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 14
+   },
+   {
+    "of": 10,
+    "won": 65,
+    "acres": 858,
+    "among": 10,
+    "lords": 7,
+    "amount": 7,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 8,
+    "won": 147,
+    "acres": 1151.8,
+    "among": 8,
+    "lords": 5,
+    "amount": 5,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 25,
+    "won": 113,
+    "acres": 729.8571428571429,
+    "among": 25,
+    "lords": 15,
+    "amount": 15,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 9
+   },
+   {
+    "of": 5,
+    "won": 78,
+    "acres": 1852.3333333333333,
+    "among": 5,
+    "lords": 3,
+    "amount": 3,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 17,
+    "won": 35,
+    "acres": 1297,
+    "among": 17,
+    "lords": 10,
+    "amount": 10,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 7
+   },
+   {
+    "of": 7,
+    "won": 25,
+    "acres": 1131,
+    "among": 7,
+    "lords": 4,
+    "amount": 4,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 2
+   },
+   {
+    "of": 6,
+    "won": 53,
+    "acres": 1691.5,
+    "among": 6,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 14,
+    "won": 73,
+    "acres": 1021.5,
+    "among": 14,
+    "lords": 7,
+    "amount": 7,
+    "standing": 4,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 36,
+    "won": 87,
+    "acres": 834.8888888888889,
+    "among": 36,
+    "lords": 16,
+    "amount": 16,
+    "standing": 9,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 21
+   },
+   {
+    "of": 12,
+    "won": 0,
+    "acres": null,
+    "among": 12,
+    "lords": 5,
+    "amount": 5,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 24,
+    "won": 41,
+    "acres": 997,
+    "among": 24,
+    "lords": 7,
+    "amount": 7,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 15
+   },
+   {
+    "of": 14,
+    "won": 0,
+    "acres": null,
+    "among": 14,
+    "lords": 1,
+    "amount": 1,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 6
+   }
+  ]
+ },
+ {
+  "key": "circle-terre",
+  "group": "circle",
+  "kind": "terre",
+  "name": "Terre",
+  "lords": 72,
+  "standing": 42,
+  "amount": 72,
+  "share": 0.2845849802371542,
+  "acres": 1340.904761904762,
+  "won": 774,
+  "race": {
+   "id": 11,
+   "ref": "nain",
+   "name": "Nain"
+  },
+  "marched": null,
+  "amongStanding": 129,
+  "races": [
+   {
+    "of": 37,
+    "won": 210,
+    "acres": 1112.5,
+    "among": 37,
+    "lords": 23,
+    "amount": 23,
+    "standing": 14,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 21
+   },
+   {
+    "of": 5,
+    "won": 47,
+    "acres": 1756.5,
+    "among": 5,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 7,
+    "won": 37,
+    "acres": 1213,
+    "among": 7,
+    "lords": 4,
+    "amount": 4,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 2
+   },
+   {
+    "of": 15,
+    "won": 88,
+    "acres": 1403,
+    "among": 15,
+    "lords": 6,
+    "amount": 6,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 22,
+    "won": 159,
+    "acres": 3189.2,
+    "among": 22,
+    "lords": 8,
+    "amount": 8,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 14
+   },
+   {
+    "of": 9,
+    "won": 15,
+    "acres": 675.5,
+    "among": 9,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 6,
+    "won": 13,
+    "acres": 890,
+    "among": 6,
+    "lords": 2,
+    "amount": 2,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 27,
+    "won": 127,
+    "acres": 998.1428571428571,
+    "among": 27,
+    "lords": 9,
+    "amount": 9,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 15
+   },
+   {
+    "of": 10,
+    "won": 65,
+    "acres": 1660.5,
+    "among": 10,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 25,
+    "won": 0,
+    "acres": 254.5,
+    "among": 25,
+    "lords": 6,
+    "amount": 6,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 9
+   },
+   {
+    "of": 15,
+    "won": 0,
+    "acres": null,
+    "among": 15,
+    "lords": 2,
+    "amount": 2,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 20,
+    "won": 0,
+    "acres": 388,
+    "among": 20,
+    "lords": 2,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 18,
+    "won": 13,
+    "acres": 1526,
+    "among": 18,
+    "lords": 1,
+    "amount": 1,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 8
+   }
+  ]
+ },
+ {
+  "key": "circle-lumiere",
+  "group": "circle",
+  "kind": "lumiere",
+  "name": "Lumière",
+  "lords": 54,
+  "standing": 24,
+  "amount": 54,
+  "share": 0.2134387351778656,
+  "acres": 1200.0833333333333,
+  "won": 590,
+  "race": {
+   "id": 14,
+   "ref": "elfe-des-bois",
+   "name": "Elfe des bois"
+  },
+  "marched": null,
+  "amongStanding": 129,
+  "races": [
+   {
+    "of": 20,
+    "won": 143,
+    "acres": 1277.5714285714287,
+    "among": 20,
+    "lords": 16,
+    "amount": 16,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 25,
+    "won": 126,
+    "acres": 895,
+    "among": 25,
+    "lords": 16,
+    "amount": 16,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 9
+   },
+   {
+    "of": 5,
+    "won": 83,
+    "acres": 1169.5,
+    "among": 5,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 22,
+    "won": 180,
+    "acres": 1525.6666666666667,
+    "among": 22,
+    "lords": 7,
+    "amount": 7,
+    "standing": 6,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 14
+   },
+   {
+    "of": 27,
+    "won": 58,
+    "acres": 998.6666666666666,
+    "among": 27,
+    "lords": 8,
+    "amount": 8,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 15
+   },
+   {
+    "of": 18,
+    "won": 0,
+    "acres": null,
+    "among": 18,
+    "lords": 2,
+    "amount": 2,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 10,
+    "won": 0,
+    "acres": null,
+    "among": 10,
+    "lords": 1,
+    "amount": 1,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 37,
+    "won": 0,
+    "acres": null,
+    "among": 37,
+    "lords": 1,
+    "amount": 1,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 21
+   }
+  ]
+ },
+ {
+  "key": "circle-air",
+  "group": "circle",
+  "kind": "air",
+  "name": "Air",
+  "lords": 52,
+  "standing": 26,
+  "amount": 52,
+  "share": 0.20553359683794467,
+  "acres": 1010.1153846153846,
+  "won": 438,
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  },
+  "marched": null,
+  "amongStanding": 129,
+  "races": [
+   {
+    "of": 18,
+    "won": 118,
+    "acres": 1039.75,
+    "among": 18,
+    "lords": 18,
+    "amount": 18,
+    "standing": 8,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": true,
+    "amongStanding": 8
+   },
+   {
+    "of": 5,
+    "won": 18,
+    "acres": 702,
+    "among": 5,
+    "lords": 2,
+    "amount": 2,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 8,
+     "ref": "hobbit",
+     "name": "Hobbit"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 6,
+    "won": 53,
+    "acres": 1691.5,
+    "among": 6,
+    "lords": 2,
+    "amount": 2,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 16,
+    "won": 80,
+    "acres": 1520,
+    "among": 16,
+    "lords": 5,
+    "amount": 5,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 10,
+    "won": 27,
+    "acres": 909.5,
+    "among": 10,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 27,
+    "won": 76,
+    "acres": 1504,
+    "among": 27,
+    "lords": 7,
+    "amount": 7,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 15
+   },
+   {
+    "of": 37,
+    "won": 22,
+    "acres": 486.8,
+    "among": 37,
+    "lords": 7,
+    "amount": 7,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 21
+   },
+   {
+    "of": 22,
+    "won": 17,
+    "acres": 1194,
+    "among": 22,
+    "lords": 4,
+    "amount": 4,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 14
+   },
+   {
+    "of": 25,
+    "won": 27,
+    "acres": 1474,
+    "among": 25,
+    "lords": 2,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 9
+   },
+   {
+    "of": 15,
+    "won": 0,
+    "acres": 205,
+    "among": 15,
+    "lords": 1,
+    "amount": 1,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 15,
+    "won": 0,
+    "acres": null,
+    "among": 15,
+    "lords": 1,
+    "amount": 1,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 6
+   }
+  ]
+ },
+ {
+  "key": "circle-feu",
+  "group": "circle",
+  "kind": "feu",
+  "name": "Feu",
+  "lords": 38,
+  "standing": 14,
+  "amount": 38,
+  "share": 0.15019762845849802,
+  "acres": 838.7857142857143,
+  "won": 294,
+  "race": {
+   "id": 13,
+   "ref": "lycan",
+   "name": "Lycan"
+  },
+  "marched": null,
+  "amongStanding": 129,
+  "races": [
+   {
+    "of": 15,
+    "won": 131,
+    "acres": 907.3333333333334,
+    "among": 15,
+    "lords": 12,
+    "amount": 12,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 13,
+     "ref": "lycan",
+     "name": "Lycan"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 18,
+    "won": 105,
+    "acres": 970.2857142857143,
+    "among": 18,
+    "lords": 13,
+    "amount": 13,
+    "standing": 7,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 7,
+    "won": 25,
+    "acres": 1131,
+    "among": 7,
+    "lords": 3,
+    "amount": 3,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": false,
+    "amongStanding": 2
+   },
+   {
+    "of": 16,
+    "won": 0,
+    "acres": 264,
+    "among": 16,
+    "lords": 3,
+    "amount": 3,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 9,
+    "won": 19,
+    "acres": 524,
+    "among": 9,
+    "lords": 1,
+    "amount": 1,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 10,
+    "won": 14,
+    "acres": 310,
+    "among": 10,
+    "lords": 1,
+    "amount": 1,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 37,
+    "won": 0,
+    "acres": null,
+    "among": 37,
+    "lords": 3,
+    "amount": 3,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 21
+   },
+   {
+    "of": 15,
+    "won": 0,
+    "acres": null,
+    "among": 15,
+    "lords": 1,
+    "amount": 1,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 27,
+    "won": 0,
+    "acres": null,
+    "among": 27,
+    "lords": 1,
+    "amount": 1,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 15
+   }
+  ]
+ },
+ {
+  "key": "circle-eau",
+  "group": "circle",
+  "kind": "eau",
+  "name": "Eau",
+  "lords": 32,
+  "standing": 18,
+  "amount": 32,
+  "share": 0.12648221343873517,
+  "acres": 1290.4444444444443,
+  "won": 461,
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  },
+  "marched": null,
+  "amongStanding": 129,
+  "races": [
+   {
+    "of": 9,
+    "won": 185,
+    "acres": 1499.6,
+    "among": 9,
+    "lords": 5,
+    "amount": 5,
+    "standing": 5,
+    "marched": null,
+    "race": {
+     "id": 3,
+     "ref": "cyclope",
+     "name": "Cyclope"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 6,
+    "won": 0,
+    "acres": null,
+    "among": 6,
+    "lords": 2,
+    "amount": 2,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 6,
+     "ref": "gargouille",
+     "name": "Gargouille"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 15,
+    "won": 27,
+    "acres": 768,
+    "among": 15,
+    "lords": 5,
+    "amount": 5,
+    "standing": 3,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 16,
+    "won": 100,
+    "acres": 1103,
+    "among": 16,
+    "lords": 4,
+    "amount": 4,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 10,
+    "won": 47,
+    "acres": 2463,
+    "among": 10,
+    "lords": 2,
+    "amount": 2,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 2,
+     "ref": "centaure",
+     "name": "Centaure"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 5,
+    "won": 31,
+    "acres": 2044,
+    "among": 5,
+    "lords": 1,
+    "amount": 1,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 22,
+    "won": 18,
+    "acres": 770.5,
+    "among": 22,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 1,
+     "ref": "amazone",
+     "name": "Amazone"
+    },
+    "forced": false,
+    "amongStanding": 14
+   },
+   {
+    "of": 18,
+    "won": 0,
+    "acres": null,
+    "among": 18,
+    "lords": 2,
+    "amount": 2,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 7,
+     "ref": "genie",
+     "name": "Génie"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 20,
+    "won": 0,
+    "acres": null,
+    "among": 20,
+    "lords": 2,
+    "amount": 2,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 14,
+     "ref": "elfe-des-bois",
+     "name": "Elfe des bois"
+    },
+    "forced": false,
+    "amongStanding": 8
+   },
+   {
+    "of": 37,
+    "won": 31,
+    "acres": 1554,
+    "among": 37,
+    "lords": 3,
+    "amount": 3,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 11,
+     "ref": "nain",
+     "name": "Nain"
+    },
+    "forced": false,
+    "amongStanding": 21
+   },
+   {
+    "of": 27,
+    "won": 22,
+    "acres": 1032,
+    "among": 27,
+    "lords": 2,
+    "amount": 2,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 9,
+     "ref": "humain",
+     "name": "Humain"
+    },
+    "forced": false,
+    "amongStanding": 15
+   },
+   {
+    "of": 25,
+    "won": 0,
+    "acres": null,
+    "among": 25,
+    "lords": 1,
+    "amount": 1,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 4,
+     "ref": "elfe-noble",
+     "name": "Elfe Noble"
+    },
+    "forced": false,
+    "amongStanding": 9
+   }
+  ]
+ },
+ {
+  "key": "circle-noire",
+  "group": "circle",
+  "kind": "noire",
+  "name": "Noir",
+  "lords": 30,
+  "standing": 15,
+  "amount": 30,
+  "share": 0.11857707509881422,
+  "acres": 979.8666666666667,
+  "won": 367,
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  },
+  "marched": null,
+  "amongStanding": 129,
+  "races": [
+   {
+    "of": 7,
+    "won": 62,
+    "acres": 1172,
+    "among": 7,
+    "lords": 7,
+    "amount": 7,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 5,
+     "ref": "elfe-noir",
+     "name": "Elfe Noir"
+    },
+    "forced": true,
+    "amongStanding": 2
+   },
+   {
+    "of": 16,
+    "won": 247,
+    "acres": 1010.4,
+    "among": 16,
+    "lords": 16,
+    "amount": 16,
+    "standing": 10,
+    "marched": null,
+    "race": {
+     "id": 12,
+     "ref": "orc",
+     "name": "Orc"
+    },
+    "forced": true,
+    "amongStanding": 10
+   },
+   {
+    "of": 16,
+    "won": 38,
+    "acres": 427,
+    "among": 16,
+    "lords": 4,
+    "amount": 4,
+    "standing": 2,
+    "marched": null,
+    "race": {
+     "id": 10,
+     "ref": "mort-vivant",
+     "name": "Mort-vivant"
+    },
+    "forced": false,
+    "amongStanding": 6
+   },
+   {
+    "of": 5,
+    "won": 20,
+    "acres": 1396,
+    "among": 5,
+    "lords": 1,
+    "amount": 1,
+    "standing": 1,
+    "marched": null,
+    "race": {
+     "id": 16,
+     "ref": "gobelin",
+     "name": "Gobelin"
+    },
+    "forced": false,
+    "amongStanding": 4
+   },
+   {
+    "of": 15,
+    "won": 0,
+    "acres": null,
+    "among": 15,
+    "lords": 2,
+    "amount": 2,
+    "standing": 0,
+    "marched": null,
+    "race": {
+     "id": 15,
+     "ref": "malea",
+     "name": "Maléa"
+    },
+    "forced": false,
+    "amongStanding": 6
+   }
+  ]
+ }
+]

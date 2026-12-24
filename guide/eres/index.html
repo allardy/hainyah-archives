@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le guide, ère par ère — Archives HainyaH</title>
-<meta name="description" content="Le guide des joueurs de HainyaH tel qu'il était à la fin de chaque ère, de 2003 à 2016, avec ce qui a changé d'une ère à l'autre.">
+<meta name="description" content="Le guide des joueurs de HainyaH tel qu'il était à la fin de chaque ère, depuis 2003, avec ce qui a changé d'une ère à l'autre.">
 <link rel="icon" href="../../favicon.ico">
 <link rel="stylesheet" href="../../archive.css">
 <style>
@@ -68,7 +68,7 @@
   <div class="bar">
     <a href="../../index.html">Archives HainyaH</a><span class="sep">/</span>
     <a href="../Guide.htm">Le guide</a><span class="sep">/</span>
-    <span>Ère par ère, 2003–2016</span>
+    <span>Ère par ère, de 2003 à aujourd’hui</span>
     <label><input type="checkbox" id="show-gaps"> Montrer les ères sans guide</label>
   </div>
   <div class="timeline" id="timeline" role="tablist" aria-label="Ères"></div>
@@ -86,7 +86,7 @@
     <strong id="page-name"></strong>
     <span id="page-meta"></span>
     <button id="toggle" type="button" hidden></button>
-    <a id="original" target="_blank" rel="noopener">Ouvrir comme en ligne à l’époque</a>
+    <a id="original" target="_blank" rel="noopener"></a>
   </div>
 </header>
 <div class="frames">
@@ -167,7 +167,7 @@
     $('era-meta').textContent = era.aside
       ? `capturé le ${date(era.start)} · ${plural(era.pages.length, 'page')}`
       : `du ${date(era.start)} au ${date(era.end)} · ${plural(era.pages.length, 'page')}` +
-        (era === usable[0] ? '' : ` · ${changed.length} modifiée${changed.length > 1 ? 's' : ''} · ${fresh.length} nouvelle${fresh.length > 1 ? 's' : ''}`)
+        (era.revival || era === usable[0] ? '' : ` · ${changed.length} modifiée${changed.length > 1 ? 's' : ''} · ${fresh.length} nouvelle${fresh.length > 1 ? 's' : ''}`)
     const i = usable.indexOf(era)
     $('prev').disabled = era.aside || i === 0
     $('next').disabled = era.aside || usable[i + 1]?.aside !== false
@@ -183,7 +183,7 @@
         b.onclick = () => open(era.slug, p.file, p.status === 'changed')
         box.append(b)
       }
-    } else if (!era.aside && era !== usable[0]) {
+    } else if (!era.aside && !era.revival && era !== usable[0]) {
       box.append(Object.assign(document.createElement('span'), { className: 'what', textContent: 'Aucune page n’a changé pendant cette ère.' }))
     }
     $('pages').replaceChildren(...era.pages.map((p) => new Option(p.label, p.file)))
@@ -193,9 +193,11 @@
     const p = find(page)
     $('pages').value = page
     $('original').href = `${era.slug}/${era.frameset ?? page}`
+    $('original').textContent = era.revival ? 'Ouvrir la page seule' : 'Ouvrir comme en ligne à l’époque'
     $('page-name').textContent = p ? p.label : page
     const bits = []
-    if (p) {
+    if (era.revival) bits.push('telle qu’à la fin de l’ère')
+    else if (p) {
       bits.push(`capturée le ${date(p.captured)}`)
       if (!p.during && !era.aside) bits.push('copie antérieure à l’ère, la seule qui reste')
       if (!era.aside && era !== usable[0]) bits.push(p.status === 'new' ? 'nouvelle dans cette ère' : p.status === 'changed' ? `${plural(p.changed, 'mot')} changés` : 'inchangée')

@@ -1,0 +1,62 @@
+{
+ "key": "own-corruption-elfe-noir",
+ "act": {
+  "family": "own",
+  "key": "corruption-elfe-noir",
+  "label": "Corruption"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 189,
+ "landed": 149,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 109,
+   "landed": 92,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "made": 80,
+   "landed": 57,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "founded": 8,
+   "made": 189,
+   "landed": 149,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

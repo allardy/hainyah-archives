@@ -1,0 +1,494 @@
+{
+ "key": "circle-noire",
+ "group": "circle",
+ "kind": "noire",
+ "name": "Noir",
+ "lords": 30,
+ "standing": 15,
+ "amount": 30,
+ "share": 0.11857707509881422,
+ "acres": 979.8666666666667,
+ "won": 367,
+ "race": {
+  "id": 10,
+  "ref": "mort-vivant",
+  "name": "Mort-vivant"
+ },
+ "marched": null,
+ "races": [
+  {
+   "of": 7,
+   "won": 62,
+   "acres": 1172,
+   "among": 7,
+   "lords": 7,
+   "amount": 7,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "forced": true
+  },
+  {
+   "of": 16,
+   "won": 247,
+   "acres": 1010.4,
+   "among": 16,
+   "lords": 16,
+   "amount": 16,
+   "standing": 10,
+   "marched": null,
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "forced": true
+  },
+  {
+   "of": 16,
+   "won": 38,
+   "acres": 427,
+   "among": 16,
+   "lords": 4,
+   "amount": 4,
+   "standing": 2,
+   "marched": null,
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "forced": false
+  },
+  {
+   "of": 5,
+   "won": 20,
+   "acres": 1396,
+   "among": 5,
+   "lords": 1,
+   "amount": 1,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "forced": false
+  },
+  {
+   "of": 15,
+   "won": 0,
+   "acres": null,
+   "among": 15,
+   "lords": 2,
+   "amount": 2,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "forced": false
+  }
+ ],
+ "users": [
+  {
+   "won": 37,
+   "acres": 1965,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T4RADDQV8T86",
+    "name": "Eternal Forest"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 32,
+   "acres": 1495,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SN0QK7V80F7A",
+    "name": "Terres du Dragon"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 37,
+   "acres": 1412,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M42BMG1KHQYKJC",
+    "name": "Seigneurie de Lafontaine"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 20,
+   "acres": 1396,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TA5BPSRSFNX8",
+    "name": "Le CiMeTièRe D’EléPhAnTs"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   }
+  },
+  {
+   "won": 37,
+   "acres": 1213,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   }
+  },
+  {
+   "won": 29,
+   "acres": 1174,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VVWQFAMGDBKR",
+    "name": "Faradora"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 25,
+   "acres": 1131,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   }
+  },
+  {
+   "won": 12,
+   "acres": 956,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7EYP46MSTYYZ3",
+    "name": "Bito"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 39,
+   "acres": 813,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SRAYP133X7GZ",
+    "name": "Baldo-au-gré-du-vent"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 7,
+   "acres": 646,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M9B7MR81SSPXJ9",
+    "name": "Cowland"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 22,
+   "acres": 615,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7FWWX1MDZQGXT",
+    "name": "Orc-Hestral"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 26,
+   "acres": 605,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7FRBJPA6B4W1A",
+    "name": "petitpoisvert22"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 11,
+   "acres": 446,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M91TMXQTD8Y4SN",
+    "name": "Fiendlord Castle"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   }
+  },
+  {
+   "won": 6,
+   "acres": 423,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M8YJ88NKEYARVH",
+    "name": "Pdfh"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   }
+  },
+  {
+   "won": 27,
+   "acres": 408,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7JS6KFQ60ZE3R",
+    "name": "Mulf"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   }
+  }
+ ],
+ "acts": [
+  {
+   "act": {
+    "family": "spell",
+    "key": "famine-noire",
+    "label": "Famine"
+   },
+   "made": 1626,
+   "landed": 675,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "attaque-venimeuse-i-noire",
+    "label": "Attaque venimeuse I"
+   },
+   "made": 734,
+   "landed": 462,
+   "amount": 3745
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-des-tenebres-noire",
+    "label": "Mur des ténèbres"
+   },
+   "made": 703,
+   "landed": 509,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "carnivore-noire",
+    "label": "Carnivore"
+   },
+   "made": 510,
+   "landed": 376,
+   "amount": 24100
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "attaque-venimeuse-ii-noire",
+    "label": "Attaque venimeuse II"
+   },
+   "made": 96,
+   "landed": 75,
+   "amount": 3031
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "peur-noire-noire",
+    "label": "Peur noire"
+   },
+   "made": 62,
+   "landed": 45,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "devastation-i-noire",
+    "label": "Dévastation I"
+   },
+   "made": 54,
+   "landed": 46,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-des-horreurs-noire",
+    "label": "Mur des horreurs"
+   },
+   "made": 48,
+   "landed": 37,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "sphere-noire-noire",
+    "label": "Sphère noire"
+   },
+   "made": 45,
+   "landed": 42,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "invisibilite-noire",
+    "label": "Invisibilité"
+   },
+   "made": 38,
+   "landed": 31,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "chevaux-fantomes-noire",
+    "label": "Chevaux fantômes"
+   },
+   "made": 34,
+   "landed": 30,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "epidemie-noire",
+    "label": "Épidémie"
+   },
+   "made": 9,
+   "landed": 1,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "cage-magique-noire",
+    "label": "Cage magique"
+   },
+   "made": 8,
+   "landed": 7,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "aura-malefique-noire",
+    "label": "Aura maléfique"
+   },
+   "made": 8,
+   "landed": 8,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "carnivore-ii-noire",
+    "label": "Carnivore II"
+   },
+   "made": 5,
+   "landed": 4,
+   "amount": 1624
+  }
+ ]
+}

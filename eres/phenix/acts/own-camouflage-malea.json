@@ -1,0 +1,77 @@
+{
+ "key": "own-camouflage-malea",
+ "act": {
+  "family": "own",
+  "key": "camouflage-malea",
+  "label": "Camouflage"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 39,
+ "landed": 32,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TTR3MNH1RMAB",
+    "name": "La cité des Dragons"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 22,
+   "landed": 18,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3TK50ZN5A88YS",
+    "name": "The End"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 14,
+   "landed": 11,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4MC9AXFQCPC3K",
+    "name": "Black Citadel"
+   },
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "made": 3,
+   "landed": 3,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "founded": 19,
+   "made": 39,
+   "landed": 32,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}

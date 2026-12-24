@@ -1,0 +1,1773 @@
+{
+ "id": "rel_01M5ACCGAHQCYV67",
+ "starts": 462,
+ "endedOn": 529,
+ "by": "objectifs",
+ "sides": {
+  "declarer": {
+   "kingdom": {
+    "kind": "kingdom",
+    "id": "1:7",
+    "name": "Pipi-Caca-Couilles"
+   },
+   "banner": "banners/1-7-1.webp",
+   "verdict": "defaite",
+   "acresTaken": 540,
+   "unitsKilled": 2813
+  },
+  "receiver": {
+   "kingdom": {
+    "kind": "kingdom",
+    "id": "2:8",
+    "name": "Les Cinq Bannières"
+   },
+   "banner": "banners/2-8-2.jpg",
+   "verdict": "victoire",
+   "acresTaken": 557,
+   "unitsKilled": 3328
+  }
+ },
+ "objectives": {
+  "declarer": [
+   {
+    "code": "A2",
+    "target": 545,
+    "reached": false,
+    "progress": 540
+   },
+   {
+    "code": "T2",
+    "target": 8,
+    "reached": true,
+    "progress": 16
+   },
+   {
+    "code": "V3",
+    "target": 49,
+    "reached": true,
+    "progress": 223
+   }
+  ],
+  "receiver": [
+   {
+    "code": "A2",
+    "target": 545,
+    "reached": true,
+    "progress": 563
+   },
+   {
+    "code": "T3",
+    "target": 5,
+    "reached": true,
+    "progress": 17
+   },
+   {
+    "code": "E1",
+    "target": 202,
+    "reached": true,
+    "progress": 1050
+   }
+  ]
+ },
+ "gifts": {
+  "declarer": [
+   {
+    "code": "AR",
+    "quantity": 1497
+   },
+   {
+    "code": "GO",
+    "quantity": 666
+   },
+   {
+    "code": "OQ",
+    "quantity": 266900
+   },
+   {
+    "code": "NQ",
+    "quantity": 26690
+   }
+  ],
+  "receiver": [
+   {
+    "code": "GA",
+    "quantity": 570
+   },
+   {
+    "code": "OR",
+    "quantity": 3433500
+   },
+   {
+    "code": "BO",
+    "quantity": 286125
+   },
+   {
+    "code": "NO",
+    "quantity": 114450
+   },
+   {
+    "code": "AR",
+    "quantity": 983
+   },
+   {
+    "code": "GO",
+    "quantity": 327
+   },
+   {
+    "code": "GD",
+    "quantity": 212
+   },
+   {
+    "code": "EL",
+    "quantity": 154
+   }
+  ]
+ },
+ "lords": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SHT0822ZEA24",
+    "name": "R4zor"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "side": "receiver",
+   "values": {
+    "acresLost": 120,
+    "acresNet": 4,
+    "acresTaken": 124,
+    "anonymousActs": 5,
+    "archersKilled": 8,
+    "archersLost": 108,
+    "attacksMade": 4,
+    "attacksSuffered": 3,
+    "attacksWon": 4,
+    "biggestAttack": 36,
+    "buildingsBurnedLost": 3,
+    "deadliestBattle": 273,
+    "elitesKilled": 187,
+    "elitesLost": 282,
+    "enginesLost": 18,
+    "favouriteAttack": 3,
+    "favouriteTheft": 55,
+    "favouriteVictim": 26,
+    "fiercestDuel": 3,
+    "foodRobbed": 5900,
+    "goldRobbed": 65417,
+    "guerriersKilled": 354,
+    "guerriersLost": 51,
+    "horsesKilled": 328,
+    "horsesLost": 439,
+    "horsesLostToThieves": 600,
+    "horsesStolen": 25,
+    "killRatio": 1.3037037037037038,
+    "lossStreak": 2,
+    "objectivesFed": 0.18620723162092656,
+    "offenseStreak": 4,
+    "peasantsKidnapped": 665,
+    "peasantsLostToThieves": 1753,
+    "sentinellesKilled": 155,
+    "sentinellesLost": 99,
+    "siegesWon": 1,
+    "spellBuildingsLost": 2,
+    "spellDefenceRate": 0.3333333333333333,
+    "spellsReceived": 18,
+    "spellsResisted": 6,
+    "spiedOn": 17,
+    "targetSize": 0.8813422967447773,
+    "theftDefenceRate": 0.2446043165467626,
+    "theftRate": 0.4090909090909091,
+    "thefts": 66,
+    "theftsFoiled": 34,
+    "theftsIntercepted": 2,
+    "theftsSucceeded": 27,
+    "theftsSuffered": 139,
+    "theftsUnmasked": 30,
+    "thievesKilledDefending": 857,
+    "thievesLostStealing": 129,
+    "traditionalWon": 3,
+    "unitsKilled": 704,
+    "unitsLost": 540,
+    "wallsDestroyed": 5,
+    "wallsLost": 6,
+    "warAcresWon": 114,
+    "warBonusAcres": 18,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 686700,
+    "warIntel": 0,
+    "warTops": 0,
+    "winRate": 1,
+    "winStreak": 2,
+    "woodRobbed": 206,
+    "worstEnemy": 45
+   },
+   "gifts": [
+    {
+     "code": "GA",
+     "quantity": 114
+    },
+    {
+     "code": "OR",
+     "quantity": 686700
+    },
+    {
+     "code": "BO",
+     "quantity": 57225
+    },
+    {
+     "code": "NO",
+     "quantity": 22890
+    },
+    {
+     "code": "AR",
+     "quantity": 216
+    },
+    {
+     "code": "GO",
+     "quantity": 72
+    },
+    {
+     "code": "GD",
+     "quantity": 47
+    },
+    {
+     "code": "EL",
+     "quantity": 34
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "side": "receiver",
+   "values": {
+    "acresLost": 169,
+    "acresNet": -92,
+    "acresTaken": 77,
+    "anonymousActs": 13,
+    "archersKilled": 3,
+    "attacksMade": 2,
+    "attacksSuffered": 5,
+    "attacksWon": 2,
+    "biggestAttack": 45,
+    "biggestHaul": 961,
+    "deadliestBattle": 322,
+    "elitesKilled": 144,
+    "elitesLost": 483,
+    "enginesDestroyed": 77,
+    "favouriteAttack": 2,
+    "favouriteTheft": 17,
+    "favouriteVictim": 16,
+    "goldRobbed": 4206,
+    "guerriersKilled": 729,
+    "guerriersLost": 143,
+    "horsesKilled": 140,
+    "horsesLost": 576,
+    "horsesStolen": 1034,
+    "killRatio": 1.5575079872204474,
+    "lossStreak": 3,
+    "objectivesFed": 0.14877192788085553,
+    "offenseStreak": 2,
+    "peasantsKidnapped": 172,
+    "sentinellesKilled": 99,
+    "spellDefenceRate": 0.6153846153846154,
+    "spellRate": 0.75,
+    "spellsCast": 28,
+    "spellsLanded": 21,
+    "spellsReceived": 13,
+    "spellsResisted": 8,
+    "spiedOn": 41,
+    "spyingLanded": 124,
+    "spyingMade": 157,
+    "spyingRate": 0.7898089171974523,
+    "targetSize": 1.1271137367385147,
+    "theftDefenceRate": 0.6944444444444444,
+    "theftRate": 0.8,
+    "thefts": 165,
+    "theftsFoiled": 25,
+    "theftsIntercepted": 2,
+    "theftsSucceeded": 132,
+    "theftsSuffered": 36,
+    "theftsUnmasked": 117,
+    "thievesKilledDefending": 129,
+    "traditionalWon": 2,
+    "unitsKilled": 975,
+    "unitsLost": 626,
+    "unitsSabotaged": 12,
+    "wallsLost": 14,
+    "warAcresWon": 114,
+    "warBonusAcres": 12,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 686700,
+    "warIntel": 124,
+    "warTops": 0,
+    "winRate": 1,
+    "winStreak": 1,
+    "woodStolen": 2686,
+    "worstEnemy": 4
+   },
+   "gifts": [
+    {
+     "code": "GA",
+     "quantity": 114
+    },
+    {
+     "code": "OR",
+     "quantity": 686700
+    },
+    {
+     "code": "BO",
+     "quantity": 57225
+    },
+    {
+     "code": "NO",
+     "quantity": 22890
+    },
+    {
+     "code": "AR",
+     "quantity": 183
+    },
+    {
+     "code": "GO",
+     "quantity": 61
+    },
+    {
+     "code": "GD",
+     "quantity": 40
+    },
+    {
+     "code": "EL",
+     "quantity": 29
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SQFZW3NXVJ8A",
+    "name": "Dark Phoenix"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "side": "receiver",
+   "values": {
+    "acresLost": 66,
+    "acresNet": 38,
+    "acresRazed": 6,
+    "acresTaken": 104,
+    "archersKilled": 21,
+    "archersLost": 200,
+    "attacksMade": 3,
+    "attacksRepelled": 1,
+    "attacksSuffered": 3,
+    "attacksWon": 3,
+    "biggestAttack": 43,
+    "buildingsBurnedLost": 2,
+    "deadliestBattle": 251,
+    "elitesKilled": 179,
+    "elitesLost": 248,
+    "favouriteAttack": 2,
+    "favouriteSpell": 27,
+    "favouriteTheft": 3,
+    "favouriteVictim": 32,
+    "foodPoisoned": 419,
+    "goldRobbed": 6571,
+    "guerriersKilled": 240,
+    "guerriersLost": 22,
+    "horsesLost": 414,
+    "killRatio": 1.1872340425531915,
+    "lossStreak": 2,
+    "mageDuels": 1,
+    "mageThiefWon": 1,
+    "objectivesFed": 0.30493051836950447,
+    "offenseStreak": 3,
+    "peasantsLostToThieves": 910,
+    "repelRate": 0.3333333333333333,
+    "sentinellesKilled": 118,
+    "spellDefenceRate": 0.8333333333333334,
+    "spellPeasantsKilled": 96,
+    "spellRate": 0.9384615384615385,
+    "spellsCast": 65,
+    "spellsLanded": 61,
+    "spellsReceived": 12,
+    "spellsResisted": 10,
+    "spellUnits": 1555,
+    "spiedOn": 22,
+    "spyingLanded": 25,
+    "spyingMade": 55,
+    "spyingRate": 0.45454545454545453,
+    "targetSize": 0.9453904541932555,
+    "theftDefenceRate": 0.2641509433962264,
+    "theftRate": 0.3191489361702128,
+    "thefts": 47,
+    "theftsFoiled": 14,
+    "theftsSucceeded": 15,
+    "theftsSuffered": 53,
+    "theftsUnmasked": 24,
+    "thievesKilled": 27,
+    "thievesKilledDefending": 331,
+    "thievesLost": 9,
+    "thievesLostStealing": 193,
+    "traditionalWon": 2,
+    "unitsKilled": 558,
+    "unitsLost": 470,
+    "unitsSabotagedLost": 4,
+    "warAcresWon": 114,
+    "warBonusAcres": 16,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 686700,
+    "warIntel": 26,
+    "warTops": 1,
+    "winRate": 1,
+    "winStreak": 4,
+    "woodRobbed": 1199,
+    "worstEnemy": 21
+   },
+   "gifts": [
+    {
+     "code": "GA",
+     "quantity": 114
+    },
+    {
+     "code": "OR",
+     "quantity": 686700
+    },
+    {
+     "code": "BO",
+     "quantity": 57225
+    },
+    {
+     "code": "NO",
+     "quantity": 22890
+    },
+    {
+     "code": "AR",
+     "quantity": 205
+    },
+    {
+     "code": "GO",
+     "quantity": 68
+    },
+    {
+     "code": "GD",
+     "quantity": 44
+    },
+    {
+     "code": "EL",
+     "quantity": 32
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SRAYP133X7GZ",
+    "name": "Baldo-au-gré-du-vent"
+   },
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "side": "receiver",
+   "values": {
+    "acresLost": 159,
+    "acresNet": 14,
+    "acresTaken": 173,
+    "anonymousActs": 5,
+    "archersKilled": 22,
+    "attacksMade": 5,
+    "attacksSuffered": 5,
+    "attacksWon": 5,
+    "biggestAttack": 50,
+    "biggestHaul": 3568,
+    "deadliestBattle": 297,
+    "elitesKilled": 320,
+    "elitesLost": 444,
+    "enginesLost": 5,
+    "favouriteAttack": 4,
+    "favouriteSpell": 10,
+    "favouriteTheft": 32,
+    "favouriteVictim": 18,
+    "fiercestDuel": 4,
+    "foodRobbed": 901,
+    "goldRobbed": 410,
+    "goldStolen": 13642,
+    "guerriersKilled": 284,
+    "guerriersLost": 352,
+    "horsesKilled": 762,
+    "horsesLost": 671,
+    "horsesStolen": 1031,
+    "killRatio": 0.8380681818181818,
+    "lossStreak": 2,
+    "objectivesFed": 0.24792322842851341,
+    "offenseStreak": 5,
+    "peasantsKidnapped": 489,
+    "peasantsLostToThieves": 1176,
+    "sentinellesKilled": 259,
+    "sentinellesLost": 260,
+    "siegesWon": 1,
+    "spellDefenceRate": 0.88,
+    "spellPeasantsKilled": 6,
+    "spellRate": 0.1875,
+    "spellsCast": 16,
+    "spellsLanded": 3,
+    "spellsReceived": 25,
+    "spellsResisted": 22,
+    "spiedOn": 33,
+    "spyingLanded": 3,
+    "spyingMade": 8,
+    "spyingRate": 0.375,
+    "targetSize": 0.9895471743392499,
+    "theftDefenceRate": 0.27450980392156865,
+    "theftRate": 0.43243243243243246,
+    "thefts": 74,
+    "theftsFoiled": 28,
+    "theftsSucceeded": 32,
+    "theftsSuffered": 102,
+    "theftsUnmasked": 38,
+    "thievesKilledDefending": 493,
+    "thievesLostStealing": 213,
+    "traditionalWon": 4,
+    "unitsKilled": 885,
+    "unitsLost": 1056,
+    "unitsSabotagedLost": 13,
+    "wallsDestroyed": 1,
+    "warAcresWon": 114,
+    "warBonusAcres": 26,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 686700,
+    "warIntel": 3,
+    "warTops": 0,
+    "winRate": 1,
+    "winStreak": 2,
+    "worstEnemy": 22
+   },
+   "gifts": [
+    {
+     "code": "GA",
+     "quantity": 114
+    },
+    {
+     "code": "OR",
+     "quantity": 686700
+    },
+    {
+     "code": "BO",
+     "quantity": 57225
+    },
+    {
+     "code": "NO",
+     "quantity": 22890
+    },
+    {
+     "code": "AR",
+     "quantity": 192
+    },
+    {
+     "code": "GO",
+     "quantity": 64
+    },
+    {
+     "code": "GD",
+     "quantity": 41
+    },
+    {
+     "code": "EL",
+     "quantity": 30
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3THZYA3ESCMR9",
+    "name": "Légendaire"
+   },
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "side": "receiver",
+   "values": {
+    "acresLost": 26,
+    "acresNet": 53,
+    "acresTaken": 79,
+    "anonymousActs": 5,
+    "archersKilled": 8,
+    "archersLost": 115,
+    "attacksMade": 3,
+    "attacksSuffered": 1,
+    "attacksWon": 3,
+    "biggestAttack": 36,
+    "buildingsBurnedLost": 2,
+    "deadliestBattle": 127,
+    "elitesKilled": 79,
+    "favouriteAttack": 3,
+    "favouriteTheft": 28,
+    "favouriteVictim": 7,
+    "foodRobbed": 182,
+    "goldRobbed": 17674,
+    "horsesKilled": 142,
+    "horsesLost": 271,
+    "horsesStolen": 302,
+    "killRatio": 1.7024793388429753,
+    "lossStreak": 1,
+    "objectivesFed": 0.11216709370020003,
+    "offenseStreak": 3,
+    "peasantsKidnapped": 43,
+    "peasantsLostToThieves": 820,
+    "sentinellesKilled": 119,
+    "sentinellesLost": 6,
+    "spellDefenceRate": 0.7647058823529411,
+    "spellRate": 0.7551020408163265,
+    "spellsCast": 49,
+    "spellsLanded": 37,
+    "spellsReceived": 17,
+    "spellsResisted": 13,
+    "spiedOn": 22,
+    "spyingLanded": 38,
+    "spyingMade": 67,
+    "spyingRate": 0.5671641791044776,
+    "targetSize": 0.9239653433019556,
+    "theftDefenceRate": 0.22535211267605634,
+    "theftRate": 0.16176470588235295,
+    "thefts": 68,
+    "theftsFoiled": 16,
+    "theftsSucceeded": 11,
+    "theftsSuffered": 71,
+    "theftsUnmasked": 12,
+    "thievesKilledDefending": 396,
+    "thievesLostStealing": 57,
+    "traditionalWon": 3,
+    "unitsKilled": 206,
+    "unitsLost": 121,
+    "unitsSabotaged": 1,
+    "unitsSabotagedLost": 11,
+    "warAcresWon": 114,
+    "warBonusAcres": 11,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 686700,
+    "warIntel": 42,
+    "warTops": 0,
+    "winRate": 1,
+    "winStreak": 3,
+    "woodRobbed": 286,
+    "worstEnemy": 17
+   },
+   "gifts": [
+    {
+     "code": "GA",
+     "quantity": 114
+    },
+    {
+     "code": "OR",
+     "quantity": 686700
+    },
+    {
+     "code": "BO",
+     "quantity": 57225
+    },
+    {
+     "code": "NO",
+     "quantity": 22890
+    },
+    {
+     "code": "AR",
+     "quantity": 187
+    },
+    {
+     "code": "GO",
+     "quantity": 62
+    },
+    {
+     "code": "GD",
+     "quantity": 40
+    },
+    {
+     "code": "EL",
+     "quantity": 29
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3YGJBWEQGXCG4",
+    "name": "Couilles-sur-mer"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "side": "declarer",
+   "values": {
+    "acresLost": 144,
+    "acresNet": -28,
+    "acresTaken": 116,
+    "anonymousActs": 2,
+    "archersKilled": 77,
+    "archersLost": 34,
+    "attacksMade": 4,
+    "attacksSuffered": 3,
+    "attacksWon": 4,
+    "biggestAttack": 33,
+    "biggestHaul": 6651,
+    "deadliestBattle": 247,
+    "elitesKilled": 333,
+    "elitesLost": 172,
+    "enginesDestroyed": 5,
+    "favouriteAttack": 4,
+    "favouriteTheft": 51,
+    "favouriteVictim": 45,
+    "fiercestDuel": 3,
+    "foodStolen": 1991,
+    "goldStolen": 87425,
+    "guerriersKilled": 152,
+    "guerriersLost": 232,
+    "horsesKilled": 691,
+    "horsesLost": 587,
+    "horsesLostToThieves": 2350,
+    "horsesStolen": 273,
+    "killRatio": 1.1488673139158576,
+    "lossStreak": 3,
+    "mageDuels": 1,
+    "objectivesFed": 0.15582226280691389,
+    "offenseStreak": 4,
+    "peasantsKidnapped": 1522,
+    "peasantsLostToThieves": 81,
+    "sentinellesKilled": 148,
+    "sentinellesLost": 180,
+    "spellDefenceRate": 0.1346153846153846,
+    "spellRate": 0.2916666666666667,
+    "spellsCast": 24,
+    "spellsLanded": 7,
+    "spellsReceived": 52,
+    "spellsResisted": 7,
+    "spellUnitsLost": 1555,
+    "spiedOn": 64,
+    "spyingLanded": 8,
+    "spyingMade": 25,
+    "spyingRate": 0.32,
+    "targetSize": 0.855909723934626,
+    "theftDefenceRate": 0.5034965034965035,
+    "theftRate": 0.7407407407407407,
+    "thefts": 108,
+    "theftsFoiled": 72,
+    "theftsIntercepted": 6,
+    "theftsSucceeded": 80,
+    "theftsSuffered": 143,
+    "theftsUnmasked": 98,
+    "thievesKilled": 9,
+    "thievesKilledDefending": 245,
+    "thievesLost": 27,
+    "thievesLostStealing": 639,
+    "traditionalWon": 4,
+    "unitsKilled": 710,
+    "unitsLost": 618,
+    "unitsSabotaged": 2,
+    "wallsLost": 1,
+    "warAcresWon": 0,
+    "warBonusAcres": 18,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 48700,
+    "warIntel": 8,
+    "warTops": 0,
+    "winRate": 1,
+    "winStreak": 4,
+    "worstEnemy": 32
+   },
+   "gifts": [
+    {
+     "code": "AR",
+     "quantity": 273
+    },
+    {
+     "code": "GO",
+     "quantity": 121
+    },
+    {
+     "code": "OQ",
+     "quantity": 48700
+    },
+    {
+     "code": "NQ",
+     "quantity": 4870
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M40S5EKR0YJANF",
+    "name": "Pocheton-sur-mer"
+   },
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "side": "declarer",
+   "values": {
+    "acresLost": 32,
+    "acresNet": 70,
+    "acresTaken": 102,
+    "anonymousActs": 1,
+    "archersKilled": 244,
+    "attacksMade": 4,
+    "attacksSuffered": 1,
+    "attacksWon": 3,
+    "biggestAttack": 36,
+    "biggestHaul": 873,
+    "buildingsBurned": 3,
+    "deadliestBattle": 273,
+    "elitesKilled": 109,
+    "elitesLost": 216,
+    "favouriteAttack": 4,
+    "favouriteTheft": 8,
+    "favouriteVictim": 19,
+    "foodStolen": 3317,
+    "goldStolen": 628,
+    "guerriersKilled": 77,
+    "guerriersLost": 378,
+    "horsesKilled": 281,
+    "horsesStolen": 176,
+    "killRatio": 0.7163009404388715,
+    "lossStreak": 2,
+    "objectivesFed": 0.10607128555098112,
+    "offenseStreak": 2,
+    "peasantsKidnapped": 228,
+    "sentinellesKilled": 27,
+    "sentinellesLost": 44,
+    "spellDefenceRate": 0.07692307692307693,
+    "spellRate": 0.4,
+    "spellsCast": 5,
+    "spellsLanded": 2,
+    "spellsReceived": 13,
+    "spellsResisted": 1,
+    "spiedOn": 40,
+    "spyingLanded": 2,
+    "spyingMade": 5,
+    "spyingRate": 0.4,
+    "targetSize": 0.8372554907849026,
+    "theftDefenceRate": 0.25806451612903225,
+    "theftRate": 0.8620689655172413,
+    "thefts": 29,
+    "theftsFoiled": 8,
+    "theftsIntercepted": 2,
+    "theftsSucceeded": 25,
+    "theftsSuffered": 31,
+    "theftsUnmasked": 27,
+    "thievesKilledDefending": 4,
+    "thievesLostStealing": 247,
+    "traditionalWon": 3,
+    "unitsKilled": 457,
+    "unitsLost": 638,
+    "unitsSabotaged": 4,
+    "warAcresWon": 0,
+    "warBonusAcres": 15,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 68500,
+    "warIntel": 2,
+    "warTops": 0,
+    "winRate": 0.75,
+    "winStreak": 2,
+    "woodStolen": 1305,
+    "worstEnemy": 4
+   },
+   "gifts": [
+    {
+     "code": "AR",
+     "quantity": 384
+    },
+    {
+     "code": "GO",
+     "quantity": 171
+    },
+    {
+     "code": "OQ",
+     "quantity": 68500
+    },
+    {
+     "code": "NQ",
+     "quantity": 6850
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "side": "declarer",
+   "values": {
+    "acresNet": 106,
+    "acresTaken": 106,
+    "anonymousActs": 5,
+    "archersLost": 3,
+    "attacksMade": 3,
+    "attacksWon": 3,
+    "biggestAttack": 40,
+    "biggestHaul": 972,
+    "deadliestBattle": 322,
+    "elitesKilled": 230,
+    "elitesLost": 59,
+    "enginesLost": 77,
+    "favouriteAttack": 2,
+    "favouriteSpell": 22,
+    "favouriteTheft": 70,
+    "favouriteVictim": 29,
+    "foodStolen": 1675,
+    "goldStolen": 4112,
+    "guerriersLost": 621,
+    "horsesStolen": 151,
+    "killRatio": 0.3367496339677892,
+    "objectivesFed": 0.48499057319022154,
+    "offenseStreak": 3,
+    "peasantsKidnapped": 1663,
+    "peasantsLostToThieves": 1053,
+    "siegesWon": 1,
+    "spellBuildings": 2,
+    "spellRate": 0.2903225806451613,
+    "spellsCast": 31,
+    "spellsLanded": 9,
+    "spellsReceived": 12,
+    "spiedOn": 32,
+    "spyingLanded": 2,
+    "spyingMade": 5,
+    "spyingRate": 0.4,
+    "targetSize": 0.8751228611056935,
+    "theftDefenceRate": 0.425531914893617,
+    "theftRate": 0.7011494252873564,
+    "thefts": 87,
+    "theftsFoiled": 40,
+    "theftsIntercepted": 5,
+    "theftsSucceeded": 61,
+    "theftsSuffered": 94,
+    "theftsUnmasked": 72,
+    "thievesKilledDefending": 193,
+    "thievesLostStealing": 351,
+    "traditionalWon": 2,
+    "unitsKilled": 230,
+    "unitsLost": 683,
+    "wallsDestroyed": 14,
+    "warAcresWon": 0,
+    "warBonusAcres": 16,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 70400,
+    "warIntel": 2,
+    "warTops": 1,
+    "winRate": 1,
+    "winStreak": 3,
+    "worstEnemy": 26
+   },
+   "gifts": [
+    {
+     "code": "AR",
+     "quantity": 395
+    },
+    {
+     "code": "GO",
+     "quantity": 176
+    },
+    {
+     "code": "OQ",
+     "quantity": 70400
+    },
+    {
+     "code": "NQ",
+     "quantity": 7040
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M49901MMRCBJXM",
+    "name": "L’uniyeux"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "side": "declarer",
+   "values": {
+    "acresLost": 228,
+    "acresNet": -82,
+    "acresTaken": 146,
+    "anonymousActs": 4,
+    "archersKilled": 74,
+    "attacksMade": 4,
+    "attacksSuffered": 7,
+    "attacksWon": 4,
+    "biggestAttack": 51,
+    "deadliestBattle": 297,
+    "elitesKilled": 574,
+    "elitesLost": 202,
+    "enginesDestroyed": 18,
+    "favouriteAttack": 3,
+    "favouriteTheft": 34,
+    "favouriteVictim": 20,
+    "fiercestDuel": 4,
+    "foodRobbed": 419,
+    "guerriersKilled": 268,
+    "guerriersLost": 323,
+    "horsesKilled": 777,
+    "horsesLost": 456,
+    "horsesLostToThieves": 42,
+    "killRatio": 1.1983273596176822,
+    "lossStreak": 3,
+    "objectivesFed": 0.15357689224031787,
+    "offenseStreak": 4,
+    "peasantsKidnapped": 471,
+    "peasantsLostToThieves": 78,
+    "sentinellesKilled": 87,
+    "sentinellesLost": 312,
+    "siegesWon": 1,
+    "spellDefenceRate": 0.3333333333333333,
+    "spellRate": 0.2631578947368421,
+    "spellsCast": 19,
+    "spellsLanded": 5,
+    "spellsReceived": 42,
+    "spellsResisted": 14,
+    "spiedOn": 80,
+    "spyingLanded": 48,
+    "spyingMade": 94,
+    "spyingRate": 0.5106382978723404,
+    "targetSize": 1.1021193605150474,
+    "theftDefenceRate": 0.5194805194805194,
+    "theftRate": 0.6330275229357798,
+    "thefts": 109,
+    "theftsFoiled": 40,
+    "theftsSucceeded": 69,
+    "theftsSuffered": 77,
+    "theftsUnmasked": 71,
+    "thievesKilledDefending": 54,
+    "thievesLostStealing": 527,
+    "traditionalWon": 3,
+    "unitsKilled": 1003,
+    "unitsLost": 837,
+    "unitsSabotagedLost": 13,
+    "wallsDestroyed": 6,
+    "wallsLost": 5,
+    "warAcresWon": 0,
+    "warBonusAcres": 23,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 40800,
+    "warIntel": 53,
+    "warTops": 0,
+    "winRate": 1,
+    "winStreak": 2,
+    "worstEnemy": 7
+   },
+   "gifts": [
+    {
+     "code": "AR",
+     "quantity": 229
+    },
+    {
+     "code": "GO",
+     "quantity": 102
+    },
+    {
+     "code": "OQ",
+     "quantity": 40800
+    },
+    {
+     "code": "NQ",
+     "quantity": 4080
+    }
+   ]
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4A063VPX800CJ",
+    "name": "PoopFiefdom"
+   },
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "side": "declarer",
+   "values": {
+    "acresLost": 159,
+    "acresNet": -89,
+    "acresTaken": 70,
+    "anonymousActs": 5,
+    "archersKilled": 28,
+    "archersLost": 25,
+    "attacksMade": 2,
+    "attacksSuffered": 6,
+    "attacksWon": 2,
+    "biggestAttack": 35,
+    "biggestHaul": 1036,
+    "buildingsBurned": 4,
+    "deadliestBattle": 272,
+    "elitesKilled": 211,
+    "elitesLost": 260,
+    "favouriteAttack": 2,
+    "favouriteTheft": 30,
+    "favouriteVictim": 22,
+    "fiercestDuel": 3,
+    "goldRobbed": 13642,
+    "goldStolen": 2113,
+    "guerriersKilled": 71,
+    "guerriersLost": 53,
+    "horsesKilled": 622,
+    "horsesLost": 329,
+    "killRatio": 0.7481884057971014,
+    "lossStreak": 5,
+    "objectivesFed": 0.09953898621156554,
+    "offenseStreak": 2,
+    "peasantsKidnapped": 775,
+    "peasantsLostToThieves": 157,
+    "powderKills": 111,
+    "sentinellesKilled": 103,
+    "sentinellesLost": 214,
+    "spellDefenceRate": 0.358974358974359,
+    "spellRate": 0.5,
+    "spellsCast": 6,
+    "spellsLanded": 3,
+    "spellsReceived": 39,
+    "spellsResisted": 14,
+    "spiedOn": 71,
+    "spyingLanded": 3,
+    "spyingMade": 6,
+    "spyingRate": 0.5,
+    "targetSize": 1.077928925182035,
+    "theftDefenceRate": 0.5733333333333334,
+    "theftRate": 0.7205882352941176,
+    "thefts": 68,
+    "theftsFoiled": 43,
+    "theftsIntercepted": 3,
+    "theftsSucceeded": 49,
+    "theftsSuffered": 75,
+    "theftsUnmasked": 52,
+    "thievesKilledDefending": 96,
+    "thievesLostStealing": 442,
+    "traditionalWon": 2,
+    "unitsKilled": 413,
+    "unitsLost": 552,
+    "unitsSabotaged": 22,
+    "warAcresWon": 0,
+    "warBonusAcres": 10,
+    "warBulwark": 0,
+    "warCarried": 0,
+    "warGoldWon": 38500,
+    "warIntel": 3,
+    "warTops": 0,
+    "winRate": 1,
+    "winStreak": 1,
+    "woodRobbed": 2686,
+    "woodStolen": 386,
+    "worstEnemy": 8
+   },
+   "gifts": [
+    {
+     "code": "AR",
+     "quantity": 216
+    },
+    {
+     "code": "GO",
+     "quantity": 96
+    },
+    {
+     "code": "OQ",
+     "quantity": 38500
+    },
+    {
+     "code": "NQ",
+     "quantity": 3850
+    }
+   ]
+  }
+ ],
+ "chronicle": {
+  "kind": "short",
+  "header": {
+   "warId": "rel_01M5ACCGAHQCYV67",
+   "number": 21,
+   "declarer": {
+    "address": {
+     "region": 1,
+     "kingdom": 7
+    },
+    "name": "Pipi-Caca-Couilles",
+    "banner": "banners/1-7-1.webp",
+    "acresAtDeclaration": 2865,
+    "acresAtEnd": 1691,
+    "acresAtClose": 1691
+   },
+   "receiver": {
+    "address": {
+     "region": 2,
+     "kingdom": 8
+    },
+    "name": "Les Cinq Bannières",
+    "banner": "banners/2-8-2.jpg",
+    "acresAtDeclaration": 2594,
+    "acresAtEnd": 3264,
+    "acresAtClose": 3264
+   },
+   "declaredOn": 432,
+   "starts": 462,
+   "endedOn": 529,
+   "closedOn": 559,
+   "endedBy": "objectifs",
+   "verdicts": {
+    "declarer": "defaite",
+    "receiver": "victoire"
+   },
+   "winner": "receiver",
+   "stake": 2170401,
+   "gains": {
+    "declarer": {
+     "AR": 1497,
+     "GO": 666,
+     "NQ": 26690,
+     "OQ": 266900
+    },
+    "receiver": {
+     "AR": 983,
+     "BO": 286125,
+     "EL": 154,
+     "GA": 570,
+     "GD": 212,
+     "GO": 327,
+     "NO": 114450,
+     "OR": 3433500
+    }
+   }
+  },
+  "objectives": {
+   "declarer": [
+    {
+     "code": "A2",
+     "label": "Quantité d’acre à conquérir: Moyenne",
+     "target": 545,
+     "progress": 540,
+     "reached": false
+    },
+    {
+     "code": "T2",
+     "label": "Nombre d’attaque, tous types: Moyen",
+     "target": 8,
+     "progress": 16,
+     "reached": true
+    },
+    {
+     "code": "V3",
+     "label": "Nombre d’opération de voleur: Faible",
+     "target": 49,
+     "progress": 223,
+     "reached": true
+    }
+   ],
+   "receiver": [
+    {
+     "code": "A2",
+     "label": "Quantité d’acre à conquérir: Moyenne",
+     "target": 545,
+     "progress": 563,
+     "reached": true
+    },
+    {
+     "code": "T3",
+     "label": "Nombre d’attaque, tous types: Faible",
+     "target": 5,
+     "progress": 17,
+     "reached": true
+    },
+    {
+     "code": "E1",
+     "label": "Gain d’expérience du général offensif: élevé",
+     "target": 202,
+     "progress": 1050,
+     "reached": true
+    }
+   ]
+  },
+  "carriers": {
+   "declarer": "L’uniyeux",
+   "receiver": "Baldo-au-gré-du-vent"
+  },
+  "figures": [
+   {
+    "kind": "spearhead",
+    "lord": "Baldo-au-gré-du-vent",
+    "side": "receiver"
+   },
+   {
+    "kind": "slayer",
+    "lord": "Baldo-au-gré-du-vent",
+    "side": "receiver"
+   },
+   {
+    "kind": "bulwark",
+    "lord": "L’uniyeux",
+    "side": "declarer"
+   },
+   {
+    "kind": "shadow",
+    "lord": "Couilles-sur-mer",
+    "side": "declarer"
+   }
+  ],
+  "totals": {
+   "declarer": {
+    "attacks": {
+     "attaque": {
+      "count": 15,
+      "succeeded": 14,
+      "acres": 449
+     },
+     "siege": {
+      "count": 2,
+      "succeeded": 2,
+      "acres": 91
+     }
+    },
+    "acresTaken": 540,
+    "acresLost": 563,
+    "lossesSuffered": 3302,
+    "lossesInflicted": 2752,
+    "walls": 0,
+    "loot": 108246,
+    "thefts": {
+     "count": 325,
+     "succeeded": 240
+    },
+    "spells": {
+     "count": 26,
+     "succeeded": 7
+    },
+    "royalSpells": 0,
+    "intel": 135
+   },
+   "receiver": {
+    "attacks": {
+     "attaque": {
+      "count": 14,
+      "succeeded": 14,
+      "acres": 430
+     },
+     "mageVoleur": {
+      "count": 1,
+      "succeeded": 1,
+      "acres": 49
+     },
+     "siege": {
+      "count": 2,
+      "succeeded": 2,
+      "acres": 84
+     }
+    },
+    "acresTaken": 563,
+    "acresLost": 540,
+    "lossesSuffered": 2752,
+    "lossesInflicted": 3302,
+    "walls": 0,
+    "loot": 20521,
+    "thefts": {
+     "count": 227,
+     "succeeded": 97
+    },
+    "spells": {
+     "count": 64,
+     "succeeded": 52
+    },
+    "royalSpells": 1,
+    "intel": 287
+   }
+  },
+  "phases": {
+   "before": {
+    "declarer": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 4416,
+     "thefts": {
+      "count": 46,
+      "succeeded": 38
+     },
+     "spells": {
+      "count": 20,
+      "succeeded": 3
+     },
+     "royalSpells": 0,
+     "intel": 12
+    },
+    "receiver": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 873,
+     "thefts": {
+      "count": 14,
+      "succeeded": 6
+     },
+     "spells": {
+      "count": 24,
+      "succeeded": 10
+     },
+     "royalSpells": 0,
+     "intel": 15
+    }
+   },
+   "during": {
+    "declarer": {
+     "attacks": {
+      "attaque": {
+       "count": 15,
+       "succeeded": 14,
+       "acres": 449
+      },
+      "siege": {
+       "count": 2,
+       "succeeded": 2,
+       "acres": 91
+      }
+     },
+     "acresTaken": 540,
+     "acresLost": 563,
+     "lossesSuffered": 3302,
+     "lossesInflicted": 2752,
+     "walls": 0,
+     "loot": 108246,
+     "thefts": {
+      "count": 325,
+      "succeeded": 240
+     },
+     "spells": {
+      "count": 26,
+      "succeeded": 7
+     },
+     "royalSpells": 0,
+     "intel": 135
+    },
+    "receiver": {
+     "attacks": {
+      "attaque": {
+       "count": 14,
+       "succeeded": 14,
+       "acres": 430
+      },
+      "mageVoleur": {
+       "count": 1,
+       "succeeded": 1,
+       "acres": 49
+      },
+      "siege": {
+       "count": 2,
+       "succeeded": 2,
+       "acres": 84
+      }
+     },
+     "acresTaken": 563,
+     "acresLost": 540,
+     "lossesSuffered": 2752,
+     "lossesInflicted": 3302,
+     "walls": 0,
+     "loot": 20521,
+     "thefts": {
+      "count": 227,
+      "succeeded": 97
+     },
+     "spells": {
+      "count": 64,
+      "succeeded": 52
+     },
+     "royalSpells": 1,
+     "intel": 287
+    }
+   },
+   "after": {
+    "declarer": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 4458,
+     "thefts": {
+      "count": 43,
+      "succeeded": 32
+     },
+     "spells": {
+      "count": 0,
+      "succeeded": 0
+     },
+     "royalSpells": 0,
+     "intel": 0
+    },
+    "receiver": {
+     "attacks": {},
+     "acresTaken": 0,
+     "acresLost": 0,
+     "lossesSuffered": 0,
+     "lossesInflicted": 0,
+     "walls": 0,
+     "loot": 393,
+     "thefts": {
+      "count": 31,
+      "succeeded": 25
+     },
+     "spells": {
+      "count": 0,
+      "succeeded": 0
+     },
+     "royalSpells": 0,
+     "intel": 0
+    }
+   }
+  },
+  "byDay": {
+   "declarer": [
+    {
+     "day": 466,
+     "acres": 119
+    },
+    {
+     "day": 467,
+     "acres": 35
+    },
+    {
+     "day": 468,
+     "acres": 35
+    },
+    {
+     "day": 480,
+     "acres": 31
+    },
+    {
+     "day": 483,
+     "acres": 33
+    },
+    {
+     "day": 485,
+     "acres": 32
+    },
+    {
+     "day": 487,
+     "acres": 0
+    },
+    {
+     "day": 510,
+     "acres": 60
+    },
+    {
+     "day": 513,
+     "acres": 26
+    },
+    {
+     "day": 524,
+     "acres": 40
+    },
+    {
+     "day": 529,
+     "acres": 129
+    }
+   ],
+   "receiver": [
+    {
+     "day": 463,
+     "acres": 36
+    },
+    {
+     "day": 466,
+     "acres": 71
+    },
+    {
+     "day": 467,
+     "acres": 93
+    },
+    {
+     "day": 482,
+     "acres": 28
+    },
+    {
+     "day": 483,
+     "acres": 26
+    },
+    {
+     "day": 484,
+     "acres": 22
+    },
+    {
+     "day": 485,
+     "acres": 28
+    },
+    {
+     "day": 487,
+     "acres": 31
+    },
+    {
+     "day": 508,
+     "acres": 29
+    },
+    {
+     "day": 512,
+     "acres": 21
+    },
+    {
+     "day": 517,
+     "acres": 45
+    },
+    {
+     "day": 525,
+     "acres": 49
+    },
+    {
+     "day": 526,
+     "acres": 50
+    },
+    {
+     "day": 529,
+     "acres": 34
+    }
+   ]
+  },
+  "landmarks": {
+   "first": {
+    "day": 463,
+    "phase": "during",
+    "side": "receiver",
+    "kind": "attack",
+    "type": "attaque",
+    "actorId": "lord_01M3SHT0822ZEA24",
+    "targetId": "lord_01M49901MMRCBJXM",
+    "anonymous": false,
+    "succeeded": true,
+    "acres": 36,
+    "loot": 0,
+    "lootKind": null,
+    "attackerLosses": 128,
+    "defenderLosses": 123,
+    "walls": 0,
+    "effect": 0,
+    "actorName": "R4zor",
+    "targetName": "L’uniyeux"
+   },
+   "biggest": {
+    "day": 466,
+    "phase": "during",
+    "side": "declarer",
+    "kind": "attack",
+    "type": "siege",
+    "actorId": "lord_01M49901MMRCBJXM",
+    "targetId": "lord_01M3SHT0822ZEA24",
+    "anonymous": false,
+    "succeeded": true,
+    "acres": 51,
+    "loot": 0,
+    "lootKind": null,
+    "attackerLosses": 140,
+    "defenderLosses": 95,
+    "walls": 0,
+    "effect": 0,
+    "actorName": "L’uniyeux",
+    "targetName": "R4zor"
+   },
+   "last": {
+    "day": 529,
+    "phase": "during",
+    "side": "receiver",
+    "kind": "attack",
+    "type": "siege",
+    "actorId": "lord_01M3SHT0822ZEA24",
+    "targetId": "lord_01M49901MMRCBJXM",
+    "anonymous": false,
+    "succeeded": true,
+    "acres": 34,
+    "loot": 0,
+    "lootKind": null,
+    "attackerLosses": 104,
+    "defenderLosses": 35,
+    "walls": 0,
+    "effect": 0,
+    "actorName": "R4zor",
+    "targetName": "L’uniyeux"
+   }
+  },
+  "afterWar": "clean",
+  "story": "### La longue lutte des frontières\n\nDès le jour 432, la tension a éclaté au grand jour quand **Pipi-Caca-Couilles** a lancé sa déclaration de guerre contre **Les Cinq Bannières**, fixant l’ouverture des hostilités au jour 462. Durant toute cette attente, chaque royaume a préparé le terrain avec des opérations et des sorts dans l’ombre pour affaiblir les lignes adverses avant le choc des armées.\n\nDès le jour 463, **R4zor** a ouvert la marche en prenant 36 acres à **L’uniyeux**. Au jour 466, L’uniyeux a dressé ses machines de siège devant R4zor pour lui arracher 51 acres, pendant que **Légendaire** enfonçait les lignes de L’uniyeux pour 36 acres. Ce même jour 466, les assaillants ont renversé la vapeur avec 68 acres contre 36, avant de creuser l’écart à 119 acres contre 36. Le lendemain, jour 467, **PoopFiefdom** a marché sur **Baldo-au-gré-du-vent** pour conquérir 35 acres, mais le camp adverse a repris le dessus avec 168 acres contre 154, avant de perdre à nouveau la tête au jour 468 avec 189 acres contre 168.\n\nLa lutte est restée serrée pendant des semaines. Au jour 483, les défenseurs ont repris un court avantage de 222 acres contre 220, mais **Couilles-sur-mer** a frappé R4zor pour 33 acres et redonné l’avance aux siens avec 253 acres contre 222. Au jour 487, **Pocheton-sur-mer** s’est cassé les dents sur les murailles de **Dark Phoenix** sans prendre 0 acre, laissant l’ennemi repasser devant avec 303 acres contre 285. Le meneur a encore changé au jour 510 avec 345 acres contre 332, au jour 512 avec 353 acres contre 345, puis au jour 513 avec 371 acres contre 353. Au jour 524, **PIPIvillage** a assiégé **Jetdail-sur-colline** pour 40 acres. Au jour 525, Dark Phoenix a frappé Couilles-sur-mer par la ruse des mages et des voleurs pour s’emparer de 49 acres. Au jour 526, pendant que sa couronne jetait le sort Ralentissement sur l’ennemi, Baldo-au-gré-du-vent a assiégé Couilles-sur-mer pour 50 acres, portant les siens en tête avec 452 acres contre 411.\n\nChaque seigneurie a mis l’épaule à la roue. Chez les assaillants, L’uniyeux a mené l’assaut et tenu son rôle de rempart avec 146 acres conquis et du kidnapping, épaulé par Couilles-sur-mer avec 116 acres, PIPIvillage avec 106 acres et son sort de sécheresse, Pocheton-sur-mer avec 102 acres et PoopFiefdom avec 70 acres, tous actifs dans le kidnapping. Leur camp a ainsi rempli ses objectifs secondaires avec 16 d’attaque sur 8 et 223 d’opération de voleur sur 49. En face, Baldo-au-gré-du-vent a dirigé l’offensive en prenant 173 acres grâce au vol de chevaux et au sort d’attaque venimeuse, accompagné au vol de chevaux par Légendaire avec 79 acres et par Jetdail-sur-colline sous les coups ennemis. R4zor a ajouté 124 acres et du kidnapping, tandis que Dark Phoenix a récolté 110 acres en mêlant la souillure et le sort carnivore. Leur royaume a dépassé ses propres cibles avec 17 d’attaque sur 5 et 1050 de gain d’expérience du général offensif sur 202.\n\nLe dénouement est tombé au jour 529. Même si un camp a brièvement repris la tête aux terres avec 477 acres contre 452, R4zor a assiégé L’uniyeux pour lui ravir 34 acres. Avec l’objectif principal atteint, Les Cinq Bannières ont remporté la victoire.",
+  "epilogue": "Aucune attaque n’a suivi la fin de la guerre.",
+  "names": {
+   "boule-de-cristal": "Boule de cristal",
+   "secheresse-feu": "Sécheresse",
+   "kidnapping": "Kidnapping",
+   "coffres": "Vol des coffres",
+   "silos": "Vol des silos",
+   "famine-noire": "Famine",
+   "attentat": "Attentat contre le mage",
+   "scierie": "scieries",
+   "informationsMilitaires": "Informations militaires",
+   "informationVille": "Information ville",
+   "objetsMagiques": "Vol des objets magiques",
+   "clairvoyance": "Clairvoyance",
+   "attaque-venimeuse-i-noire": "Attaque venimeuse I",
+   "informationCommandement": "Information commandement",
+   "informationMage": "Information mage",
+   "sabotage": "Sabotage",
+   "pyromane": "Pyromane",
+   "informationConseillers": "Information conseillers",
+   "chevaux": "chevaux",
+   "souillure": "Souillure",
+   "carnivore-noire": "Carnivore",
+   "incendie-i-feu": "Incendie I",
+   "ralentissement": "Ralentissement",
+   "population": "population",
+   "or": "or",
+   "nourriture": "nourriture",
+   "bois": "bois",
+   "experience": "experience",
+   "archers": "archers",
+   "sentinelles": "sentinelles",
+   "ferme": "fermes",
+   "guerriers": "guerriers"
+  }
+ }
+}

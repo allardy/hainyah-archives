@@ -1,0 +1,78 @@
+{
+ "key": "own-riviere-magique-eau",
+ "act": {
+  "family": "own",
+  "key": "riviere-magique-eau",
+  "label": "Rivière magique"
+ },
+ "unit": "acres",
+ "targetsForStaff": false,
+ "totals": [
+  {
+   "unit": "acres",
+   "amount": 82
+  }
+ ],
+ "made": 26,
+ "landed": 9,
+ "amount": 82,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3W2KJ425HXVKX",
+    "name": "McFly"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "made": 21,
+   "landed": 6,
+   "amount": 57
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M678ZR98YGVYJB",
+    "name": "EckmulKingdom"
+   },
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "made": 5,
+   "landed": 3,
+   "amount": 25
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "founded": 11,
+   "made": 21,
+   "landed": 6,
+   "amount": 57
+  },
+  {
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "founded": 31,
+   "made": 5,
+   "landed": 3,
+   "amount": 25
+  }
+ ],
+ "best": [],
+ "targets": []
+}

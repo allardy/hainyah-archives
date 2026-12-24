@@ -1,0 +1,562 @@
+{
+ "key": "circle-feu",
+ "group": "circle",
+ "kind": "feu",
+ "name": "Feu",
+ "lords": 38,
+ "standing": 14,
+ "amount": 38,
+ "share": 0.15019762845849802,
+ "acres": 838.7857142857143,
+ "won": 294,
+ "race": {
+  "id": 13,
+  "ref": "lycan",
+  "name": "Lycan"
+ },
+ "marched": null,
+ "races": [
+  {
+   "of": 15,
+   "won": 131,
+   "acres": 907.3333333333334,
+   "among": 15,
+   "lords": 12,
+   "amount": 12,
+   "standing": 3,
+   "marched": null,
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "forced": false
+  },
+  {
+   "of": 18,
+   "won": 105,
+   "acres": 970.2857142857143,
+   "among": 18,
+   "lords": 13,
+   "amount": 13,
+   "standing": 7,
+   "marched": null,
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "forced": false
+  },
+  {
+   "of": 7,
+   "won": 25,
+   "acres": 1131,
+   "among": 7,
+   "lords": 3,
+   "amount": 3,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "forced": false
+  },
+  {
+   "of": 16,
+   "won": 0,
+   "acres": 264,
+   "among": 16,
+   "lords": 3,
+   "amount": 3,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "forced": false
+  },
+  {
+   "of": 9,
+   "won": 19,
+   "acres": 524,
+   "among": 9,
+   "lords": 1,
+   "amount": 1,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "forced": false
+  },
+  {
+   "of": 10,
+   "won": 14,
+   "acres": 310,
+   "among": 10,
+   "lords": 1,
+   "amount": 1,
+   "standing": 1,
+   "marched": null,
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "forced": false
+  },
+  {
+   "of": 37,
+   "won": 0,
+   "acres": null,
+   "among": 37,
+   "lords": 3,
+   "amount": 3,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "forced": false
+  },
+  {
+   "of": 15,
+   "won": 0,
+   "acres": null,
+   "among": 15,
+   "lords": 1,
+   "amount": 1,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "forced": false
+  },
+  {
+   "of": 27,
+   "won": 0,
+   "acres": null,
+   "among": 27,
+   "lords": 1,
+   "amount": 1,
+   "standing": 0,
+   "marched": null,
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "forced": false
+  }
+ ],
+ "users": [
+  {
+   "won": 29,
+   "acres": 2065,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SVG55NP41H5B",
+    "name": "Borthuria"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 11,
+   "acres": 1279,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7G52SZQX5S6N1",
+    "name": "Mithrandir"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 30,
+   "acres": 1249,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4VCBR5JEF5FA3",
+    "name": "Casa Genius"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 55,
+   "acres": 1171,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3VXDR7SAYJFS1",
+    "name": "Erebor"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   }
+  },
+  {
+   "won": 25,
+   "acres": 1131,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SSPECP29WA2Q",
+    "name": "Itak"
+   },
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   }
+  },
+  {
+   "won": 56,
+   "acres": 1041,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M5324RKTAM3DHB",
+    "name": "Mysteri Land"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   }
+  },
+  {
+   "won": 7,
+   "acres": 810,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MS2KGB8BZ85S",
+    "name": "Les terres de Bourgogne"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 27,
+   "acres": 808,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T0QC3VXEBT7C",
+    "name": "Disciple Of Death"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 19,
+   "acres": 524,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7MT46ARAMHBX8",
+    "name": "Lulu1er"
+   },
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   }
+  },
+  {
+   "won": 20,
+   "acres": 510,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M82G16CAC196S1",
+    "name": "34TH Poseidon"
+   },
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   }
+  },
+  {
+   "won": 14,
+   "acres": 310,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M4197Q5268RDDZ",
+    "name": "PIPIvillage"
+   },
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   }
+  },
+  {
+   "won": 1,
+   "acres": 293,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M8Z9S17DPTKJ0B",
+    "name": "AUX FEUX LES POMPIERS"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 0,
+   "acres": 288,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01MA8N3Q5T968P4R",
+    "name": "Afiore"
+   },
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   }
+  },
+  {
+   "won": 0,
+   "acres": 264,
+   "share": 1,
+   "amount": 1,
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01MA5NS7WZPKBMP9",
+    "name": "PerymalSector"
+   },
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   }
+  }
+ ],
+ "acts": [
+  {
+   "act": {
+    "family": "own",
+    "key": "ensoleillement-feu",
+    "label": "Ensoleillement"
+   },
+   "made": 1771,
+   "landed": 1746,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "incendie-ii-feu",
+    "label": "Incendie II"
+   },
+   "made": 629,
+   "landed": 539,
+   "amount": 2706
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "incendie-i-feu",
+    "label": "Incendie I"
+   },
+   "made": 523,
+   "landed": 420,
+   "amount": 420
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "secheresse-feu",
+    "label": "Sécheresse"
+   },
+   "made": 466,
+   "landed": 280,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-de-feu-feu",
+    "label": "Mur de feu"
+   },
+   "made": 365,
+   "landed": 344,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "secheresse-totale-feu",
+    "label": "Sécheresse totale"
+   },
+   "made": 314,
+   "landed": 222,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "coeur-de-feu-feu",
+    "label": "Coeur de feu"
+   },
+   "made": 305,
+   "landed": 276,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "fusion-feu",
+    "label": "Fusion"
+   },
+   "made": 206,
+   "landed": 150,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "sphere-de-feu-feu",
+    "label": "Sphère de feu"
+   },
+   "made": 118,
+   "landed": 98,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "own",
+    "key": "mur-de-magma-feu",
+    "label": "Mur de magma"
+   },
+   "made": 93,
+   "landed": 81,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "boule-de-feu-feu",
+    "label": "Boule de feu"
+   },
+   "made": 79,
+   "landed": 64,
+   "amount": 6084
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "feu-de-foret-feu",
+    "label": "Feu de forêt"
+   },
+   "made": 71,
+   "landed": 54,
+   "amount": 37232
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "brasier-i-feu",
+    "label": "Brasier I"
+   },
+   "made": 67,
+   "landed": 53,
+   "amount": 102
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "elemental-de-feu-feu",
+    "label": "Élémental de feu"
+   },
+   "made": 60,
+   "landed": 58,
+   "amount": 0
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "incendie-iii-feu",
+    "label": "Incendie III"
+   },
+   "made": 39,
+   "landed": 37,
+   "amount": 183
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "eruption-volcanique-feu",
+    "label": "Éruption volcanique"
+   },
+   "made": 9,
+   "landed": 3,
+   "amount": 28348
+  },
+  {
+   "act": {
+    "family": "spell",
+    "key": "pluie-de-meteores-i-feu",
+    "label": "Pluie de météores I"
+   },
+   "made": 1,
+   "landed": 1,
+   "amount": 14
+  }
+ ]
+}

@@ -1,0 +1,2219 @@
+[
+ {
+  "race": {
+   "id": 1,
+   "ref": "amazone",
+   "name": "Amazone"
+  },
+  "matchups": [
+   {
+    "race": 1,
+    "made": 47,
+    "taken": 4832
+   },
+   {
+    "race": 15,
+    "made": 57,
+    "taken": 4539
+   },
+   {
+    "race": 3,
+    "made": 31,
+    "taken": 1810
+   },
+   {
+    "race": 9,
+    "made": 47,
+    "taken": 3727
+   },
+   {
+    "race": 11,
+    "made": 50,
+    "taken": 2150
+   },
+   {
+    "race": 6,
+    "made": 33,
+    "taken": 2078
+   },
+   {
+    "race": 2,
+    "made": 13,
+    "taken": 1435
+   },
+   {
+    "race": 10,
+    "made": 20,
+    "taken": 1398
+   },
+   {
+    "race": 7,
+    "made": 21,
+    "taken": 926
+   },
+   {
+    "race": 12,
+    "made": 18,
+    "taken": 443
+   },
+   {
+    "race": 16,
+    "made": 17,
+    "taken": 1259
+   },
+   {
+    "race": 8,
+    "made": 10,
+    "taken": 289
+   },
+   {
+    "race": 4,
+    "made": 13,
+    "taken": 325
+   },
+   {
+    "race": 14,
+    "made": 14,
+    "taken": 1024
+   },
+   {
+    "race": 5,
+    "made": 6,
+    "taken": 203
+   },
+   {
+    "race": 13,
+    "made": 6,
+    "taken": 50
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 69
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 100
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 6
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 228
+   }
+  ],
+  "players": 14,
+  "founded": 23,
+  "values": {
+   "acresLost": 15778,
+   "acresTaken": 26488,
+   "attacksMade": 403,
+   "favouriteAttack": 228,
+   "favouriteSpell": 441,
+   "favouriteTheft": 4542,
+   "goldStolen": 25066009,
+   "killRatio": 0.750285967853269,
+   "repelRate": 0.15151515151515152,
+   "winRate": 0.9354838709677419
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "illumination-lumiere",
+    "label": "Illumination"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 10,
+   "ref": "mort-vivant",
+   "name": "Mort-vivant"
+  },
+  "matchups": [
+   {
+    "race": 3,
+    "made": 41,
+    "taken": 2110
+   },
+   {
+    "race": 11,
+    "made": 27,
+    "taken": 1194
+   },
+   {
+    "race": 9,
+    "made": 16,
+    "taken": 643
+   },
+   {
+    "race": 4,
+    "made": 20,
+    "taken": 660
+   },
+   {
+    "race": 12,
+    "made": 19,
+    "taken": 1061
+   },
+   {
+    "race": 1,
+    "made": 13,
+    "taken": 548
+   },
+   {
+    "race": 8,
+    "made": 16,
+    "taken": 694
+   },
+   {
+    "race": 13,
+    "made": 12,
+    "taken": 696
+   },
+   {
+    "race": 14,
+    "made": 18,
+    "taken": 900
+   },
+   {
+    "race": 2,
+    "made": 16,
+    "taken": 1324
+   },
+   {
+    "race": 10,
+    "made": 10,
+    "taken": 484
+   },
+   {
+    "race": 15,
+    "made": 9,
+    "taken": 493
+   },
+   {
+    "race": 7,
+    "made": 11,
+    "taken": 609
+   },
+   {
+    "race": 6,
+    "made": 5,
+    "taken": 369
+   },
+   {
+    "race": 16,
+    "made": 4,
+    "taken": 245
+   },
+   {
+    "race": 5,
+    "made": 2,
+    "taken": 267
+   }
+  ],
+  "styles": [
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 24
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 1
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 214
+   }
+  ],
+  "players": 6,
+  "founded": 17,
+  "values": {
+   "acresLost": 11908,
+   "acresTaken": 12297,
+   "attacksMade": 239,
+   "favouriteAttack": 214,
+   "favouriteSpell": 113,
+   "favouriteTheft": 455,
+   "goldStolen": 214013,
+   "killRatio": 8.631726374760431,
+   "repelRate": 0.06334841628959276,
+   "winRate": 0.9163179916317992
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "attaque-venimeuse-i-noire",
+    "label": "Attaque venimeuse I"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 11,
+   "ref": "nain",
+   "name": "Nain"
+  },
+  "matchups": [
+   {
+    "race": 11,
+    "made": 43,
+    "taken": 1722
+   },
+   {
+    "race": 14,
+    "made": 23,
+    "taken": 1238
+   },
+   {
+    "race": 12,
+    "made": 29,
+    "taken": 1695
+   },
+   {
+    "race": 1,
+    "made": 9,
+    "taken": 673
+   },
+   {
+    "race": 3,
+    "made": 30,
+    "taken": 1452
+   },
+   {
+    "race": 9,
+    "made": 30,
+    "taken": 1213
+   },
+   {
+    "race": 10,
+    "made": 20,
+    "taken": 1250
+   },
+   {
+    "race": 4,
+    "made": 20,
+    "taken": 720
+   },
+   {
+    "race": 7,
+    "made": 22,
+    "taken": 1267
+   },
+   {
+    "race": 2,
+    "made": 21,
+    "taken": 1081
+   },
+   {
+    "race": 8,
+    "made": 14,
+    "taken": 863
+   },
+   {
+    "race": 15,
+    "made": 8,
+    "taken": 251
+   },
+   {
+    "race": 6,
+    "made": 1,
+    "taken": 47
+   },
+   {
+    "race": 13,
+    "made": 9,
+    "taken": 400
+   },
+   {
+    "race": 16,
+    "made": 5,
+    "taken": 135
+   },
+   {
+    "race": 5,
+    "made": 6,
+    "taken": 187
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 3
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 99
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 11
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 177
+   }
+  ],
+  "players": 21,
+  "founded": 38,
+  "values": {
+   "acresLost": 14947,
+   "acresTaken": 14194,
+   "attacksMade": 290,
+   "favouriteAttack": 177,
+   "favouriteSpell": 243,
+   "favouriteTheft": 4152,
+   "goldStolen": 7349187,
+   "killRatio": 1.2804516991117982,
+   "repelRate": 0.10695187165775401,
+   "winRate": 0.906896551724138
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "inondation-eau",
+    "label": "Inondation"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 12,
+   "ref": "orc",
+   "name": "Orc"
+  },
+  "matchups": [
+   {
+    "race": 4,
+    "made": 42,
+    "taken": 2214
+   },
+   {
+    "race": 3,
+    "made": 37,
+    "taken": 1610
+   },
+   {
+    "race": 9,
+    "made": 19,
+    "taken": 1104
+   },
+   {
+    "race": 11,
+    "made": 31,
+    "taken": 1063
+   },
+   {
+    "race": 12,
+    "made": 26,
+    "taken": 1407
+   },
+   {
+    "race": 14,
+    "made": 25,
+    "taken": 1358
+   },
+   {
+    "race": 10,
+    "made": 17,
+    "taken": 807
+   },
+   {
+    "race": 1,
+    "made": 11,
+    "taken": 330
+   },
+   {
+    "race": 5,
+    "made": 18,
+    "taken": 1153
+   },
+   {
+    "race": 8,
+    "made": 9,
+    "taken": 409
+   },
+   {
+    "race": 13,
+    "made": 8,
+    "taken": 462
+   },
+   {
+    "race": 16,
+    "made": 12,
+    "taken": 355
+   },
+   {
+    "race": 7,
+    "made": 12,
+    "taken": 567
+   },
+   {
+    "race": 2,
+    "made": 8,
+    "taken": 447
+   },
+   {
+    "race": 15,
+    "made": 5,
+    "taken": 240
+   },
+   {
+    "race": 6,
+    "made": 1,
+    "taken": 50
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 11
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 60
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 5
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 205
+   }
+  ],
+  "players": 10,
+  "founded": 22,
+  "values": {
+   "acresLost": 15692,
+   "acresTaken": 13576,
+   "attacksMade": 281,
+   "favouriteAttack": 205,
+   "favouriteSpell": 1006,
+   "favouriteTheft": 2024,
+   "goldStolen": 4480428,
+   "killRatio": 0.66042334701869,
+   "repelRate": 0.05161290322580645,
+   "winRate": 0.9110320284697508
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "famine-noire",
+    "label": "Famine"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 13,
+   "ref": "lycan",
+   "name": "Lycan"
+  },
+  "matchups": [
+   {
+    "race": 9,
+    "made": 8,
+    "taken": 500
+   },
+   {
+    "race": 10,
+    "made": 18,
+    "taken": 611
+   },
+   {
+    "race": 12,
+    "made": 18,
+    "taken": 746
+   },
+   {
+    "race": 8,
+    "made": 12,
+    "taken": 447
+   },
+   {
+    "race": 3,
+    "made": 10,
+    "taken": 255
+   },
+   {
+    "race": 7,
+    "made": 14,
+    "taken": 443
+   },
+   {
+    "race": 13,
+    "made": 10,
+    "taken": 592
+   },
+   {
+    "race": 4,
+    "made": 11,
+    "taken": 393
+   },
+   {
+    "race": 11,
+    "made": 5,
+    "taken": 150
+   },
+   {
+    "race": 1,
+    "made": 7,
+    "taken": 251
+   },
+   {
+    "race": 15,
+    "made": 7,
+    "taken": 110
+   },
+   {
+    "race": 16,
+    "made": 4,
+    "taken": 132
+   },
+   {
+    "race": 2,
+    "made": 7,
+    "taken": 288
+   },
+   {
+    "race": 14,
+    "made": 4,
+    "taken": 72
+   },
+   {
+    "race": 5,
+    "made": 1,
+    "taken": 46
+   }
+  ],
+  "styles": [
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 22
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 1
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 113
+   }
+  ],
+  "players": 4,
+  "founded": 16,
+  "values": {
+   "acresLost": 6013,
+   "acresTaken": 5036,
+   "attacksMade": 136,
+   "favouriteAttack": 113,
+   "favouriteSpell": 94,
+   "favouriteTheft": 967,
+   "goldStolen": 1222132,
+   "killRatio": 0.47044873571714557,
+   "repelRate": 0.058823529411764705,
+   "winRate": 0.9632352941176471
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "incendie-i-feu",
+    "label": "Incendie I"
+   },
+   {
+    "family": "theft",
+    "key": "kidnapping",
+    "label": "Kidnapping"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 14,
+   "ref": "elfe-des-bois",
+   "name": "Elfe des bois"
+  },
+  "matchups": [
+   {
+    "race": 11,
+    "made": 40,
+    "taken": 1715
+   },
+   {
+    "race": 12,
+    "made": 19,
+    "taken": 1143
+   },
+   {
+    "race": 9,
+    "made": 28,
+    "taken": 1250
+   },
+   {
+    "race": 10,
+    "made": 12,
+    "taken": 579
+   },
+   {
+    "race": 3,
+    "made": 19,
+    "taken": 789
+   },
+   {
+    "race": 4,
+    "made": 8,
+    "taken": 405
+   },
+   {
+    "race": 7,
+    "made": 11,
+    "taken": 464
+   },
+   {
+    "race": 1,
+    "made": 2,
+    "taken": 49
+   },
+   {
+    "race": 8,
+    "made": 3,
+    "taken": 173
+   },
+   {
+    "race": 16,
+    "made": 5,
+    "taken": 394
+   },
+   {
+    "race": 2,
+    "made": 4,
+    "taken": 147
+   },
+   {
+    "race": 5,
+    "made": 4,
+    "taken": 115
+   },
+   {
+    "race": 13,
+    "made": 3,
+    "taken": 208
+   },
+   {
+    "race": 15,
+    "made": 3,
+    "taken": 211
+   },
+   {
+    "race": 14,
+    "made": 2,
+    "taken": 109
+   },
+   {
+    "race": 6,
+    "made": 0,
+    "taken": 0
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 6
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 66
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 6
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 85
+   }
+  ],
+  "players": 8,
+  "founded": 24,
+  "values": {
+   "acresLost": 7339,
+   "acresTaken": 7751,
+   "attacksMade": 163,
+   "favouriteAttack": 85,
+   "favouriteSpell": 498,
+   "favouriteTheft": 2676,
+   "goldStolen": 4872369,
+   "killRatio": 1.3317584577714936,
+   "repelRate": 0.06535947712418301,
+   "winRate": 0.8895705521472392
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "illumination-lumiere",
+    "label": "Illumination"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 15,
+   "ref": "malea",
+   "name": "Maléa"
+  },
+  "matchups": [
+   {
+    "race": 1,
+    "made": 14,
+    "taken": 1134
+   },
+   {
+    "race": 9,
+    "made": 27,
+    "taken": 2497
+   },
+   {
+    "race": 11,
+    "made": 13,
+    "taken": 737
+   },
+   {
+    "race": 10,
+    "made": 11,
+    "taken": 959
+   },
+   {
+    "race": 2,
+    "made": 7,
+    "taken": 617
+   },
+   {
+    "race": 4,
+    "made": 10,
+    "taken": 790
+   },
+   {
+    "race": 3,
+    "made": 9,
+    "taken": 573
+   },
+   {
+    "race": 7,
+    "made": 7,
+    "taken": 375
+   },
+   {
+    "race": 13,
+    "made": 4,
+    "taken": 142
+   },
+   {
+    "race": 16,
+    "made": 7,
+    "taken": 409
+   },
+   {
+    "race": 5,
+    "made": 8,
+    "taken": 280
+   },
+   {
+    "race": 12,
+    "made": 3,
+    "taken": 237
+   },
+   {
+    "race": 14,
+    "made": 4,
+    "taken": 125
+   },
+   {
+    "race": 15,
+    "made": 3,
+    "taken": 287
+   },
+   {
+    "race": 6,
+    "made": 0,
+    "taken": 0
+   },
+   {
+    "race": 8,
+    "made": 0,
+    "taken": 0
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 8
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 17
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 6
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 96
+   }
+  ],
+  "players": 7,
+  "founded": 19,
+  "values": {
+   "acresLost": 9632,
+   "acresTaken": 9162,
+   "attacksMade": 127,
+   "favouriteAttack": 96,
+   "favouriteSpell": 92,
+   "favouriteTheft": 820,
+   "goldStolen": 2265939,
+   "killRatio": 1.1472436948543765,
+   "repelRate": 0.045112781954887216,
+   "winRate": 0.9448818897637795
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "sterilisation-terre",
+    "label": "Stérilisation"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 16,
+   "ref": "gobelin",
+   "name": "Gobelin"
+  },
+  "matchups": [
+   {
+    "race": 9,
+    "made": 11,
+    "taken": 855
+   },
+   {
+    "race": 12,
+    "made": 13,
+    "taken": 644
+   },
+   {
+    "race": 1,
+    "made": 7,
+    "taken": 389
+   },
+   {
+    "race": 4,
+    "made": 5,
+    "taken": 251
+   },
+   {
+    "race": 7,
+    "made": 8,
+    "taken": 495
+   },
+   {
+    "race": 3,
+    "made": 11,
+    "taken": 692
+   },
+   {
+    "race": 2,
+    "made": 8,
+    "taken": 620
+   },
+   {
+    "race": 16,
+    "made": 7,
+    "taken": 291
+   },
+   {
+    "race": 11,
+    "made": 8,
+    "taken": 408
+   },
+   {
+    "race": 8,
+    "made": 8,
+    "taken": 402
+   },
+   {
+    "race": 10,
+    "made": 6,
+    "taken": 451
+   },
+   {
+    "race": 13,
+    "made": 6,
+    "taken": 401
+   },
+   {
+    "race": 14,
+    "made": 4,
+    "taken": 340
+   },
+   {
+    "race": 15,
+    "made": 2,
+    "taken": 34
+   },
+   {
+    "race": 5,
+    "made": 1,
+    "taken": 59
+   },
+   {
+    "race": 6,
+    "made": 1,
+    "taken": 114
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 2
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 63
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 1
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 40
+   }
+  ],
+  "players": 5,
+  "founded": 7,
+  "values": {
+   "acresLost": 6311,
+   "acresTaken": 6446,
+   "attacksMade": 106,
+   "favouriteAttack": 63,
+   "favouriteSpell": 137,
+   "favouriteTheft": 1086,
+   "goldStolen": 4087273,
+   "killRatio": 1.6267656909858745,
+   "repelRate": 0.08264462809917356,
+   "winRate": 0.9245283018867925
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "siege",
+    "label": "Siège"
+   },
+   {
+    "family": "spell",
+    "key": "famine-noire",
+    "label": "Famine"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 2,
+   "ref": "centaure",
+   "name": "Centaure"
+  },
+  "matchups": [
+   {
+    "race": 1,
+    "made": 31,
+    "taken": 2579
+   },
+   {
+    "race": 11,
+    "made": 20,
+    "taken": 824
+   },
+   {
+    "race": 2,
+    "made": 18,
+    "taken": 1277
+   },
+   {
+    "race": 9,
+    "made": 18,
+    "taken": 842
+   },
+   {
+    "race": 10,
+    "made": 12,
+    "taken": 562
+   },
+   {
+    "race": 4,
+    "made": 10,
+    "taken": 539
+   },
+   {
+    "race": 3,
+    "made": 8,
+    "taken": 457
+   },
+   {
+    "race": 12,
+    "made": 12,
+    "taken": 551
+   },
+   {
+    "race": 7,
+    "made": 9,
+    "taken": 395
+   },
+   {
+    "race": 5,
+    "made": 3,
+    "taken": 79
+   },
+   {
+    "race": 16,
+    "made": 7,
+    "taken": 320
+   },
+   {
+    "race": 15,
+    "made": 7,
+    "taken": 587
+   },
+   {
+    "race": 13,
+    "made": 2,
+    "taken": 168
+   },
+   {
+    "race": 8,
+    "made": 5,
+    "taken": 221
+   },
+   {
+    "race": 14,
+    "made": 4,
+    "taken": 121
+   },
+   {
+    "race": 6,
+    "made": 0,
+    "taken": 0
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 3
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 37
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 17
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 109
+   }
+  ],
+  "players": 6,
+  "founded": 11,
+  "values": {
+   "acresLost": 10353,
+   "acresTaken": 9522,
+   "attacksMade": 166,
+   "favouriteAttack": 109,
+   "favouriteSpell": 105,
+   "favouriteTheft": 1361,
+   "goldStolen": 3791184,
+   "killRatio": 0.8394948584920314,
+   "repelRate": 0.11494252873563218,
+   "winRate": 0.9216867469879518
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "foudre-en-foret-air",
+    "label": "Foudre en forêt"
+   },
+   {
+    "family": "theft",
+    "key": "kidnapping",
+    "label": "Kidnapping"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 3,
+   "ref": "cyclope",
+   "name": "Cyclope"
+  },
+  "matchups": [
+   {
+    "race": 12,
+    "made": 35,
+    "taken": 1565
+   },
+   {
+    "race": 9,
+    "made": 25,
+    "taken": 1357
+   },
+   {
+    "race": 1,
+    "made": 29,
+    "taken": 1868
+   },
+   {
+    "race": 11,
+    "made": 29,
+    "taken": 1344
+   },
+   {
+    "race": 10,
+    "made": 15,
+    "taken": 892
+   },
+   {
+    "race": 4,
+    "made": 19,
+    "taken": 1365
+   },
+   {
+    "race": 3,
+    "made": 16,
+    "taken": 935
+   },
+   {
+    "race": 14,
+    "made": 8,
+    "taken": 370
+   },
+   {
+    "race": 7,
+    "made": 13,
+    "taken": 776
+   },
+   {
+    "race": 13,
+    "made": 11,
+    "taken": 619
+   },
+   {
+    "race": 2,
+    "made": 12,
+    "taken": 639
+   },
+   {
+    "race": 16,
+    "made": 6,
+    "taken": 352
+   },
+   {
+    "race": 8,
+    "made": 10,
+    "taken": 602
+   },
+   {
+    "race": 15,
+    "made": 2,
+    "taken": 241
+   },
+   {
+    "race": 5,
+    "made": 0,
+    "taken": 0
+   },
+   {
+    "race": 6,
+    "made": 0,
+    "taken": 0
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 15
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 143
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 72
+   }
+  ],
+  "players": 8,
+  "founded": 10,
+  "values": {
+   "acresLost": 15097,
+   "acresTaken": 12925,
+   "attacksMade": 230,
+   "favouriteAttack": 143,
+   "favouriteSpell": 202,
+   "favouriteTheft": 2024,
+   "goldStolen": 5588858,
+   "killRatio": 1.191929375891408,
+   "repelRate": 0.06164383561643835,
+   "winRate": 0.9521739130434783
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "siege",
+    "label": "Siège"
+   },
+   {
+    "family": "spell",
+    "key": "inondation-eau",
+    "label": "Inondation"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 4,
+   "ref": "elfe-noble",
+   "name": "Elfe Noble"
+  },
+  "matchups": [
+   {
+    "race": 12,
+    "made": 31,
+    "taken": 1552
+   },
+   {
+    "race": 11,
+    "made": 22,
+    "taken": 624
+   },
+   {
+    "race": 10,
+    "made": 21,
+    "taken": 636
+   },
+   {
+    "race": 3,
+    "made": 16,
+    "taken": 623
+   },
+   {
+    "race": 9,
+    "made": 11,
+    "taken": 438
+   },
+   {
+    "race": 14,
+    "made": 16,
+    "taken": 590
+   },
+   {
+    "race": 2,
+    "made": 13,
+    "taken": 478
+   },
+   {
+    "race": 7,
+    "made": 8,
+    "taken": 272
+   },
+   {
+    "race": 16,
+    "made": 14,
+    "taken": 667
+   },
+   {
+    "race": 4,
+    "made": 9,
+    "taken": 556
+   },
+   {
+    "race": 1,
+    "made": 4,
+    "taken": 67
+   },
+   {
+    "race": 13,
+    "made": 6,
+    "taken": 331
+   },
+   {
+    "race": 15,
+    "made": 3,
+    "taken": 177
+   },
+   {
+    "race": 6,
+    "made": 3,
+    "taken": 69
+   },
+   {
+    "race": 5,
+    "made": 2,
+    "taken": 48
+   },
+   {
+    "race": 8,
+    "made": 1,
+    "taken": 33
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 12
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 29
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 21
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 118
+   }
+  ],
+  "players": 9,
+  "founded": 28,
+  "values": {
+   "acresLost": 9628,
+   "acresTaken": 7161,
+   "attacksMade": 180,
+   "favouriteAttack": 118,
+   "favouriteSpell": 810,
+   "favouriteTheft": 3796,
+   "goldStolen": 11742154,
+   "killRatio": 1.3089433609404222,
+   "repelRate": 0.058823529411764705,
+   "winRate": 0.9055555555555556
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "illumination-lumiere",
+    "label": "Illumination"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 5,
+   "ref": "elfe-noir",
+   "name": "Elfe Noir"
+  },
+  "matchups": [
+   {
+    "race": 12,
+    "made": 11,
+    "taken": 703
+   },
+   {
+    "race": 9,
+    "made": 9,
+    "taken": 464
+   },
+   {
+    "race": 2,
+    "made": 14,
+    "taken": 353
+   },
+   {
+    "race": 1,
+    "made": 7,
+    "taken": 120
+   },
+   {
+    "race": 11,
+    "made": 6,
+    "taken": 137
+   },
+   {
+    "race": 7,
+    "made": 9,
+    "taken": 393
+   },
+   {
+    "race": 10,
+    "made": 6,
+    "taken": 339
+   },
+   {
+    "race": 14,
+    "made": 4,
+    "taken": 160
+   },
+   {
+    "race": 15,
+    "made": 0,
+    "taken": 0
+   },
+   {
+    "race": 3,
+    "made": 5,
+    "taken": 188
+   },
+   {
+    "race": 4,
+    "made": 3,
+    "taken": 113
+   },
+   {
+    "race": 13,
+    "made": 2,
+    "taken": 83
+   },
+   {
+    "race": 16,
+    "made": 2,
+    "taken": 77
+   },
+   {
+    "race": 5,
+    "made": 1,
+    "taken": 5
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 3
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 4
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 26
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 46
+   }
+  ],
+  "players": 2,
+  "founded": 8,
+  "values": {
+   "acresLost": 3283,
+   "acresTaken": 3135,
+   "attacksMade": 79,
+   "favouriteAttack": 46,
+   "favouriteSpell": 339,
+   "favouriteTheft": 1401,
+   "goldStolen": 3080554,
+   "killRatio": 1.1386272782708855,
+   "repelRate": 0.05714285714285714,
+   "winRate": 0.8481012658227848
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "famine-noire",
+    "label": "Famine"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 6,
+   "ref": "gargouille",
+   "name": "Gargouille"
+  },
+  "matchups": [
+   {
+    "race": 1,
+    "made": 19,
+    "taken": 1363
+   },
+   {
+    "race": 11,
+    "made": 19,
+    "taken": 625
+   },
+   {
+    "race": 9,
+    "made": 6,
+    "taken": 197
+   },
+   {
+    "race": 10,
+    "made": 7,
+    "taken": 504
+   },
+   {
+    "race": 4,
+    "made": 3,
+    "taken": 117
+   },
+   {
+    "race": 2,
+    "made": 5,
+    "taken": 574
+   },
+   {
+    "race": 7,
+    "made": 1,
+    "taken": 22
+   },
+   {
+    "race": 12,
+    "made": 4,
+    "taken": 233
+   },
+   {
+    "race": 8,
+    "made": 4,
+    "taken": 82
+   },
+   {
+    "race": 15,
+    "made": 3,
+    "taken": 192
+   },
+   {
+    "race": 3,
+    "made": 2,
+    "taken": 184
+   },
+   {
+    "race": 6,
+    "made": 1,
+    "taken": 28
+   },
+   {
+    "race": 14,
+    "made": 2,
+    "taken": 63
+   },
+   {
+    "race": 16,
+    "made": 1,
+    "taken": 123
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 10
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 12
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 9
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 46
+   }
+  ],
+  "players": 4,
+  "founded": 7,
+  "values": {
+   "acresLost": 3115,
+   "acresTaken": 4307,
+   "attacksMade": 77,
+   "favouriteAttack": 46,
+   "favouriteSpell": 86,
+   "favouriteTheft": 1048,
+   "goldStolen": 6951569,
+   "killRatio": 0.7083774650728805,
+   "repelRate": 0.23333333333333334,
+   "winRate": 0.8571428571428571
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "foudre-en-foret-air",
+    "label": "Foudre en forêt"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 7,
+   "ref": "genie",
+   "name": "Génie"
+  },
+  "matchups": [
+   {
+    "race": 11,
+    "made": 20,
+    "taken": 678
+   },
+   {
+    "race": 9,
+    "made": 17,
+    "taken": 608
+   },
+   {
+    "race": 1,
+    "made": 9,
+    "taken": 384
+   },
+   {
+    "race": 3,
+    "made": 10,
+    "taken": 461
+   },
+   {
+    "race": 12,
+    "made": 11,
+    "taken": 456
+   },
+   {
+    "race": 4,
+    "made": 13,
+    "taken": 552
+   },
+   {
+    "race": 13,
+    "made": 7,
+    "taken": 233
+   },
+   {
+    "race": 2,
+    "made": 10,
+    "taken": 378
+   },
+   {
+    "race": 16,
+    "made": 10,
+    "taken": 567
+   },
+   {
+    "race": 10,
+    "made": 6,
+    "taken": 139
+   },
+   {
+    "race": 14,
+    "made": 6,
+    "taken": 169
+   },
+   {
+    "race": 7,
+    "made": 6,
+    "taken": 247
+   },
+   {
+    "race": 8,
+    "made": 6,
+    "taken": 189
+   },
+   {
+    "race": 5,
+    "made": 2,
+    "taken": 95
+   },
+   {
+    "race": 15,
+    "made": 4,
+    "taken": 273
+   },
+   {
+    "race": 6,
+    "made": 4,
+    "taken": 0
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 6
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 117
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 18
+   }
+  ],
+  "players": 8,
+  "founded": 20,
+  "values": {
+   "acresLost": 8309,
+   "acresTaken": 5429,
+   "attacksMade": 141,
+   "favouriteAttack": 117,
+   "favouriteSpell": 412,
+   "favouriteTheft": 1067,
+   "goldStolen": 2096995,
+   "killRatio": 1.0663620051586857,
+   "repelRate": 0.056179775280898875,
+   "winRate": 0.8794326241134752
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "mageVoleur",
+    "label": "Mage-voleur"
+   },
+   {
+    "family": "spell",
+    "key": "foudre-en-foret-air",
+    "label": "Foudre en forêt"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 8,
+   "ref": "hobbit",
+   "name": "Hobbit"
+  },
+  "matchups": [
+   {
+    "race": 11,
+    "made": 18,
+    "taken": 498
+   },
+   {
+    "race": 10,
+    "made": 14,
+    "taken": 630
+   },
+   {
+    "race": 12,
+    "made": 17,
+    "taken": 491
+   },
+   {
+    "race": 13,
+    "made": 10,
+    "taken": 444
+   },
+   {
+    "race": 1,
+    "made": 9,
+    "taken": 204
+   },
+   {
+    "race": 3,
+    "made": 5,
+    "taken": 222
+   },
+   {
+    "race": 9,
+    "made": 9,
+    "taken": 278
+   },
+   {
+    "race": 7,
+    "made": 6,
+    "taken": 192
+   },
+   {
+    "race": 16,
+    "made": 4,
+    "taken": 131
+   },
+   {
+    "race": 14,
+    "made": 8,
+    "taken": 291
+   },
+   {
+    "race": 2,
+    "made": 3,
+    "taken": 53
+   },
+   {
+    "race": 6,
+    "made": 0,
+    "taken": 0
+   },
+   {
+    "race": 4,
+    "made": 2,
+    "taken": 103
+   },
+   {
+    "race": 8,
+    "made": 1,
+    "taken": 1
+   },
+   {
+    "race": 15,
+    "made": 1,
+    "taken": 75
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 18
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 23
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 66
+   }
+  ],
+  "players": 4,
+  "founded": 6,
+  "values": {
+   "acresLost": 4587,
+   "acresTaken": 3613,
+   "attacksMade": 107,
+   "favouriteAttack": 66,
+   "favouriteSpell": 447,
+   "favouriteTheft": 2622,
+   "goldStolen": 27832355,
+   "killRatio": 0.9214205186020293,
+   "repelRate": 0.07692307692307693,
+   "winRate": 0.9439252336448598
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "illumination-lumiere",
+    "label": "Illumination"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ },
+ {
+  "race": {
+   "id": 9,
+   "ref": "humain",
+   "name": "Humain"
+  },
+  "matchups": [
+   {
+    "race": 3,
+    "made": 42,
+    "taken": 2670
+   },
+   {
+    "race": 12,
+    "made": 44,
+    "taken": 2617
+   },
+   {
+    "race": 1,
+    "made": 13,
+    "taken": 853
+   },
+   {
+    "race": 11,
+    "made": 23,
+    "taken": 940
+   },
+   {
+    "race": 15,
+    "made": 19,
+    "taken": 1868
+   },
+   {
+    "race": 9,
+    "made": 22,
+    "taken": 1193
+   },
+   {
+    "race": 10,
+    "made": 26,
+    "taken": 1601
+   },
+   {
+    "race": 14,
+    "made": 11,
+    "taken": 294
+   },
+   {
+    "race": 7,
+    "made": 20,
+    "taken": 776
+   },
+   {
+    "race": 2,
+    "made": 15,
+    "taken": 564
+   },
+   {
+    "race": 13,
+    "made": 23,
+    "taken": 1137
+   },
+   {
+    "race": 4,
+    "made": 16,
+    "taken": 408
+   },
+   {
+    "race": 16,
+    "made": 16,
+    "taken": 742
+   },
+   {
+    "race": 5,
+    "made": 16,
+    "taken": 719
+   },
+   {
+    "race": 6,
+    "made": 11,
+    "taken": 352
+   },
+   {
+    "race": 8,
+    "made": 5,
+    "taken": 137
+   }
+  ],
+  "styles": [
+   {
+    "key": "raid",
+    "label": "Raid",
+    "made": 20
+   },
+   {
+    "key": "siege",
+    "label": "Siège",
+    "made": 71
+   },
+   {
+    "key": "mageVoleur",
+    "label": "Mage-voleur",
+    "made": 6
+   },
+   {
+    "key": "traditionnelle",
+    "label": "Traditionelle",
+    "made": 225
+   }
+  ],
+  "players": 15,
+  "founded": 31,
+  "values": {
+   "acresLost": 17370,
+   "acresTaken": 16871,
+   "attacksMade": 322,
+   "favouriteAttack": 225,
+   "favouriteSpell": 132,
+   "favouriteTheft": 4296,
+   "goldStolen": 12943217,
+   "killRatio": 1.064410060039749,
+   "repelRate": 0.10231023102310231,
+   "winRate": 0.9006211180124224
+  },
+  "favourites": [
+   {
+    "family": "attack",
+    "key": "traditionnelle",
+    "label": "Traditionelle"
+   },
+   {
+    "family": "spell",
+    "key": "illumination-lumiere",
+    "label": "Illumination"
+   },
+   {
+    "family": "theft",
+    "key": "coffres",
+    "label": "Vol des coffres"
+   }
+  ]
+ }
+]

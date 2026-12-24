@@ -1,0 +1,407 @@
+[
+ {
+  "board": "royaume-vic",
+  "titre": "Statistique sur les royaumes",
+  "colonnes": [
+   {
+    "cle": "kingdomName",
+    "entete": "Nom"
+   },
+   {
+    "cle": "address",
+    "entete": "Localisation"
+   },
+   {
+    "cle": "acresGained",
+    "entete": "Acres gagnés"
+   },
+   {
+    "cle": "acresLost",
+    "entete": "Acres perdus"
+   },
+   {
+    "cle": "differential",
+    "entete": "Différentiel"
+   },
+   {
+    "cle": "victories",
+    "entete": "Victoires"
+   },
+   {
+    "cle": "defeats",
+    "entete": "Défaites"
+   },
+   {
+    "cle": "winRate",
+    "entete": "Ratio"
+   }
+  ],
+  "tri": "victories",
+  "lignes": [
+   {
+    "position": 1,
+    "id": "2:7",
+    "valeurs": [
+     "Les Vrais",
+     "2:7",
+     8455,
+     11636,
+     -3181,
+     7,
+     1,
+     0.88
+    ]
+   },
+   {
+    "position": 1,
+    "id": "1:8",
+    "valeurs": [
+     "Pot8to",
+     "1:8",
+     14015,
+     5986,
+     8029,
+     7,
+     0,
+     1
+    ]
+   },
+   {
+    "position": 1,
+    "id": "1:4",
+    "valeurs": [
+     "Royaume de la mort",
+     "1:4",
+     19943,
+     19470,
+     473,
+     7,
+     4,
+     0.64
+    ]
+   },
+   {
+    "position": 4,
+    "id": "1:9",
+    "valeurs": [
+     "The New Birth",
+     "1:9",
+     8501,
+     9618,
+     -1117,
+     6,
+     2,
+     0.75
+    ]
+   },
+   {
+    "position": 5,
+    "id": "1:10",
+    "valeurs": [
+     "Les boulangers",
+     "1:10",
+     8005,
+     9324,
+     -1319,
+     5,
+     3,
+     0.63
+    ]
+   },
+   {
+    "position": 6,
+    "id": "2:2",
+    "valeurs": [
+     "Le sanctuaire II",
+     "2:2",
+     17238,
+     18050,
+     -812,
+     4,
+     5,
+     0.44
+    ]
+   },
+   {
+    "position": 6,
+    "id": "2:10",
+    "valeurs": [
+     "Les Frères et cie",
+     "2:10",
+     11810,
+     10884,
+     926,
+     4,
+     3,
+     0.57
+    ]
+   },
+   {
+    "position": 6,
+    "id": "1:1",
+    "valeurs": [
+     "The One",
+     "1:1",
+     8057,
+     8166,
+     -109,
+     4,
+     6,
+     0.4
+    ]
+   },
+   {
+    "position": 9,
+    "id": "1:11",
+    "valeurs": [
+     "La Vallée des Anciens",
+     "1:11",
+     2999,
+     2795,
+     204,
+     3,
+     0,
+     1
+    ]
+   },
+   {
+    "position": 9,
+    "id": "2:8",
+    "valeurs": [
+     "Les Cinq Bannières",
+     "2:8",
+     8867,
+     11412,
+     -2545,
+     3,
+     8,
+     0.27
+    ]
+   },
+   {
+    "position": 9,
+    "id": "1:6",
+    "valeurs": [
+     "The Bad Boys",
+     "1:6",
+     9810,
+     9199,
+     611,
+     3,
+     6,
+     0.33
+    ]
+   },
+   {
+    "position": 12,
+    "id": "2:5",
+    "valeurs": [
+     "Le Pacte",
+     "2:5",
+     6842,
+     6888,
+     -46,
+     2,
+     4,
+     0.33
+    ]
+   },
+   {
+    "position": 12,
+    "id": "2:3",
+    "valeurs": [
+     "Les vas nu pieds",
+     "2:3",
+     1750,
+     1667,
+     83,
+     2,
+     2,
+     0.5
+    ]
+   },
+   {
+    "position": 12,
+    "id": "1:7",
+    "valeurs": [
+     "Pipi-Caca-Couilles",
+     "1:7",
+     5561,
+     6564,
+     -1003,
+     2,
+     4,
+     0.33
+    ]
+   },
+   {
+    "position": 15,
+    "id": "2:11",
+    "valeurs": [
+     "Awasaki aharoura",
+     "2:11",
+     2590,
+     2334,
+     256,
+     1,
+     0,
+     1
+    ]
+   },
+   {
+    "position": 15,
+    "id": "1:2",
+    "valeurs": [
+     "Le Royaume du Haut-Boc",
+     "1:2",
+     1335,
+     1755,
+     -420,
+     1,
+     1,
+     0.5
+    ]
+   },
+   {
+    "position": 15,
+    "id": "2:1",
+    "valeurs": [
+     "Les déserteurs",
+     "2:1",
+     3763,
+     3650,
+     113,
+     1,
+     1,
+     0.5
+    ]
+   },
+   {
+    "position": 15,
+    "id": "2:6",
+    "valeurs": [
+     "Les lAte stArteR",
+     "2:6",
+     3695,
+     3075,
+     620,
+     1,
+     3,
+     0.25
+    ]
+   },
+   {
+    "position": 15,
+    "id": "2:12",
+    "valeurs": [
+     "L’alliance Erebor-Rohan",
+     "2:12",
+     2203,
+     1956,
+     247,
+     1,
+     2,
+     0.33
+    ]
+   },
+   {
+    "position": 20,
+    "id": "1:13",
+    "valeurs": [
+     "",
+     "1:13",
+     263,
+     124,
+     139,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "position": 20,
+    "id": "1:5",
+    "valeurs": [
+     "Agent du Chaos",
+     "1:5",
+     1560,
+     998,
+     562,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "position": 20,
+    "id": "2:4",
+    "valeurs": [
+     "Gargantua-sur-Pierre",
+     "2:4",
+     2244,
+     3486,
+     -1242,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "position": 20,
+    "id": "2:9",
+    "valeurs": [
+     "Le Jeu",
+     "2:9",
+     3442,
+     2820,
+     622,
+     0,
+     3,
+     0
+    ]
+   },
+   {
+    "position": 20,
+    "id": "1:12",
+    "valeurs": [
+     "Le Royaume de Forsena",
+     "1:12",
+     1247,
+     1142,
+     105,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "position": 20,
+    "id": "2:13",
+    "valeurs": [
+     "Les Durs",
+     "2:13",
+     504,
+     720,
+     -216,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "position": 20,
+    "id": "1:3",
+    "valeurs": [
+     "Les tueurs d’ennemis",
+     "1:3",
+     2432,
+     2919,
+     -487,
+     0,
+     1,
+     0
+    ]
+   }
+  ]
+ }
+]

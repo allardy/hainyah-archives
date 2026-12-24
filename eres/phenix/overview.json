@@ -1,0 +1,2513 @@
+{
+ "name": "Ère du Phénix",
+ "slug": "phenix",
+ "cutoffDay": 1933,
+ "minimums": {
+  "attacksMade": 20,
+  "attacksSuffered": 20,
+  "spellsCast": 50,
+  "ownSpellsCast": 50,
+  "thefts": 100,
+  "theftsSuffered": 50,
+  "spyingMade": 50,
+  "orders": 100,
+  "tavernBets": 5
+ },
+ "dates": [
+  [
+   0,
+   "2026-10-01"
+  ],
+  [
+   13,
+   "2026-10-02"
+  ],
+  [
+   37,
+   "2026-10-03"
+  ],
+  [
+   61,
+   "2026-10-04"
+  ],
+  [
+   85,
+   "2026-10-05"
+  ],
+  [
+   109,
+   "2026-10-06"
+  ],
+  [
+   133,
+   "2026-10-07"
+  ],
+  [
+   157,
+   "2026-10-08"
+  ],
+  [
+   181,
+   "2026-10-09"
+  ],
+  [
+   205,
+   "2026-10-10"
+  ],
+  [
+   229,
+   "2026-10-11"
+  ],
+  [
+   253,
+   "2026-10-12"
+  ],
+  [
+   277,
+   "2026-10-13"
+  ],
+  [
+   301,
+   "2026-10-14"
+  ],
+  [
+   325,
+   "2026-10-15"
+  ],
+  [
+   349,
+   "2026-10-16"
+  ],
+  [
+   373,
+   "2026-10-17"
+  ],
+  [
+   397,
+   "2026-10-18"
+  ],
+  [
+   421,
+   "2026-10-19"
+  ],
+  [
+   445,
+   "2026-10-20"
+  ],
+  [
+   469,
+   "2026-10-21"
+  ],
+  [
+   493,
+   "2026-10-22"
+  ],
+  [
+   517,
+   "2026-10-23"
+  ],
+  [
+   541,
+   "2026-10-24"
+  ],
+  [
+   565,
+   "2026-10-25"
+  ],
+  [
+   589,
+   "2026-10-26"
+  ],
+  [
+   613,
+   "2026-10-27"
+  ],
+  [
+   637,
+   "2026-10-28"
+  ],
+  [
+   661,
+   "2026-10-29"
+  ],
+  [
+   685,
+   "2026-10-30"
+  ],
+  [
+   709,
+   "2026-10-31"
+  ],
+  [
+   733,
+   "2026-11-01"
+  ],
+  [
+   758,
+   "2026-11-02"
+  ],
+  [
+   782,
+   "2026-11-03"
+  ],
+  [
+   806,
+   "2026-11-04"
+  ],
+  [
+   830,
+   "2026-11-05"
+  ],
+  [
+   854,
+   "2026-11-06"
+  ],
+  [
+   878,
+   "2026-11-07"
+  ],
+  [
+   902,
+   "2026-11-08"
+  ],
+  [
+   926,
+   "2026-11-09"
+  ],
+  [
+   950,
+   "2026-11-10"
+  ],
+  [
+   974,
+   "2026-11-11"
+  ],
+  [
+   998,
+   "2026-11-12"
+  ],
+  [
+   1022,
+   "2026-11-13"
+  ],
+  [
+   1046,
+   "2026-11-14"
+  ],
+  [
+   1070,
+   "2026-11-15"
+  ],
+  [
+   1094,
+   "2026-11-16"
+  ],
+  [
+   1118,
+   "2026-11-17"
+  ],
+  [
+   1142,
+   "2026-11-18"
+  ],
+  [
+   1166,
+   "2026-11-19"
+  ],
+  [
+   1190,
+   "2026-11-20"
+  ],
+  [
+   1214,
+   "2026-11-21"
+  ],
+  [
+   1238,
+   "2026-11-22"
+  ],
+  [
+   1262,
+   "2026-11-23"
+  ],
+  [
+   1286,
+   "2026-11-24"
+  ],
+  [
+   1310,
+   "2026-11-25"
+  ],
+  [
+   1334,
+   "2026-11-26"
+  ],
+  [
+   1358,
+   "2026-11-27"
+  ],
+  [
+   1382,
+   "2026-11-28"
+  ],
+  [
+   1406,
+   "2026-11-29"
+  ],
+  [
+   1430,
+   "2026-11-30"
+  ],
+  [
+   1454,
+   "2026-12-01"
+  ],
+  [
+   1478,
+   "2026-12-02"
+  ],
+  [
+   1502,
+   "2026-12-03"
+  ],
+  [
+   1526,
+   "2026-12-04"
+  ],
+  [
+   1550,
+   "2026-12-05"
+  ],
+  [
+   1574,
+   "2026-12-06"
+  ],
+  [
+   1598,
+   "2026-12-07"
+  ],
+  [
+   1622,
+   "2026-12-08"
+  ],
+  [
+   1646,
+   "2026-12-09"
+  ],
+  [
+   1670,
+   "2026-12-10"
+  ],
+  [
+   1694,
+   "2026-12-11"
+  ],
+  [
+   1718,
+   "2026-12-12"
+  ],
+  [
+   1742,
+   "2026-12-13"
+  ],
+  [
+   1766,
+   "2026-12-14"
+  ],
+  [
+   1790,
+   "2026-12-15"
+  ],
+  [
+   1814,
+   "2026-12-16"
+  ],
+  [
+   1838,
+   "2026-12-17"
+  ],
+  [
+   1862,
+   "2026-12-18"
+  ],
+  [
+   1886,
+   "2026-12-19"
+  ],
+  [
+   1910,
+   "2026-12-20"
+  ]
+ ],
+ "lordships": [
+  {
+   "kind": "lordship",
+   "id": "lord_01M82G16CAC196S1",
+   "name": "34TH Poseidon",
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "kingdom": "Les tueurs d’ennemis"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SJ2Q03R0YAMV",
+   "name": "Aarklash",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "Les Vrais"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9PCQP5SJ4J996",
+   "name": "Achnebede",
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "kingdom": "Le Jeu"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01MA8N3Q5T968P4R",
+   "name": "Afiore",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7GRN9HV4HFQRT",
+   "name": "Ageris",
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "kingdom": "Les vas nu pieds"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3WESQ15FRA248",
+   "name": "Alqualonde",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Les Vrais"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7H0Q9KFDW12NH",
+   "name": "Ambaria",
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "kingdom": "Les vas nu pieds"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7EREA5ZSWFB6M",
+   "name": "Angriff",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Awasaki aharoura"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9C2MYYD6W7DGH",
+   "name": "Arkanoide",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Le Royaume du Haut-Boc"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7HCCCR4CXA7DP",
+   "name": "Armorika",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Les lAte stArteR"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7JQ926SCE66ST",
+   "name": "AshenOne",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "La Vallée des Anciens"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M8Z9S17DPTKJ0B",
+   "name": "AUX FEUX LES POMPIERS",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": "1:13"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M86KFKKTKWVZK9",
+   "name": "Azul",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": "Les vas nu pieds"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7E758FY1BDGEY",
+   "name": "Azzylamina",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Les déserteurs"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SRAYP133X7GZ",
+   "name": "Baldo-au-gré-du-vent",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "Les Cinq Bannières"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9RFSPWGJDHT42",
+   "name": "Belleterre",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "Le Jeu"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7EYP46MSTYYZ3",
+   "name": "Bito",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "Gargantua-sur-Pierre"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4MC9AXFQCPC3K",
+   "name": "Black Citadel",
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "kingdom": "The New Birth"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M8W6CWTPFNMK9R",
+   "name": "Bonies",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Le Royaume du Haut-Boc"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7MYM74QSMA98B",
+   "name": "BonSwag",
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "kingdom": "La Vallée des Anciens"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SVG55NP41H5B",
+   "name": "Borthuria",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": "Les Frères et cie"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4VCBR5JEF5FA3",
+   "name": "Casa Genius",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": "The New Birth"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T2REWVBGPY9S",
+   "name": "Cerberus",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Royaume de la mort"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7KZ2KJ2QTVRGJ",
+   "name": "Clos-des-Girolles",
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "kingdom": "Le Royaume du Haut-Boc"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3YGJBWEQGXCG4",
+   "name": "Couilles-sur-mer",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Gargantua-sur-Pierre"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9B7MR81SSPXJ9",
+   "name": "Cowland",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "Awasaki aharoura"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7Q19DJQ269DSC",
+   "name": "Daddygroot",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "Les lAte stArteR"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SQFZW3NXVJ8A",
+   "name": "Dark Phoenix",
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "kingdom": "Les Cinq Bannières"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7RGXTMRD5KNJN",
+   "name": "DARKSIDE",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "Les lAte stArteR"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T0QC3VXEBT7C",
+   "name": "Disciple Of Death",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": "Les déserteurs"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3X2HXT8TSTH7Y",
+   "name": "Domaine des dieux",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "The One"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3Z32269DCWY9A",
+   "name": "Dragon Lair",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Le Royaume de Forsena"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M678ZR98YGVYJB",
+   "name": "EckmulKingdom",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Les déserteurs"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T64TZGTNEKJ8",
+   "name": "Elcyclodindent",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "The One"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T9BNQ80RQPPX",
+   "name": "Eldenhall",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3TDFRQ7MT9EXP",
+   "name": "Eldoria",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Les Frères et cie"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SMXGECX3ZEEY",
+   "name": "Enma-o",
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "kingdom": "Royaume de la mort"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3VXDR7SAYJFS1",
+   "name": "Erebor",
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "kingdom": "Les boulangers"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T4RADDQV8T86",
+   "name": "Eternal Forest",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "Les boulangers"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7PH7YXE5YBY4W",
+   "name": "Fangebourg",
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M8PXD2HTM3BJ07",
+   "name": "Farador",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Le Royaume de Forsena"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4VVWQFAMGDBKR",
+   "name": "Faradora",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "Le Pacte"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M6PQ3CNA6TW6EY",
+   "name": "Ferron",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Le Royaume de Forsena"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M91TMXQTD8Y4SN",
+   "name": "Fiendlord Castle",
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "kingdom": "Le Royaume du Haut-Boc"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7KF0MHXJB2YCG",
+   "name": "Fm4sse",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "L’alliance Erebor-Rohan"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SK8ZAAYNXS5K",
+   "name": "Frakiland",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Les Vrais"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4BNMB8YWJV7VH",
+   "name": "Galzadar",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Le Pacte"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M8J6VKR8Z079QK",
+   "name": "Globco International",
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7H7SGMT8JJFPG",
+   "name": "Hellway",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "La Vallée des Anciens"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9VMT71ABGQN19",
+   "name": "IHateDuriel",
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "kingdom": "1:13"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SJJ35GWXJFY3",
+   "name": "Iranor",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "The One"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SSPECP29WA2Q",
+   "name": "Itak",
+   "race": {
+    "id": 5,
+    "ref": "elfe-noir",
+    "name": "Elfe Noir"
+   },
+   "kingdom": "Agent du Chaos"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7H7WGM0SPN6W5",
+   "name": "Jérusalem",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "La Vallée des Anciens"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SK4TANRSHXZF",
+   "name": "Jetdail-sur-colline",
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "kingdom": "Les Cinq Bannières"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T8MWKAB6JS66",
+   "name": "Kirkland",
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "kingdom": "Les déserteurs"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4BJQB19EPTSH9",
+   "name": "Krayzee Town",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Les Frères et cie"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M49901MMRCBJXM",
+   "name": "L’uniyeux",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "Pipi-Caca-Couilles"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3TTR3MNH1RMAB",
+   "name": "La cité des Dragons",
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "kingdom": "Le sanctuaire II"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3WM1SA75SWM2V",
+   "name": "Land H",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": "Le Pacte"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3TA5BPSRSFNX8",
+   "name": "Le CiMeTièRe D’EléPhAnTs",
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "kingdom": "Les boulangers"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M44GFPT377N37P",
+   "name": "Le Gobelin",
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "kingdom": "Les Frères et cie"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M789MXECX2BS98",
+   "name": "Le Potvin",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4CMRPE7GT6X3Q",
+   "name": "LeBrun",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "The One"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3THZYA3ESCMR9",
+   "name": "Légendaire",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "Les Cinq Bannières"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7MS2KGB8BZ85S",
+   "name": "Les terres de Bourgogne",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": "Les tueurs d’ennemis"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7FC9487J3J6VH",
+   "name": "Les Terres de Breizh",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "L’alliance Erebor-Rohan"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7MT46ARAMHBX8",
+   "name": "Lulu1er",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "Awasaki aharoura"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7QJ8WWZDC73ZY",
+   "name": "Manx",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Le Royaume du Haut-Boc"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3W2KJ425HXVKX",
+   "name": "McFly",
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "kingdom": "Le sanctuaire II"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3TJ6DTDHHAD4E",
+   "name": "Meridias",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": "Les boulangers"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9RGRK4C084MEY",
+   "name": "Mikexes",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Le Jeu"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7G52SZQX5S6N1",
+   "name": "Mithrandir",
+   "race": {
+    "id": 7,
+    "ref": "genie",
+    "name": "Génie"
+   },
+   "kingdom": "La Vallée des Anciens"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7JQSP79D7AD1D",
+   "name": "MODMP",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4YK1S1512W2B7",
+   "name": "Monsieur",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": "The Bad Boys"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7FN70AGAHSRWY",
+   "name": "Moork",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Le Royaume de Forsena"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7JS6KFQ60ZE3R",
+   "name": "Mulf",
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "kingdom": "Le Jeu"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9TP2SXMZ3V8DX",
+   "name": "Mumble",
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SGSAFDD0DD1Z",
+   "name": "Myrkull",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "Le sanctuaire II"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M5324RKTAM3DHB",
+   "name": "Mysteri Land",
+   "race": {
+    "id": 13,
+    "ref": "lycan",
+    "name": "Lycan"
+   },
+   "kingdom": "Les Vrais"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7ENVM2Z24XZSH",
+   "name": "New Almekia",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Le Royaume de Forsena"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M5MA1MNEJHQRK7",
+   "name": "Nezthsa",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": "The New Birth"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3VS41N7ZEBMT8",
+   "name": "Nil Tahak",
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "kingdom": "1:13"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3VJPJTSMB73NC",
+   "name": "Nogard",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": "Les déserteurs"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M8MS9SRWG2PKMQ",
+   "name": "NudistLand",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": "Les Durs"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7E866Z29M64SP",
+   "name": "Oakenshield",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "L’alliance Erebor-Rohan"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01MA5FRVXVAD1KD1",
+   "name": "Odiirnn’s graveyard",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7FWWX1MDZQGXT",
+   "name": "Orc-Hestral",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "Les tueurs d’ennemis"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3W245D4MFWJ46",
+   "name": "Osiris",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Royaume de la mort"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9VXF7YS7THH65",
+   "name": "Palisaden",
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4B0TY5YRXM5WR",
+   "name": "Pano",
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "kingdom": "Le Pacte"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M6BV9GGPX8F516",
+   "name": "Patoush",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Le sanctuaire II"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M8N5N81VSA6NK5",
+   "name": "Pátzcuaro",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Awasaki aharoura"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M8YJ88NKEYARVH",
+   "name": "Pdfh",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "1:13"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01MA5NS7WZPKBMP9",
+   "name": "PerymalSector",
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7FRBJPA6B4W1A",
+   "name": "petitpoisvert22",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "Les tueurs d’ennemis"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4197Q5268RDDZ",
+   "name": "PIPIvillage",
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M40S5EKR0YJANF",
+   "name": "Pocheton-sur-mer",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Pipi-Caca-Couilles"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4A063VPX800CJ",
+   "name": "PoopFiefdom",
+   "race": {
+    "id": 16,
+    "ref": "gobelin",
+    "name": "Gobelin"
+   },
+   "kingdom": "Pipi-Caca-Couilles"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3WD4J2C9WMV4Q",
+   "name": "Pot8to Doubleb8ked",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Pot8to"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3W13MK0RD6ZPQ",
+   "name": "Pot8to Old Dutch",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Pot8to"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3W7ZSQ4DHV542",
+   "name": "Pot8to Ruffles",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Pot8to"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3W1VMAV2S56DR",
+   "name": "Pot8to sad de chips",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Pot8to"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3W24H06ACYQQY",
+   "name": "Pot8to Tom8to",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Pot8to"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SK2WQYMZ60GN",
+   "name": "Pulsar",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Les Vrais"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SHT0822ZEA24",
+   "name": "R4zor",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Les Cinq Bannières"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7K31CHY1BC5BJ",
+   "name": "Rider94",
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "kingdom": "Les vas nu pieds"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4V24HWYFJX0W3",
+   "name": "Rydder",
+   "race": {
+    "id": 2,
+    "ref": "centaure",
+    "name": "Centaure"
+   },
+   "kingdom": "The New Birth"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3WTPWY3V6GYJB",
+   "name": "Sable de mer",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": "The Bad Boys"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7EAYEFV7WJRSC",
+   "name": "Saint-Goerge",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "L’alliance Erebor-Rohan"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M42BMG1KHQYKJC",
+   "name": "Seigneurie de Lafontaine",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "The Bad Boys"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3W1X9Z3HMKQ11",
+   "name": "Seth",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "Royaume de la mort"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7MXTK0CW7KQ1K",
+   "name": "SmexyTrio",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Le Jeu"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9TV7TKX77MN0E",
+   "name": "StormWind",
+   "race": {
+    "id": 14,
+    "ref": "elfe-des-bois",
+    "name": "Elfe des bois"
+   },
+   "kingdom": null
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4KFB5V9B1CA5F",
+   "name": "Targaryen",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Le Pacte"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T2NHX7GZJFJB",
+   "name": "Terre Sauvage",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "Les tueurs d’ennemis"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3SN0QK7V80F7A",
+   "name": "Terres du Dragon",
+   "race": {
+    "id": 12,
+    "ref": "orc",
+    "name": "Orc"
+   },
+   "kingdom": "The One"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7KE21TK979TD0",
+   "name": "TerreurCom",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "L’alliance Erebor-Rohan"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7FW3KE09CF7DW",
+   "name": "Testeur",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Les lAte stArteR"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M4SC8MEHMX45G6",
+   "name": "The Element",
+   "race": {
+    "id": 3,
+    "ref": "cyclope",
+    "name": "Cyclope"
+   },
+   "kingdom": "The New Birth"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3TK50ZN5A88YS",
+   "name": "The End",
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "kingdom": "Le sanctuaire II"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3TKG6G13JTAY1",
+   "name": "The Old Forest",
+   "race": {
+    "id": 6,
+    "ref": "gargouille",
+    "name": "Gargouille"
+   },
+   "kingdom": "Gargantua-sur-Pierre"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7REF8VDMTYEQ5",
+   "name": "The reBirth LegIon",
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "kingdom": "Les lAte stArteR"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3TJW3T2NENVYR",
+   "name": "Thornvale",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Les Frères et cie"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9EPY36JHR6GWH",
+   "name": "Topper",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "Les Durs"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7Y305DZ9ZCJ1G",
+   "name": "TurboShaft",
+   "race": {
+    "id": 1,
+    "ref": "amazone",
+    "name": "Amazone"
+   },
+   "kingdom": "1:13"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3T9MXMGT4TCNR",
+   "name": "Warnar",
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "kingdom": "The Bad Boys"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M3VT85SBRQAX27",
+   "name": "Yama",
+   "race": {
+    "id": 10,
+    "ref": "mort-vivant",
+    "name": "Mort-vivant"
+   },
+   "kingdom": "Royaume de la mort"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7GN6VAMTEGR8C",
+   "name": "zDeViLz",
+   "race": {
+    "id": 11,
+    "ref": "nain",
+    "name": "Nain"
+   },
+   "kingdom": "Les vas nu pieds"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9XZH06EXBYT52",
+   "name": "zZ Le Malade Zz",
+   "race": {
+    "id": 9,
+    "ref": "humain",
+    "name": "Humain"
+   },
+   "kingdom": "Gargantua-sur-Pierre"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M7M59YT3JHHQET",
+   "name": "ZzcaribouzZ",
+   "race": {
+    "id": 4,
+    "ref": "elfe-noble",
+    "name": "Elfe Noble"
+   },
+   "kingdom": "Awasaki aharoura"
+  },
+  {
+   "kind": "lordship",
+   "id": "lord_01M9W06GEJ0W4GR8",
+   "name": "ZzmaladezZ",
+   "race": {
+    "id": 15,
+    "ref": "malea",
+    "name": "Maléa"
+   },
+   "kingdom": null
+  }
+ ],
+ "kingdoms": [
+  "1:1",
+  "1:10",
+  "1:11",
+  "1:12",
+  "1:13",
+  "1:2",
+  "1:3",
+  "1:4",
+  "1:5",
+  "1:6",
+  "1:7",
+  "1:8",
+  "1:9",
+  "2:1",
+  "2:10",
+  "2:11",
+  "2:12",
+  "2:13",
+  "2:2",
+  "2:3",
+  "2:4",
+  "2:5",
+  "2:6",
+  "2:7",
+  "2:8",
+  "2:9"
+ ],
+ "counted": {
+  "leaders": [
+   "attacksMade",
+   "attacksWon",
+   "winRate",
+   "winStreak",
+   "lossStreak",
+   "offenseStreak",
+   "attacksSuffered",
+   "attacksRepelled",
+   "repelRate",
+   "suicideAttacks",
+   "trackAttacks",
+   "peaceAttacks",
+   "acresTaken",
+   "acresLost",
+   "acresNet",
+   "raidGold",
+   "raidConcentration",
+   "raidGoldLost",
+   "acresRazed",
+   "warBonusAcres",
+   "powderKills",
+   "savedByGods",
+   "mageDuels",
+   "combatMutations",
+   "dishonourableAttacks",
+   "offenseExp",
+   "defenseExp",
+   "unitsKilled",
+   "sentinellesKilled",
+   "guerriersKilled",
+   "archersKilled",
+   "elitesKilled",
+   "horsesKilled",
+   "thievesKilled",
+   "unitsLost",
+   "sentinellesLost",
+   "guerriersLost",
+   "archersLost",
+   "elitesLost",
+   "horsesLost",
+   "thievesLost",
+   "killRatio",
+   "biggestAttack",
+   "deadliestBattle",
+   "targetSize",
+   "traditionalWon",
+   "siegesWon",
+   "mageThiefWon",
+   "raidsWon",
+   "favouriteAttack",
+   "warsWon",
+   "warsLost",
+   "warsDeclared",
+   "warsReceived",
+   "warAttacks",
+   "warAcresTaken",
+   "warAcresLost",
+   "warUnitsKilled",
+   "warUnitsLost",
+   "warSpellsLanded",
+   "warTheftsSucceeded",
+   "wallsDestroyed",
+   "wallsLost",
+   "enginesDestroyed",
+   "enginesLost",
+   "objectivesFed",
+   "warTops",
+   "warCarried",
+   "warBulwark",
+   "warIntel",
+   "warAcresWon",
+   "warGoldWon",
+   "favouriteVictim",
+   "worstEnemy",
+   "fiercestDuel",
+   "comeback",
+   "intraMade",
+   "intraAcresDestroyed",
+   "intraAcresLost",
+   "intraFavourite",
+   "spellsCast",
+   "spellsLanded",
+   "spellRate",
+   "spellsReceived",
+   "spellsReflected",
+   "spellsResisted",
+   "spellDefenceRate",
+   "favouriteSpell",
+   "spellAcres",
+   "spellBuildings",
+   "spellBuildingsLost",
+   "spellUnits",
+   "spellUnitsLost",
+   "spellPeasants",
+   "spellPeasantsKilled",
+   "cursesPeak",
+   "mageExperience",
+   "ownSpellsCast",
+   "ownSpellsLanded",
+   "ownSpellRate",
+   "favouriteOwnSpell",
+   "goldConjured",
+   "woodConjured",
+   "foodConjured",
+   "acresConjured",
+   "ringRecharged",
+   "ringCharged",
+   "ringUsed",
+   "ringPeak",
+   "concentrationUsed",
+   "concentrationWasted",
+   "concentrationFullDays",
+   "spyingMade",
+   "spyingLanded",
+   "spyingRate",
+   "spiedOn",
+   "thefts",
+   "theftsSucceeded",
+   "theftRate",
+   "theftsSuffered",
+   "theftsFoiled",
+   "theftDefenceRate",
+   "theftsIntercepted",
+   "theftsUnmasked",
+   "thievesKilledDefending",
+   "thievesCorrupted",
+   "goldStolen",
+   "woodStolen",
+   "foodStolen",
+   "peasantsKidnapped",
+   "horsesStolen",
+   "enginesStolen",
+   "armourStolen",
+   "ambushAcres",
+   "ambushGold",
+   "expStolen",
+   "magicDrained",
+   "goldRobbed",
+   "woodRobbed",
+   "foodRobbed",
+   "peasantsLostToThieves",
+   "horsesLostToThieves",
+   "enginesLostToThieves",
+   "biggestHaul",
+   "buildingsBurned",
+   "buildingsBurnedLost",
+   "unitsSabotaged",
+   "unitsSabotagedLost",
+   "foodPoisoned",
+   "thievesLostStealing",
+   "favouriteTheft",
+   "efficiencyUsed",
+   "efficiencyWasted",
+   "efficiencyFullDays",
+   "reputationHigh",
+   "reputationLow",
+   "trained",
+   "armyPeak",
+   "elitesPeak",
+   "thievesPeak",
+   "unitsDisbanded",
+   "foaled",
+   "horsesPeak",
+   "armourForged",
+   "armourPeak",
+   "enginesForged",
+   "enginesPeak",
+   "barrelsForged",
+   "troopsAwayPeak",
+   "goldProduced",
+   "foodProduced",
+   "foodPeak",
+   "woodProduced",
+   "goldPeak",
+   "foodSpoiled",
+   "built",
+   "demolished",
+   "acresExplored",
+   "adviserExpeditions",
+   "sciencesTotal",
+   "populationPeak",
+   "contaminated",
+   "acresPeak",
+   "monumentsPeak",
+   "fortificationsPeak",
+   "castlesBuilt",
+   "marketTrades",
+   "marketSpent",
+   "marketEarned",
+   "advisersFound",
+   "advisersHired",
+   "advisersDismissed",
+   "advisersLost",
+   "divineAdvisers",
+   "longestService",
+   "goldGiven",
+   "woodGiven",
+   "foodGiven",
+   "aidSent",
+   "aidReceived",
+   "aidGoldSent",
+   "aidWoodSent",
+   "aidFoodSent",
+   "aidGoldReceived",
+   "aidWoodReceived",
+   "aidFoodReceived",
+   "intelShared",
+   "distributions",
+   "reserveGoldDistributed",
+   "acresShare",
+   "killsShare",
+   "giftsShare",
+   "daysCrowned",
+   "daysDuke",
+   "homeDays",
+   "homeShare",
+   "kingdomMoves",
+   "exodesMade",
+   "sphereGiven",
+   "royalCast",
+   "crownings",
+   "campaignGold",
+   "kingdomBanners",
+   "starved",
+   "peasantsFled",
+   "desertions",
+   "beggarsPeak",
+   "vigilantDays",
+   "anonymousActs",
+   "orders",
+   "refusals",
+   "tavernBets",
+   "tavernNet",
+   "tavernWinRate",
+   "divineGifts",
+   "longestPeace",
+   "cotePeak",
+   "daysFirst",
+   "daysTopThree",
+   "daysTopTen",
+   "daysFirstKingdom",
+   "maxDayClimb",
+   "maxDayDrop"
+  ],
+  "lordship": [
+   "attacksMade",
+   "attacksWon",
+   "winRate",
+   "winStreak",
+   "lossStreak",
+   "offenseStreak",
+   "attacksSuffered",
+   "attacksRepelled",
+   "repelRate",
+   "suicideAttacks",
+   "trackAttacks",
+   "peaceAttacks",
+   "acresTaken",
+   "acresLost",
+   "acresNet",
+   "raidGold",
+   "raidConcentration",
+   "raidGoldLost",
+   "acresRazed",
+   "warBonusAcres",
+   "powderKills",
+   "savedByGods",
+   "mageDuels",
+   "combatMutations",
+   "dishonourableAttacks",
+   "offenseExp",
+   "defenseExp",
+   "unitsKilled",
+   "sentinellesKilled",
+   "guerriersKilled",
+   "archersKilled",
+   "elitesKilled",
+   "horsesKilled",
+   "thievesKilled",
+   "unitsLost",
+   "sentinellesLost",
+   "guerriersLost",
+   "archersLost",
+   "elitesLost",
+   "horsesLost",
+   "thievesLost",
+   "killRatio",
+   "biggestAttack",
+   "deadliestBattle",
+   "targetSize",
+   "traditionalWon",
+   "siegesWon",
+   "mageThiefWon",
+   "raidsWon",
+   "favouriteAttack",
+   "warsWon",
+   "warsLost",
+   "warsDeclared",
+   "warsReceived",
+   "warAttacks",
+   "warAcresTaken",
+   "warAcresLost",
+   "warUnitsKilled",
+   "warUnitsLost",
+   "warSpellsLanded",
+   "warTheftsSucceeded",
+   "wallsDestroyed",
+   "wallsLost",
+   "enginesDestroyed",
+   "enginesLost",
+   "objectivesFed",
+   "warTops",
+   "warCarried",
+   "warBulwark",
+   "warIntel",
+   "warAcresWon",
+   "warGoldWon",
+   "favouriteVictim",
+   "worstEnemy",
+   "fiercestDuel",
+   "comeback",
+   "intraMade",
+   "intraAcresDestroyed",
+   "intraAcresLost",
+   "intraFavourite",
+   "spellsCast",
+   "spellsLanded",
+   "spellRate",
+   "spellsReceived",
+   "spellsReflected",
+   "spellsResisted",
+   "spellDefenceRate",
+   "favouriteSpell",
+   "spellAcres",
+   "spellBuildings",
+   "spellBuildingsLost",
+   "spellUnits",
+   "spellUnitsLost",
+   "spellPeasants",
+   "spellPeasantsKilled",
+   "cursesPeak",
+   "mageExperience",
+   "ownSpellsCast",
+   "ownSpellsLanded",
+   "ownSpellRate",
+   "favouriteOwnSpell",
+   "goldConjured",
+   "woodConjured",
+   "foodConjured",
+   "acresConjured",
+   "ringRecharged",
+   "ringCharged",
+   "ringUsed",
+   "ringPeak",
+   "concentrationUsed",
+   "concentrationWasted",
+   "concentrationFullDays",
+   "spyingMade",
+   "spyingLanded",
+   "spyingRate",
+   "spiedOn",
+   "thefts",
+   "theftsSucceeded",
+   "theftRate",
+   "theftsSuffered",
+   "theftsFoiled",
+   "theftDefenceRate",
+   "theftsIntercepted",
+   "theftsUnmasked",
+   "thievesKilledDefending",
+   "thievesCorrupted",
+   "goldStolen",
+   "woodStolen",
+   "foodStolen",
+   "peasantsKidnapped",
+   "horsesStolen",
+   "enginesStolen",
+   "armourStolen",
+   "ambushAcres",
+   "ambushGold",
+   "expStolen",
+   "magicDrained",
+   "goldRobbed",
+   "woodRobbed",
+   "foodRobbed",
+   "peasantsLostToThieves",
+   "horsesLostToThieves",
+   "enginesLostToThieves",
+   "biggestHaul",
+   "buildingsBurned",
+   "buildingsBurnedLost",
+   "unitsSabotaged",
+   "unitsSabotagedLost",
+   "foodPoisoned",
+   "thievesLostStealing",
+   "favouriteTheft",
+   "efficiencyUsed",
+   "efficiencyWasted",
+   "efficiencyFullDays",
+   "reputationHigh",
+   "reputationLow",
+   "trained",
+   "armyPeak",
+   "elitesPeak",
+   "thievesPeak",
+   "unitsDisbanded",
+   "foaled",
+   "horsesPeak",
+   "armourForged",
+   "armourPeak",
+   "enginesForged",
+   "enginesPeak",
+   "barrelsForged",
+   "troopsAwayPeak",
+   "goldProduced",
+   "foodProduced",
+   "foodPeak",
+   "woodProduced",
+   "goldPeak",
+   "foodSpoiled",
+   "built",
+   "demolished",
+   "acresExplored",
+   "adviserExpeditions",
+   "sciencesTotal",
+   "populationPeak",
+   "contaminated",
+   "acresPeak",
+   "monumentsPeak",
+   "fortificationsPeak",
+   "castlesBuilt",
+   "marketTrades",
+   "marketSpent",
+   "marketEarned",
+   "advisersFound",
+   "advisersHired",
+   "advisersDismissed",
+   "advisersLost",
+   "divineAdvisers",
+   "longestService",
+   "goldGiven",
+   "woodGiven",
+   "foodGiven",
+   "aidSent",
+   "aidReceived",
+   "aidGoldSent",
+   "aidWoodSent",
+   "aidFoodSent",
+   "aidGoldReceived",
+   "aidWoodReceived",
+   "aidFoodReceived",
+   "intelShared",
+   "distributions",
+   "reserveGoldDistributed",
+   "acresShare",
+   "killsShare",
+   "giftsShare",
+   "daysCrowned",
+   "daysDuke",
+   "homeDays",
+   "homeShare",
+   "kingdomMoves",
+   "exodesMade",
+   "sphereGiven",
+   "royalCast",
+   "crownings",
+   "campaignGold",
+   "kingdomBanners",
+   "starved",
+   "peasantsFled",
+   "desertions",
+   "beggarsPeak",
+   "vigilantDays",
+   "anonymousActs",
+   "orders",
+   "refusals",
+   "tavernBets",
+   "tavernNet",
+   "tavernWinRate",
+   "divineGifts",
+   "longestPeace",
+   "cotePeak",
+   "daysFirst",
+   "daysTopThree",
+   "daysTopTen",
+   "daysFirstKingdom",
+   "maxDayClimb",
+   "maxDayDrop"
+  ],
+  "kingdom": [
+   "attacksMade",
+   "attacksWon",
+   "winRate",
+   "winStreak",
+   "attacksSuffered",
+   "attacksRepelled",
+   "repelRate",
+   "suicideAttacks",
+   "trackAttacks",
+   "peaceAttacks",
+   "acresTaken",
+   "acresLost",
+   "acresNet",
+   "raidGold",
+   "raidConcentration",
+   "raidGoldLost",
+   "acresRazed",
+   "warBonusAcres",
+   "powderKills",
+   "savedByGods",
+   "mageDuels",
+   "combatMutations",
+   "dishonourableAttacks",
+   "unitsKilled",
+   "sentinellesKilled",
+   "guerriersKilled",
+   "archersKilled",
+   "elitesKilled",
+   "horsesKilled",
+   "thievesKilled",
+   "unitsLost",
+   "sentinellesLost",
+   "guerriersLost",
+   "archersLost",
+   "elitesLost",
+   "horsesLost",
+   "thievesLost",
+   "killRatio",
+   "biggestAttack",
+   "deadliestBattle",
+   "targetSize",
+   "traditionalWon",
+   "siegesWon",
+   "mageThiefWon",
+   "raidsWon",
+   "favouriteAttack",
+   "warsWon",
+   "warsLost",
+   "warsDeclared",
+   "warsReceived",
+   "warAttacks",
+   "warAcresTaken",
+   "warAcresLost",
+   "warUnitsKilled",
+   "warUnitsLost",
+   "warSpellsLanded",
+   "warTheftsSucceeded",
+   "wallsDestroyed",
+   "wallsLost",
+   "enginesDestroyed",
+   "enginesLost",
+   "warIntel",
+   "warAcresWon",
+   "warGoldWon",
+   "favouriteVictim",
+   "worstEnemy",
+   "fiercestDuel",
+   "intraMade",
+   "intraAcresDestroyed",
+   "intraAcresLost",
+   "spellsCast",
+   "spellsLanded",
+   "spellRate",
+   "spellsReceived",
+   "spellsReflected",
+   "spellsResisted",
+   "spellDefenceRate",
+   "favouriteSpell",
+   "spellAcres",
+   "spellBuildings",
+   "spellBuildingsLost",
+   "spellUnits",
+   "spellUnitsLost",
+   "spellPeasants",
+   "spellPeasantsKilled",
+   "mageExperience",
+   "ownSpellsCast",
+   "ownSpellsLanded",
+   "ownSpellRate",
+   "favouriteOwnSpell",
+   "goldConjured",
+   "woodConjured",
+   "foodConjured",
+   "acresConjured",
+   "ringRecharged",
+   "ringCharged",
+   "ringUsed",
+   "concentrationUsed",
+   "concentrationWasted",
+   "spyingMade",
+   "spyingLanded",
+   "spyingRate",
+   "spiedOn",
+   "thefts",
+   "theftsSucceeded",
+   "theftRate",
+   "theftsSuffered",
+   "theftsFoiled",
+   "theftDefenceRate",
+   "theftsIntercepted",
+   "theftsUnmasked",
+   "thievesKilledDefending",
+   "thievesCorrupted",
+   "goldStolen",
+   "woodStolen",
+   "foodStolen",
+   "peasantsKidnapped",
+   "horsesStolen",
+   "enginesStolen",
+   "armourStolen",
+   "ambushAcres",
+   "ambushGold",
+   "expStolen",
+   "magicDrained",
+   "goldRobbed",
+   "woodRobbed",
+   "foodRobbed",
+   "peasantsLostToThieves",
+   "horsesLostToThieves",
+   "enginesLostToThieves",
+   "biggestHaul",
+   "buildingsBurned",
+   "buildingsBurnedLost",
+   "unitsSabotaged",
+   "unitsSabotagedLost",
+   "foodPoisoned",
+   "thievesLostStealing",
+   "favouriteTheft",
+   "efficiencyUsed",
+   "efficiencyWasted",
+   "trained",
+   "armyPeak",
+   "unitsDisbanded",
+   "foaled",
+   "horsesPeak",
+   "armourForged",
+   "enginesForged",
+   "barrelsForged",
+   "goldProduced",
+   "foodProduced",
+   "woodProduced",
+   "goldPeak",
+   "foodSpoiled",
+   "built",
+   "demolished",
+   "acresExplored",
+   "populationPeak",
+   "contaminated",
+   "acresPeak",
+   "castlesBuilt",
+   "marketTrades",
+   "marketSpent",
+   "marketEarned",
+   "advisersFound",
+   "advisersHired",
+   "advisersDismissed",
+   "advisersLost",
+   "divineAdvisers",
+   "longestService",
+   "goldGiven",
+   "woodGiven",
+   "foodGiven",
+   "aidSent",
+   "aidReceived",
+   "aidGoldSent",
+   "aidWoodSent",
+   "aidFoodSent",
+   "aidGoldReceived",
+   "aidWoodReceived",
+   "aidFoodReceived",
+   "intelShared",
+   "distributions",
+   "reserveGoldDistributed",
+   "exodesMade",
+   "everMembers",
+   "sphereGiven",
+   "spherePeak",
+   "royalCast",
+   "royalReceived",
+   "tributesWon",
+   "tributesPaid",
+   "reservePeak",
+   "reserveWoodPeak",
+   "reserveFoodPeak",
+   "crownings",
+   "campaignGold",
+   "kingdomBanners",
+   "daysVerrou",
+   "starved",
+   "peasantsFled",
+   "desertions",
+   "beggarsPeak",
+   "anonymousActs",
+   "orders",
+   "refusals",
+   "divineGifts"
+  ]
+ }
+}

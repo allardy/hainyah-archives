@@ -1,0 +1,77 @@
+{
+ "key": "own-soif-de-combat-hobbit",
+ "act": {
+  "family": "own",
+  "key": "soif-de-combat-hobbit",
+  "label": "Soif de combat"
+ },
+ "unit": null,
+ "targetsForStaff": false,
+ "totals": [],
+ "made": 94,
+ "landed": 76,
+ "amount": 0,
+ "drawn": [],
+ "users": [
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3T8MWKAB6JS66",
+    "name": "Kirkland"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 46,
+   "landed": 37,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M3SK4TANRSHXZF",
+    "name": "Jetdail-sur-colline"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 40,
+   "landed": 32,
+   "amount": 0
+  },
+  {
+   "lordship": {
+    "kind": "lordship",
+    "id": "lord_01M7KZ2KJ2QTVRGJ",
+    "name": "Clos-des-Girolles"
+   },
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "made": 8,
+   "landed": 7,
+   "amount": 0
+  }
+ ],
+ "races": [
+  {
+   "race": {
+    "id": 8,
+    "ref": "hobbit",
+    "name": "Hobbit"
+   },
+   "founded": 6,
+   "made": 94,
+   "landed": 76,
+   "amount": 0
+  }
+ ],
+ "best": [],
+ "targets": []
+}
